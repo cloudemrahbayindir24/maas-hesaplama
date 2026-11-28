@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-11-28T13:07:40.680Z",
+ "guncellendi": "2026-11-28T20:58:46.508Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Bayraktar: Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde devreye alacağız",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-osman-gazi-yuzer-uretim-platformunu-birkac-gun-icerisinde-devreye-alacagiz-964753.html",
+   "tarih": "2026-11-28T16:13:00.000Z",
+   "ozet": "Gabar'da 2027'de günlük 100 bin varilin üzerinde petrol üreteceklerini belirten Bakan Bayraktar, \"Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde, aralık ayı içerisinde…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Işıkhan: Önümüzdeki yıl çalışma hayatımız açısından yoğun bir yıl olacak",
    "link": "https://www.trthaber.com/haber/ekonomi/isikhan-onumuzdeki-yil-calisma-hayatimiz-acisindan-yogun-bir-yil-olacak-964747.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-142-milyar-dolar-oldu-964549.html",
    "tarih": "2026-11-26T12:17:00.000Z",
    "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 20 Kasım haftasında bir önceki haftaya göre 16 milyar 978 milyon dolar azalarak 141 milyar 972 milyon dolara…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Batarya depolama kapasitesinde hedef 1 gigavatsaat",
-   "link": "https://www.trthaber.com/haber/ekonomi/batarya-depolama-kapasitesinde-hedef-1-gigavatsaat-964533.html",
-   "tarih": "2026-11-26T10:12:00.000Z",
-   "ozet": "Enerji Depolama Endüstrileri Derneği (EDEDER) Başkanı Doğa Can Bayram, Türkiye'de yıl sonuna kadar hizmete girmesi planlanan depolama kapasitesinin 1 gigavatsaate ulaşacağını…",
    "kaynak": "TRT Haber"
   }
  ]
