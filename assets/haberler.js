@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-11-29T13:28:03.578Z",
+ "guncellendi": "2026-11-29T22:42:30.184Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Asgari ücret maratonu başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
+   "tarih": "2026-11-29T21:40:00.000Z",
+   "ozet": "Milyonlarca çalışanı ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "TCMB Başkanı Karahan: Makroekonomik temellerimiz sağlam, TL talebi güçlü şekilde devam ediyor",
    "link": "https://www.trthaber.com/haber/ekonomi/tcmb-baskani-karahan-makroekonomik-temellerimiz-saglam-tl-talebi-guclu-sekilde-devam-ediyor-964803.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/milli-teknoloji-uzmanlik-programlari-icin-son-basvuru-tarihi-20-aralik-964625.html",
    "tarih": "2026-11-27T07:44:00.000Z",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otonom sürüş teknolojileri ve çip tasarımı alanlarında Milli Teknoloji Uzmanlık Programları için son başvuru tarihinin 20 Aralık…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ekonomik güven endeksi kasımda aylık yüzde 1,1 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ekonomik-guven-endeksi-kasimda-aylik-yuzde-11-artti-964618.html",
-   "tarih": "2026-11-27T07:22:00.000Z",
-   "ozet": "Ekonomik güven endeksi, kasımda aylık bazda yüzde 1,1 artarak 98,4'e yükseldi.",
    "kaynak": "TRT Haber"
   }
  ]
