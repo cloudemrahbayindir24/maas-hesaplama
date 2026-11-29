@@ -1,10 +1,73 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-11-28T20:58:46.508Z",
+ "guncellendi": "2026-11-29T13:28:03.578Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "TCMB Başkanı Karahan: Makroekonomik temellerimiz sağlam, TL talebi güçlü şekilde devam ediyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/tcmb-baskani-karahan-makroekonomik-temellerimiz-saglam-tl-talebi-guclu-sekilde-devam-ediyor-964803.html",
+   "tarih": "2026-11-29T11:51:00.000Z",
+   "ozet": "Merkez Bankası Başkanı Fatih Karahan, makroekonomik temellerin sağlam olduğunu ve önümüzdeki sürecin de istikrarla yönetileceğini vurguladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tescilli Maraş cevizi dünya pazarında: 25 ülkede yetiştiriliyor, 15 ülkeye ihraç ediliyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/tescilli-maras-cevizi-dunya-pazarinda-25-ulkede-yetistiriliyor-15-ulkeye-ihrac-ediliyor-964793.html",
+   "tarih": "2026-11-29T10:04:00.000Z",
+   "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi (KSÜ) Ziraat Fakültesinde geliştirilen ve 2009 yılında tescillenen Maraş-18 ceviz çeşidi, 25 ülkede yetiştirilirken meyvesi de 15 ülkeye…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İkinci el araç alım satımında dolandırıcılık uyarısı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi-964792.html",
+   "tarih": "2026-11-29T09:46:00.000Z",
+   "ozet": "Ticaret Bakanlığı, vatandaşların ikinci el araç alım satım işlemlerinde maddi kayıp ve mağduriyet yaşamamaları için dolandırıcılık girişimlerine karşı dikkatli olmaları çağrısında…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Marmarabirlik ihracatta çıtayı 40 milyon dolara çıkardı",
+   "link": "https://www.trthaber.com/haber/ekonomi/marmarabirlik-ihracatta-citayi-40-milyon-dolara-cikardi-964791.html",
+   "tarih": "2026-11-29T09:45:00.000Z",
+   "ozet": "İhracatta geçen yılı 35 milyon dolarlık rekorla tamamlayan Marmara Zeytin Tarım Satış Kooperatifleri Birliği (Marmarabirlik), bu sene 40 milyon dolarlık dış satıma ulaşmayı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Vergi borçları için faiz indirimi",
+   "link": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html",
+   "tarih": "2026-11-29T09:15:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Emlak vergisi ödemesinde son gün yarın",
+   "link": "https://www.trthaber.com/haber/ekonomi/emlak-vergisi-odemesinde-son-gun-yarin-964786.html",
+   "tarih": "2026-11-29T08:54:00.000Z",
+   "ozet": "Milyonlarca taşınmaz sahibini ilgilendiren emlak vergisinin 2. taksit ödemelerinde sona gelindi. Ödeme süresi yarın sona eriyor. Vergisini zamanında ödemeyenlere gecikme zammı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ekonomide aralık ayı yoğun geçecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/ekonomide-aralik-ayi-yogun-gececek-964784.html",
+   "tarih": "2026-11-29T08:38:00.000Z",
+   "ozet": "Türkiye'nin ekonomi ajandası yılın son ayında yoğun olacak, gözler Türkiye Büyük Millet Meclisi (TBMM) Genel Kurulu'na taşınacak 2027 Bütçesi'nin yanı sıra asgari ücret…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TSE yeşil dönüşüm farkındalığını artıracak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tse-yesil-donusum-farkindaligini-artiracak-964782.html",
+   "tarih": "2026-11-29T08:30:00.000Z",
+   "ozet": "Türk Standardları Enstitüsü (TSE) Başkanı Mahmut Sami Şahin, uluslararası ticarette çevresel kriterlerin giderek daha belirleyici hale geldiğini belirterek, \"Sanayimizin yeşil…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yumurtada ihracat 469 milyon dolarlık gelir sağladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi-964773.html",
+   "tarih": "2026-11-29T07:02:00.000Z",
+   "ozet": "Ticaret Bakan Yardımcısı Mahmut Gürcan, Türkiye'nin yumurta ihracatının 1 Ocak-14 Kasım döneminde 469 milyon dolara ulaştığını belirterek, Kuzey Afrika, Orta Doğu, ABD ve Avrupa…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bayraktar: Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde devreye alacağız",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-osman-gazi-yuzer-uretim-platformunu-birkac-gun-icerisinde-devreye-alacagiz-964753.html",
@@ -150,69 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/ekonomik-guven-endeksi-kasimda-aylik-yuzde-11-artti-964618.html",
    "tarih": "2026-11-27T07:22:00.000Z",
    "ozet": "Ekonomik güven endeksi, kasımda aylık bazda yüzde 1,1 artarak 98,4'e yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar pozitif seyrediyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-pozitif-seyrediyor-964612.html",
-   "tarih": "2026-11-27T06:33:00.000Z",
-   "ozet": "Küresel piyasalar, teknoloji hisselerindeki satış baskısının hafiflemesiyle pozitif bir seyir izliyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gram altın güne artışla başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-artisla-basladi-964613.html",
-   "tarih": "2026-11-27T06:09:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 5 bin 958 liradan işlem görüyor. Çeyrek altın 10 bin 260 liradan, cumhuriyet altını 40 bin 656 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kamu alacakları için gecikme zammı oranı düşürüldü",
-   "link": "https://www.trthaber.com/haber/ekonomi/kamu-alacaklari-icin-gecikme-zammi-orani-dusuruldu-964606.html",
-   "tarih": "2026-11-27T05:51:00.000Z",
-   "ozet": "Kamu alacakları için uygulanan gecikme zammı oranı yüzde 3,7'den yüzde 3,2'ye, tecil faiz oranı ise yıllık yüzde 39'dan yüzde 29'a indirildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "BDDK Başkanlığı'na Yusuf Kenan Bağır atandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bddk-baskanligina-yusuf-kenan-bagir-atandi-964601.html",
-   "tarih": "2026-11-26T22:49:00.000Z",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu Başkanlığına Yusuf Kenan Bağır atandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bolat: Türkiye, dünyada en fazla hizmet ticareti fazlası veren 6. ülke",
-   "link": "https://www.trthaber.com/haber/ekonomi/bolat-turkiye-dunyada-en-fazla-hizmet-ticareti-fazlasi-veren-6-ulke-964563.html",
-   "tarih": "2026-11-26T14:21:00.000Z",
-   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin dünya toplam hizmet ihracatındaki payının geçen yıl yüzde 1,29 olduğunu kaydederek, \"Dünyada en fazla hizmet ticaret fazlası veren 6. ülke…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü düşüşle kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-964559.html",
-   "tarih": "2026-11-26T14:01:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bulgaristan ve Türkiye iş dünyası Sofya'da buluştu",
-   "link": "https://www.trthaber.com/haber/ekonomi/bulgaristan-ve-turkiye-is-dunyasi-sofyada-bulustu-964551.html",
-   "tarih": "2026-11-26T12:53:00.000Z",
-   "ozet": "Bulgar-Türk Ticaret ve Sanayi Odası (BULTİŞAD) ile Dış Ekonomik İlişkiler Kurulunun (DEİK) işbirliğinde Sofya'da gerçekleştirilen forumda, iki ülke arasındaki ekonomik ilişkilerin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TPAO, OMV ve OMV Petrom arasında 5 yıllık mutabakat zaptı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tpao-omv-ve-omv-petrom-arasinda-5-yillik-mutabakat-zapti-964550.html",
-   "tarih": "2026-11-26T12:47:00.000Z",
-   "ozet": "Bakan Alparslan Bayraktar, TPAO, Avusturya merkezli OMV ve Romanya merkezli OMV Petrom arasında 5 yıllık Mutabakat Zaptı imzalandığını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası rezervleri 142 milyar dolar oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-142-milyar-dolar-oldu-964549.html",
-   "tarih": "2026-11-26T12:17:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 20 Kasım haftasında bir önceki haftaya göre 16 milyar 978 milyon dolar azalarak 141 milyar 972 milyon dolara…",
    "kaynak": "TRT Haber"
   }
  ]
