@@ -1,10 +1,101 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-11-29T22:42:30.184Z",
+ "guncellendi": "2026-11-30T15:35:28.783Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Işıkhan: İstihdamı artıracak politikalarımızla çalışma hayatımızı güçlendireceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-istihdami-artiracak-politikalarimizla-calisma-hayatimizi-guclendirecegiz-964910.html",
+   "tarih": "2026-11-30T13:01:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"Gençlerin çalışma hayatına katılımlarını artırmak için yürüttüğümüz uygulamalarımızın olumlu sonuçlarını her geçen gün daha fazla…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Cevdet Yılmaz: Gençlerimizin ve kadınlarımızın istihdam imkanlarını genişletmeyi amaçlıyoruz",
+   "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-genclerimizin-ve-kadinlarimizin-istihdam-imkanlarini-genisletmeyi-amacliyoruz-964906.html",
+   "tarih": "2026-11-30T12:01:00.000Z",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Mesleki ve teknik eğitimin etkinliğini artırarak işgücümüzü dijital ve yeşil dönüşümün gerektirdiği becerilerle güçlendirmeyi, yeni nesil…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Organize tarım bölgelerinde 12 bin kişiye istihdam sağlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/organize-tarim-bolgelerinde-12-bin-kisiye-istihdam-saglandi-964892.html",
+   "tarih": "2026-11-30T10:37:00.000Z",
+   "ozet": "Türkiye'de faaliyete geçen 16 organize tarım bölgesinde (OTB) 12 bin kişilik doğrudan istihdam, yıllık 75 bin ton bitkisel üretim ve 200 bin büyükbaş besi kapasitesi…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gözler Türkiye ekonomisinin büyüme verisinde",
+   "link": "https://www.trthaber.com/haber/ekonomi/gozler-turkiye-ekonomisinin-buyume-verisinde-964888.html",
+   "tarih": "2026-11-30T10:19:00.000Z",
+   "ozet": "Türkiye ekonomisinin bu yılın üçüncü çeyreğine ilişkin büyüme rakamları yarın kamuoyuyla paylaşılacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'nin ihracatı ekimde 25 milyar 874 milyon dolar oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ihracati-ekimde-25-milyar-874-milyon-dolar-oldu-964864.html",
+   "tarih": "2026-11-30T07:30:00.000Z",
+   "ozet": "Türkiye'nin ihracatı ekimde geçen yılın aynı ayına kıyasla yüzde 8 artarak 25 milyar 874 milyon dolar, ithalatı yüzde 3,4 yükselişle 32 milyar 580 milyon dolar olarak gerçekleşti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gabar'da üretim 75 milyon varili aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/gabarda-uretim-75-milyon-varili-asti-964863.html",
+   "tarih": "2026-11-30T07:22:00.000Z",
+   "ozet": "Türkiye’nin en kaliteli petrolünün çıkarıldığı Şırnak’ın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hizmet Üretici Fiyat Endeksi ekimde arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/hizmet-uretici-fiyat-endeksi-ekimde-artti-964861.html",
+   "tarih": "2026-11-30T07:17:00.000Z",
+   "ozet": "Hizmet Üretici Fiyat Endeksi (H-ÜFE), ekimde aylık bazda yüzde 1,07, yıllık bazda yüzde 34,4 artış gösterdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa yeni haftaya 10.054,83 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-yeni-haftaya-1005483-puandan-basladi-964856.html",
+   "tarih": "2026-11-30T07:03:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,71 yükselişle 10.054,83 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İşsizlik rakamları açıklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/issizlik-rakamlari-aciklandi-964854.html",
+   "tarih": "2026-11-30T07:00:00.000Z",
+   "ozet": "Türkiye'de işsizlik oranı, ekimde bir önceki aya göre 0,1 puan azalarak yüzde 8,3 oldu. Bu dönemde işsiz sayısı 2 milyon 937 bin kişi olarak belirlendi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar haftaya pozitif başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-pozitif-basladi-964852.html",
+   "tarih": "2026-11-30T06:49:00.000Z",
+   "ozet": "Küresel piyasalar, ABD'de istihdam verilerinin ve yapay zeka alanında önemli gelişmelerin takip edileceği haftaya pozitif bir seyirle başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın haftaya yükselişle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-yukselisle-basladi-964849.html",
+   "tarih": "2026-11-30T06:25:00.000Z",
+   "ozet": "Gram altın, haftanın ilk işlem gününe yükselişle başlamasının ardından 5 bin 990 liradan işlem görüyor. Çeyrek altın 10 bin 180 liradan, cumhuriyet altını 40 bin 601 liradan…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Adana'da kaçak tütün üretimi yapılan 2 fabrikaya operasyon",
+   "link": "https://www.trthaber.com/haber/ekonomi/adanada-kacak-tutun-uretimi-yapilan-2-fabrikaya-operasyon-964842.html",
+   "tarih": "2026-11-30T05:34:00.000Z",
+   "ozet": "Ticaret Bakanlığı Gümrük Muhafaza ekiplerince Adana'da kaçak tütün üretimi yapan 2 fabrikaya düzenlenen operasyonda, gümrüklenmiş değeri 204 milyon 760 bin lira olan makine ve…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kasım ayı enflasyonu salı günü açıklanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyonu-sali-gunu-aciklanacak-964831.html",
+   "tarih": "2026-11-30T03:15:00.000Z",
+   "ozet": "Kasım ayına ilişkin enflasyon rakamları perşembe günü açıklanacak. Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Asgari ücret maratonu başlıyor",
    "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
@@ -122,97 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/spkden-553-milyon-liralik-idari-para-cezasi-964705.html",
    "tarih": "2026-11-27T21:59:00.000Z",
    "ozet": "Sermaye Piyasası Kurulu (SPK), 3 gerçek ve 7 tüzel kişiye toplam 55 milyon 345 bin 53 lira idari para cezası uygulanmasına karar verdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yanıltıcı reklam yapan firmaya 1 milyon lirayı aşan ceza",
-   "link": "https://www.trthaber.com/haber/ekonomi/yaniltici-reklam-yapan-firmaya-1-milyon-lirayi-asan-ceza-964681.html",
-   "tarih": "2026-11-27T16:36:00.000Z",
-   "ozet": "Ticaret Bakanlığı, tüketiciyi yanıltan reklamlara göz açtırmıyor. Son olarak, 'ömür boyu garanti', 'orijinal yedek parça' iddialarını kanıtlayamayan firmaya 1 milyon lirayı aşkın…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-964679.html",
-   "tarih": "2026-11-27T16:00:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,18 değer kazanarak 10.977,01 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü artışla kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-964674.html",
-   "tarih": "2026-11-27T14:24:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 85 bin liraya çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Helal pazarı günlük hayatın her alanına yayılıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/helal-pazari-gunluk-hayatin-her-alanina-yayiliyor-964673.html",
-   "tarih": "2026-11-27T13:54:00.000Z",
-   "ozet": "12. Dünya Helal Zirvesi ve Helal Expo 2026, İstanbul Fuar Merkezi’nde uluslararası katılımla devam ediyor. SMIIC Genel Sekreteri İhsan Övüt, helal ekonomisinin gıda dışındaki…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DEİK, Helal Expo 2026da TürkiyeYemen İş Forumu düzenledi",
-   "link": "https://www.trthaber.com/haber/ekonomi/deik-helal-expo-2026da-turkiye-yemen-is-forumu-duzenledi-964672.html",
-   "tarih": "2026-11-27T13:50:00.000Z",
-   "ozet": "Türkiye ile Yemen arasındaki ticari ve ekonomik ilişkilerin geliştirilmesi, karşılıklı yatırımların artırılması ve yeni iş birliklerinin kurulması amacıyla 12. Dünya Helal Zirvesi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası Finansal İstikrar Raporu yayımlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-finansal-istikrar-raporu-yayimlandi-964665.html",
-   "tarih": "2026-11-27T12:40:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) Finansal İstikrar Raporu'nda, \"Son dönemde yatırım fonlarında yaşanan çıkışlar ağırlıklı olarak TL yatırım araçlarına yönelmiştir. Eylül…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "IrakTürkiye petrol boru hattı yeniden faaliyete geçecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/irak-turkiye-petrol-boru-hatti-yeniden-faaliyete-gececek-964663.html",
-   "tarih": "2026-11-27T12:38:00.000Z",
-   "ozet": "Irak, 12 yıldır kapalı olan eski Irak-Türkiye petrol boru hattını yeniden faaliyete geçirmek için çalışmalara başlarken, hattın ilk aşamada günlük 300 bin daha sonra ise 500 bin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Yumaklı: Tarımsal hasılada 90 milyar dolar tavanına yaklaştık",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-yumakli-tarimsal-hasilada-90-milyar-dolar-tavanina-yaklastik-964651.html",
-   "tarih": "2026-11-27T11:05:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, \"İhracatımız 30 milyar doların üzerine çıktı. Bu yıl geçtiğimiz yılın aksine, ki geçtiğimiz yıl kuraklık ve zirai donu birlikte yaşadık…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım Bankasını bünyesine dahil etti",
-   "link": "https://www.trthaber.com/haber/ekonomi/emlak-katilim-katilimevim-birevim-ve-iktisat-katilim-bankasini-bunyesine-dahil-etti-964650.html",
-   "tarih": "2026-11-27T10:10:00.000Z",
-   "ozet": "Türkiye Emlak Katılım Bankası AŞ, Katılımevim Tasarruf Finansman AŞ, Birevim Tasarruf Finansman AŞ ve İktisat Katılım Bankası AŞ'yi bünyesine kattığını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DSİ, bütçesini toprak ve su kaynaklarının yönetimi için kullanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/dsi-butcesini-toprak-ve-su-kaynaklarinin-yonetimi-icin-kullanacak-964640.html",
-   "tarih": "2026-11-27T09:08:00.000Z",
-   "ozet": "Devlet Su İşleri (DSİ) Genel Müdürlüğü, gelecek yıl için kuruma ayrılacak 324 milyar lira ödeneğin yaklaşık yüzde 96'sını, su kaynaklarının araştırılması, tarımsal sulama, taşkın…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Doğum yardımı ödemeleri hesaplara yatırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-964633.html",
-   "tarih": "2026-11-27T08:04:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Kasım ayı doğum yardımı ödemelerinin bugün itibarıyla annelerin hesaplarına yatırıldığını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın ilk 9 ayında 15,2 milyar liradan fazla analık ödeneği verildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-ilk-9-ayinda-152-milyar-liradan-fazla-analik-odenegi-verildi-964629.html",
-   "tarih": "2026-11-27T07:59:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, bu yılın ocak-eylül döneminde 15 milyar 258 milyon 686 bin 681 lira analık ödeneği ve 454 milyon 241 bin 140 lira emzirme ödeneği…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Milli Teknoloji Uzmanlık Programları için son başvuru tarihi 20 Aralık",
-   "link": "https://www.trthaber.com/haber/ekonomi/milli-teknoloji-uzmanlik-programlari-icin-son-basvuru-tarihi-20-aralik-964625.html",
-   "tarih": "2026-11-27T07:44:00.000Z",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, otonom sürüş teknolojileri ve çip tasarımı alanlarında Milli Teknoloji Uzmanlık Programları için son başvuru tarihinin 20 Aralık…",
    "kaynak": "TRT Haber"
   }
  ]
