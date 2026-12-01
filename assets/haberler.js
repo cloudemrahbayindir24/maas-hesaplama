@@ -1,10 +1,59 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-11-30T15:35:28.783Z",
+ "guncellendi": "2026-12-01T06:56:42.676Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Tapuda Güvenli Ödeme dönemi bugün başlıyor: Sistem nasıl işleyecek?",
+   "link": "https://www.trthaber.com/haber/ekonomi/tapuda-guvenli-odeme-donemi-bugun-basliyor-sistem-nasil-isleyecek-964975.html",
+   "tarih": "2026-12-01T06:39:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığı iş birliği ile hazırlanan tapuda ödeme sistemini kolaylaştıracak yeni ödeme sistemi bugün itibarıyla devreye…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne nasıl başladı?",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-nasil-basladi-964973.html",
+   "tarih": "2026-12-01T06:38:00.000Z",
+   "ozet": "Gram altın, güne yükselişle başlamasının ardından 5 bin 939 liradan işlem görüyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalarda Fed gölgesi",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-fed-golgesi-964972.html",
+   "tarih": "2026-12-01T06:23:00.000Z",
+   "ozet": "Küresel piyasalarda, teknoloji ve yapay zeka bağlantılı hisselerdeki toparlanma sürerken, ABD Merkez Bankasının (Fed) parasal sıkılaşmayı hızlandırabileceğine ilişkin endişeler…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "GİB ve TÜBA 45 personel alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/gib-ve-tuba-45-personel-alacak-964969.html",
+   "tarih": "2026-12-01T06:01:00.000Z",
+   "ozet": "Gelir İdaresi Başkanlığı (GİB) 40 gelir uzman yardımcısı istihdam edecek. Türkiye Bilimler Akademisi 5 uzman alımı yapacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye ekonomisinin büyüme verileri bugün belli olacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisinin-buyume-verileri-bugun-belli-olacak-964953.html",
+   "tarih": "2026-12-01T03:25:00.000Z",
+   "ozet": "Türkiye ekonomisinin bu yılın üçüncü çeyreğine ilişkin büyüme rakamları bugün kamuoyuyla paylaşılacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa İstanbul'da yukarı yönlü devre kesici uygulanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yukari-yonlu-devre-kesici-uygulanacak-964945.html",
+   "tarih": "2026-11-30T22:38:00.000Z",
+   "ozet": "Borsa İstanbul Pay Piyasası'nda işlem gören paylarda bugünden itibaren yüzde 5 tetikleme oranıyla yukarı yönlü devre kesici uygulaması başlayacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'den Lüksemburg'da savunma finansmanı ve mali işbirliği için iki imza",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyeden-luksemburgda-savunma-finansmani-ve-mali-isbirligi-icin-iki-imza-964943.html",
+   "tarih": "2026-11-30T21:15:00.000Z",
+   "ozet": "Türkiye, Lüksemburg'da Savunma, Güvenlik ve Dayanıklılık Bankasının (DSRB) kuruluş anlaşmasını ve Türkiye-Lüksemburg Yapısal Finans Diyalog Mekanizması'nı kuran mutabakat…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Işıkhan: İstihdamı artıracak politikalarımızla çalışma hayatımızı güçlendireceğiz",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-istihdami-artiracak-politikalarimizla-calisma-hayatimizi-guclendirecegiz-964910.html",
@@ -164,55 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi-964773.html",
    "tarih": "2026-11-29T07:02:00.000Z",
    "ozet": "Ticaret Bakan Yardımcısı Mahmut Gürcan, Türkiye'nin yumurta ihracatının 1 Ocak-14 Kasım döneminde 469 milyon dolara ulaştığını belirterek, Kuzey Afrika, Orta Doğu, ABD ve Avrupa…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bayraktar: Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde devreye alacağız",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-osman-gazi-yuzer-uretim-platformunu-birkac-gun-icerisinde-devreye-alacagiz-964753.html",
-   "tarih": "2026-11-28T16:13:00.000Z",
-   "ozet": "Gabar'da 2027'de günlük 100 bin varilin üzerinde petrol üreteceklerini belirten Bakan Bayraktar, \"Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde, aralık ayı içerisinde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Işıkhan: Önümüzdeki yıl çalışma hayatımız açısından yoğun bir yıl olacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/isikhan-onumuzdeki-yil-calisma-hayatimiz-acisindan-yogun-bir-yil-olacak-964747.html",
-   "tarih": "2026-11-28T12:13:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan, \"Önümüzdeki yıl çalışma hayatımız açısından yoğun bir yıl olacak. 2027 yılında hem kamu işçilerimizi ilgilendiren 'Kamu Toplu İş…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'nin yumurta üretimi yüzde 20 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-yumurta-uretimi-yuzde-20-artti-964734.html",
-   "tarih": "2026-11-28T09:20:00.000Z",
-   "ozet": "Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, Türkiye'nin yumurta üretiminde dünyada 9'uncu, Avrupa'da ise 2'nci sırada yer aldığını belirterek, üretimin geçen yıla göre yüzde 20…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Turistik ErzurumKars Bölgesel Treni için bilet satışları başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basladi-964733.html",
-   "tarih": "2026-11-28T09:16:00.000Z",
-   "ozet": "Turistik Erzurum-Kars Bölgesel Treni'nin yeni sezon biletleri TCDD Taşımacılık e-bilet sistemi üzerinden satışa sunuldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bütçe görüşmelerinde sıra Genel Kurul'da",
-   "link": "https://www.trthaber.com/haber/ekonomi/butce-gorusmelerinde-sira-genel-kurulda-964723.html",
-   "tarih": "2026-11-28T07:46:00.000Z",
-   "ozet": "Türkiye Büyük Millet Meclisi'nde 2027 yılı bütçe görüşmelerinin komisyon aşaması tamamlandı. Yaklaşık bir ay süren görüşmelerin ardından bütçe maratonu, 7 Aralık'ta Genel Kurul'da…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Konaklama vergisinde yüzde 1 uygulaması uzatıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/konaklama-vergisinde-yuzde-1-uygulamasi-uzatildi-964713.html",
-   "tarih": "2026-11-28T05:53:00.000Z",
-   "ozet": "Konaklama vergisi 2027 sonuna kadar yüzde 1 olarak uygulanacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK'den 55,3 milyon liralık idari para cezası",
-   "link": "https://www.trthaber.com/haber/ekonomi/spkden-553-milyon-liralik-idari-para-cezasi-964705.html",
-   "tarih": "2026-11-27T21:59:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), 3 gerçek ve 7 tüzel kişiye toplam 55 milyon 345 bin 53 lira idari para cezası uygulanmasına karar verdi.",
    "kaynak": "TRT Haber"
   }
  ]
