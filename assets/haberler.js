@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-04T07:10:15.115Z",
+ "guncellendi": "2026-12-04T16:00:16.185Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-965480.html",
+   "tarih": "2026-12-04T15:26:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altının kilogram fiyatı 6 milyon 72 bin liraya düştü",
+   "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-72-bin-liraya-dustu-965471.html",
+   "tarih": "2026-12-04T13:49:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 72 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Madencilik Şurası'nın hazırlıkları kapsamında 7 ilde çalıştay yapılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/madencilik-surasinin-hazirliklari-kapsaminda-7-ilde-calistay-yapilacak-965465.html",
+   "tarih": "2026-12-04T12:16:00.000Z",
+   "ozet": "Türkiye'nin 2040'a yönelik madencilik stratejisi ve vizyonunu oluşturmak amacıyla 34 yıl aradan sonra düzenlenmesi planlanan 3. Madencilik Şurası'nın hazırlıkları kapsamında, 7…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurulu'ndan VFS hakkında soruşturma ve geçici tedbir kararı",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-vfs-hakkinda-sorusturma-ve-gecici-tedbir-karari-965464.html",
+   "tarih": "2026-12-04T12:05:00.000Z",
+   "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında hakim durumunu kötüye kullandığı gerekçesiyle soruşturma açılmasına ve geçici tedbir uygulanmasına…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurumu, VFS hakkında soruşturma başlattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-vfs-hakkinda-sorusturma-baslatti-965456.html",
+   "tarih": "2026-12-04T11:48:00.000Z",
+   "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında soruşturma açılmasına ve geçici tedbir uygulanmasına karar verdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakanlık, 13 bin 373 hektar maden sahasını rehabilite etti",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakanlik-13-bin-373-hektar-maden-sahasini-rehabilite-etti-965449.html",
+   "tarih": "2026-12-04T10:56:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bugüne kadar 13 bin 373 hektar maden sahasını rehabilite ettiklerini belirterek, \"Yaklaşık 18 bin futbol sahası…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye komşularına 11 ayda 26 milyar dolarlık ihracat yaptı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-965442.html",
+   "tarih": "2026-12-04T09:13:00.000Z",
+   "ozet": "Türkiye'nin komşuları Azerbaycan, Bulgaristan, Gürcistan, Irak, İran, Suriye ve Yunanistan'a yaptığı ihracat, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 3…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kamunun bilgi ve iletişim teknolojileri yatırımları hız kesmedi",
+   "link": "https://www.trthaber.com/haber/ekonomi/kamunun-bilgi-ve-iletisim-teknolojileri-yatirimlari-hiz-kesmedi-965441.html",
+   "tarih": "2026-12-04T09:08:00.000Z",
+   "ozet": "Türkiye'de kamu kurumlarının bilgi ve iletişim teknolojileri (BİT) yatırımları için bu yıl 328 projeye ödenek ayrılırken, Bilgi Teknolojileri ve İletişim Kurumu (BTK), 7 milyar…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Araç muayenesinde yapay zeka destekli yeni dönem 2027'de başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/arac-muayenesinde-yapay-zeka-destekli-yeni-donem-2027de-basliyor-965436.html",
+   "tarih": "2026-12-04T08:55:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, araç muayenesinde Ağustos 2027 itibarıyla tamamen otomasyona dayalı yeni sisteme geçileceğini açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul'da kiralık sosyal konut dönemi başlıyor: İşte başvuru şartları",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbulda-kiralik-sosyal-konut-donemi-basliyor-iste-basvuru-sartlari-965432.html",
+   "tarih": "2026-12-04T07:44:00.000Z",
+   "ozet": "İstanbul'da dar gelirli vatandaşlara yönelik 15 bin kiralık sosyal konut projesinin ilk etabında tahsis edilecek 1071 konuta ilişkin usul ve esaslar belirlendi. TOKİ tarafından…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Küresel piyasalarda kritik cuma",
    "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-kritik-cuma-965420.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyon-rakamlari-bugun-aciklanacak-965257.html",
    "tarih": "2026-12-02T21:12:00.000Z",
    "ozet": "Kasım ayına ilişkin enflasyon rakamları bugün açıklanacak. Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-turkiye-lngnin-avrupaya-acilan-kapisi-olabilir-965222.html",
-   "tarih": "2026-12-02T13:34:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, sıvılaştırılmış doğal gazı (LNG), Türkiye'yi güçlü bir bölgesel doğal gaz merkezine dönüştürmenin temel araçlarından biri…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Beyaz eşya ve elektrikli ev aletleri sektöründeki iki teşebbüse rekabet soruşturması",
-   "link": "https://www.trthaber.com/haber/ekonomi/beyaz-esya-ve-elektrikli-ev-aletleri-sektorundeki-iki-tesebbuse-rekabet-sorusturmasi-965221.html",
-   "tarih": "2026-12-02T13:25:00.000Z",
-   "ozet": "Rekabet Kurulu, beyaz eşya ve elektrikli ev aletleri sektöründe faaliyet gösteren BSH Ev Aletleri Sanayi ve Ticaret AŞ ile Çetinler Dayanıklı Tüketim Malları San. ve Tic. Ltd…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Deprem konutlarında peşin ödeme indiriminin ayrıntıları belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/deprem-konutlarinda-pesin-odeme-indiriminin-ayrintilari-belli-oldu-965212.html",
-   "tarih": "2026-12-02T12:30:00.000Z",
-   "ozet": "Afet ve Acil Durum Yönetimi (AFAD) Başkanlığı Barınma ve Yapım İşleri Genel Müdürü Elif Bağ, deprem konutlarında borcunu peşin ödemeyi tercih eden tüm hak sahiplerine yüzde 74…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Euro Bölgesi'nde işsizlik ekimde yüzde 6,6'ya yükseldi",
-   "link": "https://www.trthaber.com/haber/ekonomi/euro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi-965205.html",
-   "tarih": "2026-12-02T12:08:00.000Z",
-   "ozet": "Euro Bölgesi'nde mevsim etkisinden arındırılmış işsizlik oranı ekim ayında bir önceki aya göre 0,1 puan artarak yüzde 6,6'ya çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ekonomik büyümede en güçlü katkılardn biri bilgi ve iletişimden geldi",
-   "link": "https://www.trthaber.com/haber/ekonomi/ekonomik-buyumede-en-guclu-katkilardn-biri-bilgi-ve-iletisimden-geldi-965198.html",
-   "tarih": "2026-12-02T11:44:00.000Z",
-   "ozet": "Türkiye ekonomisi yılın üçüncü çeyreğinde yüzde 3 büyürken, bilgi ve iletişim faaliyetleri yüzde 7,7 ile büyümeye en fazla katma değer sağlayan ikinci sektör olarak öne çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Serbest bölgelerde yüksek katma değerli üretim faaliyetleri yaygınlaştırılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerde-yuksek-katma-degerli-uretim-faaliyetleri-yayginlastirilacak-965193.html",
-   "tarih": "2026-12-02T10:54:00.000Z",
-   "ozet": "Türkiye'deki serbest bölgelerde gelecek yıl AR-GE ve yenilikçilik alanında atılacak adımlarla yüksek katma değerli ihracata yönelik üretim faaliyetlerinin yaygınlaştırılması…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Togg T10X dört aydır zirveyi bırakmıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/togg-t10x-dort-aydir-zirveyi-birakmiyor-965190.html",
-   "tarih": "2026-12-02T10:46:00.000Z",
-   "ozet": "Togg T10X, kasım ayında 4 bin 265 adetlik satışla Türkiye'de en çok tercih edilen otomobil oldu. Model, böylece ağustos ayından bu yana sürdürdüğü pazar liderliğini üst üste…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımda yüzde 19'luk büyüme gıda arzını güçlendirecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimda-yuzde-19luk-buyume-gida-arzini-guclendirecek-965187.html",
-   "tarih": "2026-12-02T10:12:00.000Z",
-   "ozet": "Tarım ve tohumculuk sektörü temsilcileri, tarımsal üretimdeki güçlü artışın iç piyasada gıda arzını destekleyerek gıda enflasyonu üzerindeki baskıları azaltacağını belirtti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Şeker piyasasında tatlı günler sona erdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/seker-piyasasinda-tatli-gunler-sona-erdi-965168.html",
-   "tarih": "2026-12-02T08:47:00.000Z",
-   "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul'da fiyatı en çok artan ve azalan ürünler belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbulda-fiyati-en-cok-artan-ve-azalan-urunler-belirlendi-965164.html",
-   "tarih": "2026-12-02T08:42:00.000Z",
-   "ozet": "İstanbul'da kasım ayında fiyatı en çok artan ve azalan ürünler belli oldu. Fiyatı en çok yükselen ürün patlıcan olurken fiyatı en çok düşen ise uçak bileti oldu.",
    "kaynak": "TRT Haber"
   }
  ]
