@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-04T16:00:16.185Z",
+ "guncellendi": "2026-12-04T23:18:03.392Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Bolat: TDT üyeleriyle dış ticaret hacmimiz yaklaşık 25 kat arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-tdt-uyeleriyle-dis-ticaret-hacmimiz-yaklasik-25-kat-artti-965495.html",
+   "tarih": "2026-12-04T19:33:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat, \"Türkiye olarak, Türk Dünyası ile ticari ilişkilerimiz son yirmi yılda çok güçlü bir ivme kazanmıştır. 2002'de TDT üyeleriyle yalnızca 871 milyon dolar…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tarımsal destek ödemesi bugün yapılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-965491.html",
+   "tarih": "2026-12-04T18:18:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon liralık tarımsal destek ödemesinin bugün yapılacağını açıkladı.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Borsa günü yükselişle tamamladı",
    "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-965480.html",
@@ -31,13 +45,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-vfs-hakkinda-sorusturma-ve-gecici-tedbir-karari-965464.html",
    "tarih": "2026-12-04T12:05:00.000Z",
    "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında hakim durumunu kötüye kullandığı gerekçesiyle soruşturma açılmasına ve geçici tedbir uygulanmasına…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet Kurumu, VFS hakkında soruşturma başlattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-vfs-hakkinda-sorusturma-baslatti-965456.html",
-   "tarih": "2026-12-04T11:48:00.000Z",
-   "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında soruşturma açılmasına ve geçici tedbir uygulanmasına karar verdi.",
    "kaynak": "TRT Haber"
   },
   {
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak-965281.html",
    "tarih": "2026-12-03T05:55:00.000Z",
    "ozet": "Karayolları Genel Müdürlüğü (KGM), 14 sözleşmeli personel istihdam edecek. KGM'nin konuya ilişkin ilanı, Resmi Gazete'de yayımlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kasım ayı enflasyon rakamları bugün açıklanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyon-rakamlari-bugun-aciklanacak-965257.html",
-   "tarih": "2026-12-02T21:12:00.000Z",
-   "ozet": "Kasım ayına ilişkin enflasyon rakamları bugün açıklanacak. Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak…",
    "kaynak": "TRT Haber"
   }
  ]
