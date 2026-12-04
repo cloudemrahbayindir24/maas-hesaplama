@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-03T09:07:44.184Z",
+ "guncellendi": "2026-12-04T07:10:15.115Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Küresel piyasalarda kritik cuma",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-kritik-cuma-965420.html",
+   "tarih": "2026-12-04T06:58:00.000Z",
+   "ozet": "Küresel piyasalar, dijital varlıkların güvenliğine ve yapay zeka yatırımlarının karlılığına ilişkin endişelerle negatif seyrederken, gözler bugün ABD'de açıklanacak tarım dışı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965418.html",
+   "tarih": "2026-12-04T06:57:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 975 liradan işlem görüyor. Çeyrek altın 10 bin 40 liradan, Cumhuriyet altını 39 bin 915 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hayvan nakillerinde GPS ve refah düzenlemelerine erteleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/hayvan-nakillerinde-gps-ve-refah-duzenlemelerine-erteleme-965408.html",
+   "tarih": "2026-12-04T06:11:00.000Z",
+   "ozet": "Hayvan nakliyesinde kullanılan araçların Küresel Konumlama Sistemi (GPS) ile donatılmasına ilişkin geçiş süreci 31 Aralık 2028'e kadar uzatıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
+   "tarih": "2026-12-03T17:59:00.000Z",
+   "ozet": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+   "tarih": "2026-12-03T17:35:00.000Z",
+   "ozet": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü artışla kapattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965358.html",
+   "tarih": "2026-12-03T14:14:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 195 bin liraya çıktı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Şimşek kasım ayı dış ticaret verilerini değerlendirdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kasim-ayi-dis-ticaret-verilerini-degerlendirdi-965341.html",
+   "tarih": "2026-12-03T11:47:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ılımlı iç talep, enerjide yerli ve yenilenebilir kaynak kullanımının artması, altın ithalatındaki düşüş ve ihracattaki dirençli seyir…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Cevdet Yılmaz: Yıllıklandırılmış ihracatımız Cumhuriyet tarihimizin en yüksek seviyesine yükseldi",
+   "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi-965339.html",
+   "tarih": "2026-12-03T11:38:00.000Z",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Kasım ayında ihracatımız geçen yılın aynı ayına göre yüzde 9,1 artarak 24,6 milyar dolara ulaşırken, yıllıklandırılmış ihracatımız 287,7…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "DKMP'ye 406 sözleşmeli personel alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/dkmpye-406-sozlesmeli-personel-alacak-965333.html",
+   "tarih": "2026-12-03T11:02:00.000Z",
+   "ozet": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün (DKMP) merkez ve taşra teşkilatında görev yapmak üzere 406 sözleşmeli personel alımı gerçekleştirilecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TPAO'nun yerlileştirme kapsamındaki alımlarıyla yüzde 35 tasarruf sağlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/tpaonun-yerlilestirme-kapsamindaki-alimlariyla-yuzde-35-tasarruf-saglandi-965321.html",
+   "tarih": "2026-12-03T09:45:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-965311.html",
@@ -76,13 +146,6 @@ window.HABERLER = {
    "kaynak": "TRT Haber"
   },
   {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965228.html",
-   "tarih": "2026-12-02T14:17:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 60 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
    "baslik": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-turkiye-lngnin-avrupaya-acilan-kapisi-olabilir-965222.html",
    "tarih": "2026-12-02T13:34:00.000Z",
@@ -150,69 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/istanbulda-fiyati-en-cok-artan-ve-azalan-urunler-belirlendi-965164.html",
    "tarih": "2026-12-02T08:42:00.000Z",
    "ozet": "İstanbul'da kasım ayında fiyatı en çok artan ve azalan ürünler belli oldu. Fiyatı en çok yükselen ürün patlıcan olurken fiyatı en çok düşen ise uçak bileti oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
-   "link": "https://www.trthaber.com/haber/ekonomi/abde-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-965162.html",
-   "tarih": "2026-12-02T08:04:00.000Z",
-   "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığından taksitle alışveriş uyarısı: Sözleşme ve senetlere dikkat",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-taksitle-alisveris-uyarisi-sozlesme-ve-senetlere-dikkat-965140.html",
-   "tarih": "2026-12-02T07:19:00.000Z",
-   "ozet": "Ticaret Bakanlığı, taksitle alışveriş yaparken tüketicileri ürünün peşin ve taksitli satış fiyatından cayma hakkı koşullarına kadar tüm bilgileri kontrol ederek karar vermeleri…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Otomobil ve hafif ticari araç pazarı daraldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/otomobil-ve-hafif-ticari-arac-pazari-daraldi-965138.html",
-   "tarih": "2026-12-02T07:11:00.000Z",
-   "ozet": "Türkiye'de otomobil ve hafif ticari araç satışları, ocak-kasım döneminde yıllık bazda yüzde 16,91 daralarak 977 bin 818 oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek Londra'da MSCI'nın teknik heyetiyle görüştü",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-londrada-mscinin-teknik-heyetiyle-gorustu-965137.html",
-   "tarih": "2026-12-02T07:10:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da küresel endeks sağlayıcısı MSCI'nın teknik heyetiyle bir araya geldi. Görüşmede, Türkiye'nin sermaye piyasalarında şeffaflık…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne 11.166,13 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1116613-puandan-basladi-965132.html",
-   "tarih": "2026-12-02T07:01:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,23 yükselişle 11.166,13 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne nasıl başladı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-nasil-basladi-iste-fiyatlar-965125.html",
-   "tarih": "2026-12-02T06:22:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 884 liradan işlem görüyor. Çeyrek altın 9 bin 951 liradan, cumhuriyet altını 39 bin 553 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
-   "link": "https://www.trthaber.com/haber/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti-965088.html",
-   "tarih": "2026-12-01T20:17:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), A1 Capital, Bulls ve Pardus portföy yönetim şirketlerinin kurucusu olduğu toplam 26 fonun alım ve satım işlemlerine yeniden açıldığını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "ASELSAN'dan Şili'de insansız deniz sistemlerinde iş birliği",
-   "link": "https://www.trthaber.com/haber/ekonomi/aselsandan-silide-insansiz-deniz-sistemlerinde-is-birligi-965081.html",
-   "tarih": "2026-12-01T17:26:00.000Z",
-   "ozet": "ASELSAN ile Şili'nin devlet gemi inşa şirketi ASMAR, ortak geliştirdikleri KAUX İnsansız Su Üstü Aracı'nın (USV) geliştirilmesi ve üretimine yönelik işbirliği anlaşması imzaladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SEDDK, sigorta eksperlerinin atama ve raporlama sürelerini yeniden düzenledi",
-   "link": "https://www.trthaber.com/haber/ekonomi/seddk-sigorta-eksperlerinin-atama-ve-raporlama-surelerini-yeniden-duzenledi-965074.html",
-   "tarih": "2026-12-01T15:44:00.000Z",
-   "ozet": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (SEDDK), sigorta eksperlerinin atanması, araçların incelenmesi ve raporların hazırlanmasına ilişkin süreleri yeniden…",
    "kaynak": "TRT Haber"
   }
  ]
