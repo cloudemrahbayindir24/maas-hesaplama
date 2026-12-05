@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-05T13:25:52.700Z",
+ "guncellendi": "2026-12-05T22:43:03.343Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Şimşek: 2027'nin başında birçok alanda reformu Meclise sunacağız",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027nin-basinda-bircok-alanda-reformu-meclise-sunacagiz-965562.html",
+   "tarih": "2026-12-05T16:00:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, başta sermaye piyasaları olmak üzere birçok alanda reformu Meclise sunacaklarını; reformlara ve kural bazlı uygulamalara kararlılıkla devam…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
    "link": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi-965339.html",
    "tarih": "2026-12-03T11:38:00.000Z",
    "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Kasım ayında ihracatımız geçen yılın aynı ayına göre yüzde 9,1 artarak 24,6 milyar dolara ulaşırken, yıllıklandırılmış ihracatımız 287,7…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DKMP'ye 406 sözleşmeli personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/dkmpye-406-sozlesmeli-personel-alacak-965333.html",
-   "tarih": "2026-12-03T11:02:00.000Z",
-   "ozet": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün (DKMP) merkez ve taşra teşkilatında görev yapmak üzere 406 sözleşmeli personel alımı gerçekleştirilecek.",
    "kaynak": "TRT Haber"
   }
  ]
