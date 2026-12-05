@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-04T23:18:03.392Z",
+ "guncellendi": "2026-12-05T13:25:52.700Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
+   "link": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
+   "tarih": "2026-12-05T10:42:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Uluslararası Havalimanları Konseyi Avrupa Bölgesinin 2026 yılı ekim ayı hava trafik verilerine göre, İstanbul Havalimanı'nın 7,52…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'nin otoyol ağı 4 bin kilometreyi aşacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-otoyol-agi-4-bin-kilometreyi-asacak-965538.html",
+   "tarih": "2026-12-05T10:00:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye'de otoyol ağıyla 30 şehre ulaşım imkanı sağlandığını belirterek, \"Ülkemizdeki otoyol uzunluğunu 2028'de 4 bin 297…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar Fed'in faiz kararına odaklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-965536.html",
+   "tarih": "2026-12-05T09:32:00.000Z",
+   "ozet": "Küresel piyasalarda bu hafta makroekonomik veriler, jeopolitik gelişmeler ve dijital varlıkların güvenliği ile yapay zeka yatırımlarının karlılığına ilişkin endişeler…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ankara'dan 11 ayda 17,6 milyar dolarlık ihracat",
+   "link": "https://www.trthaber.com/haber/ekonomi/ankaradan-11-ayda-176-milyar-dolarlik-ihracat-965533.html",
+   "tarih": "2026-12-05T09:31:00.000Z",
+   "ozet": "Ankara'dan bu yılın 11 aylık döneminde yapılan ihracat, geçen yılın aynı dönemine göre yüzde 21,9 artarak 17 milyar 647 milyon 663 bin dolara yükseldi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yılın son faiz kararı perşembe günü açıklanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-persembe-gunu-aciklanacak-965529.html",
+   "tarih": "2026-12-05T09:15:00.000Z",
+   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Aralık ayı yaşlı ve engelli aylıkları hesaplara yatırılmaya başlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-baslandi-965515.html",
+   "tarih": "2026-12-05T07:35:00.000Z",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, aralık ayında 1 milyon 292 bin 613 vatandaşın hesabına toplam 9,4 milyar lira yaşlı ve engelli aylığı ödemesinin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Dış ticaret denetimlerinde 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/dis-ticaret-denetimlerinde-186-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi-965512.html",
+   "tarih": "2026-12-05T07:08:00.000Z",
+   "ozet": "Ticaret Bakanlığı bu yılın 11 ayında dış ticaret işlemleri kapsamında yapılan sonradan ve ikincil kontrol denetimleri sonucunda toplam 18,6 milyar liralık ek tahakkuk ve ceza…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul ve Gümüşhane'deki bazı taşınmazlar acele kamulaştırılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-ve-gumushanedeki-bazi-tasinmazlar-acele-kamulastirilacak-965510.html",
+   "tarih": "2026-12-05T05:56:00.000Z",
+   "ozet": "İstanbul ve Gümüşhane'de yürütülen projeler nedeniyle bazı taşınmazların acele kamulaştırılması kararlaştırıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tek kullanımlık plastik ürünler yasaklanıyor: Takvim belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-965507.html",
+   "tarih": "2026-12-05T03:41:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca hazırlanan \"Tek Kullanımlık Plastiklere İlişkin Yönetmelik\" ile okso-bozunur plastikler başta olmak üzere birçok tek…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Dağlıoğlu: Dijital etki oluşturmada teknoloji girişimlerinin katkısı olduğunu görüyoruz",
+   "link": "https://www.trthaber.com/haber/ekonomi/daglioglu-dijital-etki-olusturmada-teknoloji-girisimlerinin-katkisi-oldugunu-goruyoruz-965502.html",
+   "tarih": "2026-12-04T21:43:00.000Z",
+   "ozet": "Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, yakın zamanda bir ulusal yapay zeka yol haritası açıklandığını anımsatarak, \"5 milyon vatandaşımızın yapay zeka…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bolat: TDT üyeleriyle dış ticaret hacmimiz yaklaşık 25 kat arttı",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-tdt-uyeleriyle-dis-ticaret-hacmimiz-yaklasik-25-kat-artti-965495.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/dkmpye-406-sozlesmeli-personel-alacak-965333.html",
    "tarih": "2026-12-03T11:02:00.000Z",
    "ozet": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü'nün (DKMP) merkez ve taşra teşkilatında görev yapmak üzere 406 sözleşmeli personel alımı gerçekleştirilecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TPAO'nun yerlileştirme kapsamındaki alımlarıyla yüzde 35 tasarruf sağlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tpaonun-yerlilestirme-kapsamindaki-alimlariyla-yuzde-35-tasarruf-saglandi-965321.html",
-   "tarih": "2026-12-03T09:45:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-965311.html",
-   "tarih": "2026-12-03T08:25:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, bugün açıklanan aylık 1,11 olan enflasyon verisiyle ilgili, \"Son 30 aydır kesintisiz gerileyen yıllık kira enflasyonu kasımda yüzde 38,6…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'nin kültürel hizmet ihracatı 2,4 milyar dolara yaklaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-kulturel-hizmet-ihracati-24-milyar-dolara-yaklasti-965309.html",
-   "tarih": "2026-12-03T08:24:00.000Z",
-   "ozet": "Türkiye'nin kültürel hizmet ihracatı, 2025'te bir önceki yıla göre yüzde 35,4 artarak 1 milyar 743,1 milyon dolardan 2 milyar 359,5 milyon dolara çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kasım ihracatı 24,6 milyar dolara ulaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ihracati-246-milyar-dolara-ulasti-965300.html",
-   "tarih": "2026-12-03T07:57:00.000Z",
-   "ozet": "Ticaret Bakanı Bolat, kasımda mal ihracatının geçen yılın aynı dönemine göre yüzde 9,1 artarak 24,6 milyar dolara yükseldiğini bildirdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kasımda fiyatı en çok artan ve azalan ürünler belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/kasimda-fiyati-en-cok-artan-ve-azalan-urunler-belli-oldu-965296.html",
-   "tarih": "2026-12-03T07:36:00.000Z",
-   "ozet": "Tüketici fiyatları bazında kasımda en yüksek fiyat artışı yüzde 23,14 ile kişisel ulaşım araçları için diğer yakıtlarda görülürken en çok ucuzlayan ürün yüzde 13,19 ile içecek…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Memur ve memur emeklisinin 5 aylık zam oranı belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/memur-ve-memur-emeklisinin-5-aylik-zam-orani-belli-oldu-965293.html",
-   "tarih": "2026-12-03T07:08:00.000Z",
-   "ozet": "Türkiye İstatistik Kurumu (TÜİK) tarafından kasım ayı enflasyon verilerinin açıklanmasıyla, memur ve memur emeklilerinin 5 aylık zam oranı yüzde 7,45, SSK ve Bağ-Kur emeklilerinin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne 11.145,66 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1114566-puandan-basladi-965292.html",
-   "tarih": "2026-12-03T07:04:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,34 yükselişle 11.145,66 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kasım enflasyonu açıklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kasim-enflasyonu-aciklandi-965288.html",
-   "tarih": "2026-12-03T07:00:00.000Z",
-   "ozet": "Tüketici Fiyat Endeksi (TÜFE), kasımda aylık bazda yüzde 1,11, yıllık bazda yüzde 30,08 oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne yükselişle başladı, işte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-iste-fiyatlar-965287.html",
-   "tarih": "2026-12-03T06:54:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 5 bin 990 liradan işlem görüyor. Çeyrek altın 10 bin 67 liradan, Cumhuriyet altını 40 bin 40 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak-965281.html",
-   "tarih": "2026-12-03T05:55:00.000Z",
-   "ozet": "Karayolları Genel Müdürlüğü (KGM), 14 sözleşmeli personel istihdam edecek. KGM'nin konuya ilişkin ilanı, Resmi Gazete'de yayımlandı.",
    "kaynak": "TRT Haber"
   }
  ]
