@@ -1,10 +1,31 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-05T22:43:03.343Z",
+ "guncellendi": "2026-12-06T13:36:56.275Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Asya Kalkınma Bankası'ndan Türkiye'ye 3,1 milyar dolar finansman",
+   "link": "https://www.trthaber.com/haber/ekonomi/asya-kalkinma-bankasindan-turkiyeye-31-milyar-dolar-finansman-965615.html",
+   "tarih": "2026-12-06T12:40:00.000Z",
+   "ozet": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hava yolu yolcu sayısı 234,7 milyona ulaştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/hava-yolu-yolcu-sayisi-2347-milyona-ulasti-965597.html",
+   "tarih": "2026-12-06T08:48:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yılın 11 ayında direkt transit yolcularla birlikte toplam 234,7 milyon yolcuya hizmet verildiğini açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Dünya turizminde Türkiye zirveye yaklaştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/dunya-turizminde-turkiye-zirveye-yaklasti-965596.html",
+   "tarih": "2026-12-06T08:41:00.000Z",
+   "ozet": "Küresel turizmde son 25 yılda yaşanan değişimle Türkiye, 2000 yılında ilk 15 ülke arasında dahi yer almazken 2025'te 62 milyon uluslararası ziyaretçiyle dünyanın en çok turist…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Şimşek: 2027'nin başında birçok alanda reformu Meclise sunacağız",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027nin-basinda-bircok-alanda-reformu-meclise-sunacagiz-965562.html",
@@ -192,27 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
    "tarih": "2026-12-03T17:35:00.000Z",
    "ozet": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü artışla kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965358.html",
-   "tarih": "2026-12-03T14:14:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 195 bin liraya çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek kasım ayı dış ticaret verilerini değerlendirdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kasim-ayi-dis-ticaret-verilerini-degerlendirdi-965341.html",
-   "tarih": "2026-12-03T11:47:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ılımlı iç talep, enerjide yerli ve yenilenebilir kaynak kullanımının artması, altın ithalatındaki düşüş ve ihracattaki dirençli seyir…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Cevdet Yılmaz: Yıllıklandırılmış ihracatımız Cumhuriyet tarihimizin en yüksek seviyesine yükseldi",
-   "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi-965339.html",
-   "tarih": "2026-12-03T11:38:00.000Z",
-   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Kasım ayında ihracatımız geçen yılın aynı ayına göre yüzde 9,1 artarak 24,6 milyar dolara ulaşırken, yıllıklandırılmış ihracatımız 287,7…",
    "kaynak": "TRT Haber"
   }
  ]
