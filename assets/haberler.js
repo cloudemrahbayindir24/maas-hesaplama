@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-06T13:36:56.275Z",
+ "guncellendi": "2026-12-06T22:48:44.455Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Sakarya ve Kocaeli'ye yeni yatırımla ilave içme suyu sağlanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/sakarya-ve-kocaeliye-yeni-yatirimla-ilave-icme-suyu-saglanacak-965628.html",
+   "tarih": "2026-12-06T16:02:00.000Z",
+   "ozet": "Bakan Yumaklı, Ballıkaya Barajı'ndan Sakarya ve Kocaeli'ye içme suyu ulaştırılması amacıyla 8 milyar lirayı aşan yatırım yapılacağını söyledi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Asya Kalkınma Bankası'ndan Türkiye'ye 3,1 milyar dolar finansman",
    "link": "https://www.trthaber.com/haber/ekonomi/asya-kalkinma-bankasindan-turkiyeye-31-milyar-dolar-finansman-965615.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
    "tarih": "2026-12-03T17:59:00.000Z",
    "ozet": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
-   "tarih": "2026-12-03T17:35:00.000Z",
-   "ozet": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
    "kaynak": "TRT Haber"
   }
  ]
