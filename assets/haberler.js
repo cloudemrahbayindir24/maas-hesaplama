@@ -1,10 +1,73 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-06T22:48:44.455Z",
+ "guncellendi": "2026-12-07T15:31:51.388Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Bolat, Toyota Motor Avrupa Başkanı Yoshihiro Nakata ile görüştü",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-toyota-motor-avrupa-baskani-yoshihiro-nakata-ile-gorustu-965718.html",
+   "tarih": "2026-12-07T11:51:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat, Türkiye'nin otomotiv sanayiinin, Avrupa Birliği (AB) Sanayi Hızlandırma Yasası kapsamına, tüm hükümleri itibarıyla dahil edilmesini sağlamak amacıyla…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Şimşek: Harcama disiplinini devam ettireceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-harcama-disiplinini-devam-ettirecegiz-965710.html",
+   "tarih": "2026-12-07T10:19:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'de maliye politikasında neler yapacaklarına ilişkin, \"Harcama disiplinini devam ettireceğiz, kayıt dışılıkla mücadeleye ve vergi…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye çimento ihracatında dünya ikincisi",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-cimento-ihracatinda-dunya-ikincisi-965706.html",
+   "tarih": "2026-12-07T10:06:00.000Z",
+   "ozet": "Türkiye Çimento Sanayicileri Birliği (TÜRKÇİMENTO) Başkanı Adil Sani Konukoğlu, Türkiye'nin çimento üretiminde dünyada ilk 5'te, ihracatında ise ikinci sırada yer aldığını söyledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "ASELSAN, 100 ülkede Türk mühendisliğinin imzasını taşıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/aselsan-100-ulkede-turk-muhendisliginin-imzasini-tasiyor-965700.html",
+   "tarih": "2026-12-07T09:28:00.000Z",
+   "ozet": "ASELSAN'ın ürün ve sistemlerini ihraç ettiği ülke sayısı 100'e yükseldi. Şirket, yüksek teknolojiye dayalı ürünleriyle küresel pazardaki varlığını genişletirken bazı ileri…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sanayide çalışan kişi başına üretim endeksi arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/sanayide-calisan-kisi-basina-uretim-endeksi-artti-965690.html",
+   "tarih": "2026-12-07T08:23:00.000Z",
+   "ozet": "Sanayide çalışan kişi başına üretim endeksi, yılın üçüncü çeyreğinde geçen yılın aynı dönemine göre yüzde 1,5 artış gösterdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatları güne nasıl başladı? İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlari-gune-nasil-basladi-iste-fiyatlar-965676.html",
+   "tarih": "2026-12-07T07:01:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 175 liradan işlem görüyor. Çeyrek altın 10 bin 328 liradan, Cumhuriyet altını 41 bin 50 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gıda işletmelerine kasımda 125 bin 301 denetim yapıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/gida-isletmelerine-kasimda-125-bin-301-denetim-yapildi-965675.html",
+   "tarih": "2026-12-07T06:58:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, kasımda ülke genelinde yaptıkları 125 bin 301 gıda denetimi sonucunda 197,3 milyon lira idari para cezası uyguladıklarını bildirdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar haftaya satış baskısıyla başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-satis-baskisiyla-basladi-965674.html",
+   "tarih": "2026-12-07T06:55:00.000Z",
+   "ozet": "Küresel piyasalar, Nvidia kaynaklı yapay zeka temasına ilişkin endişelerin yatırımcı güvenini olumsuz etkilemeye devam etmesiyle haftaya satış baskısıyla başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "SPK'dan yeni adımlar: Sermaye piyasalarında şeffaflık ve denetim artırılıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/spkdan-yeni-adimlar-sermaye-piyasalarinda-seffaflik-ve-denetim-artiriliyor-965669.html",
+   "tarih": "2026-12-07T06:32:00.000Z",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), pay sahipliği şeffaflığının artırılması, yatırım fonlarına ilişkin düzenlemelerin güçlendirilmesi ve piyasa denetiminin etkinleştirilmesi amacıyla…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Sakarya ve Kocaeli'ye yeni yatırımla ilave içme suyu sağlanacak",
    "link": "https://www.trthaber.com/haber/ekonomi/sakarya-ve-kocaeliye-yeni-yatirimla-ilave-icme-suyu-saglanacak-965628.html",
@@ -150,69 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-vfs-hakkinda-sorusturma-ve-gecici-tedbir-karari-965464.html",
    "tarih": "2026-12-04T12:05:00.000Z",
    "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında hakim durumunu kötüye kullandığı gerekçesiyle soruşturma açılmasına ve geçici tedbir uygulanmasına…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakanlık, 13 bin 373 hektar maden sahasını rehabilite etti",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakanlik-13-bin-373-hektar-maden-sahasini-rehabilite-etti-965449.html",
-   "tarih": "2026-12-04T10:56:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bugüne kadar 13 bin 373 hektar maden sahasını rehabilite ettiklerini belirterek, \"Yaklaşık 18 bin futbol sahası…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye komşularına 11 ayda 26 milyar dolarlık ihracat yaptı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-965442.html",
-   "tarih": "2026-12-04T09:13:00.000Z",
-   "ozet": "Türkiye'nin komşuları Azerbaycan, Bulgaristan, Gürcistan, Irak, İran, Suriye ve Yunanistan'a yaptığı ihracat, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 3…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kamunun bilgi ve iletişim teknolojileri yatırımları hız kesmedi",
-   "link": "https://www.trthaber.com/haber/ekonomi/kamunun-bilgi-ve-iletisim-teknolojileri-yatirimlari-hiz-kesmedi-965441.html",
-   "tarih": "2026-12-04T09:08:00.000Z",
-   "ozet": "Türkiye'de kamu kurumlarının bilgi ve iletişim teknolojileri (BİT) yatırımları için bu yıl 328 projeye ödenek ayrılırken, Bilgi Teknolojileri ve İletişim Kurumu (BTK), 7 milyar…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Araç muayenesinde yapay zeka destekli yeni dönem 2027'de başlıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/arac-muayenesinde-yapay-zeka-destekli-yeni-donem-2027de-basliyor-965436.html",
-   "tarih": "2026-12-04T08:55:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, araç muayenesinde Ağustos 2027 itibarıyla tamamen otomasyona dayalı yeni sisteme geçileceğini açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul'da kiralık sosyal konut dönemi başlıyor: İşte başvuru şartları",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbulda-kiralik-sosyal-konut-donemi-basliyor-iste-basvuru-sartlari-965432.html",
-   "tarih": "2026-12-04T07:44:00.000Z",
-   "ozet": "İstanbul'da dar gelirli vatandaşlara yönelik 15 bin kiralık sosyal konut projesinin ilk etabında tahsis edilecek 1071 konuta ilişkin usul ve esaslar belirlendi. TOKİ tarafından…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalarda kritik cuma",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-kritik-cuma-965420.html",
-   "tarih": "2026-12-04T06:58:00.000Z",
-   "ozet": "Küresel piyasalar, dijital varlıkların güvenliğine ve yapay zeka yatırımlarının karlılığına ilişkin endişelerle negatif seyrederken, gözler bugün ABD'de açıklanacak tarım dışı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965418.html",
-   "tarih": "2026-12-04T06:57:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 975 liradan işlem görüyor. Çeyrek altın 10 bin 40 liradan, Cumhuriyet altını 39 bin 915 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Hayvan nakillerinde GPS ve refah düzenlemelerine erteleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/hayvan-nakillerinde-gps-ve-refah-duzenlemelerine-erteleme-965408.html",
-   "tarih": "2026-12-04T06:11:00.000Z",
-   "ozet": "Hayvan nakliyesinde kullanılan araçların Küresel Konumlama Sistemi (GPS) ile donatılmasına ilişkin geçiş süreci 31 Aralık 2028'e kadar uzatıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-965373.html",
-   "tarih": "2026-12-03T17:59:00.000Z",
-   "ozet": "Togg hisselerinin Türkiye Varlık Fonuna (TVF) devri tamamlandı.",
    "kaynak": "TRT Haber"
   }
  ]
