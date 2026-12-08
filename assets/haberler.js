@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-07T15:31:51.388Z",
+ "guncellendi": "2026-12-08T05:05:55.121Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Cevdet Yılmaz: Türkiye son 24 yılda dünyadan daha hızlı büyüdü",
+   "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-turkiye-son-24-yilda-dunyadan-daha-hizli-buyudu-965758.html",
+   "tarih": "2026-12-08T01:47:00.000Z",
+   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye son 24 yılda dünyadan daha hızlı büyüdü. 238 milyar dolarlık bir ekonomi, bugün 1,8 trilyon dolar seviyesine geldi.\" dedi. Yılmaz…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Alman Audi'den 12 bin 500 kişilik işten çıkarma ve yüzde 20 maaş kesintisi planı",
+   "link": "https://www.trthaber.com/haber/ekonomi/alman-audiden-12-bin-500-kisilik-isten-cikarma-ve-yuzde-20-maas-kesintisi-plani-965744.html",
+   "tarih": "2026-12-07T17:59:00.000Z",
+   "ozet": "Alman otomobil üreticisi Volkswagen Grubu bünyesindeki Audi yönetimi, derinleşen mali kriz ve artan maliyetler nedeniyle 12 bin 500 çalışanı daha işten çıkarmayı ve tüm personelin…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bolat, Toyota Motor Avrupa Başkanı Yoshihiro Nakata ile görüştü",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-toyota-motor-avrupa-baskani-yoshihiro-nakata-ile-gorustu-965718.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-72-bin-liraya-dustu-965471.html",
    "tarih": "2026-12-04T13:49:00.000Z",
    "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 72 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Madencilik Şurası'nın hazırlıkları kapsamında 7 ilde çalıştay yapılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/madencilik-surasinin-hazirliklari-kapsaminda-7-ilde-calistay-yapilacak-965465.html",
-   "tarih": "2026-12-04T12:16:00.000Z",
-   "ozet": "Türkiye'nin 2040'a yönelik madencilik stratejisi ve vizyonunu oluşturmak amacıyla 34 yıl aradan sonra düzenlenmesi planlanan 3. Madencilik Şurası'nın hazırlıkları kapsamında, 7…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet Kurulu'ndan VFS hakkında soruşturma ve geçici tedbir kararı",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-vfs-hakkinda-sorusturma-ve-gecici-tedbir-karari-965464.html",
-   "tarih": "2026-12-04T12:05:00.000Z",
-   "ozet": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. (VFS) hakkında hakim durumunu kötüye kullandığı gerekçesiyle soruşturma açılmasına ve geçici tedbir uygulanmasına…",
    "kaynak": "TRT Haber"
   }
  ]
