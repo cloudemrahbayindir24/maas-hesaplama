@@ -1,10 +1,101 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-08T05:05:55.121Z",
+ "guncellendi": "2026-12-08T19:35:08.822Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "THY'nin taşıdığı yolcu sayısı 11 ayda 88 milyona ulaştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-milyona-ulasti-965876.html",
+   "tarih": "2026-12-08T17:34:00.000Z",
+   "ozet": "Türk Hava Yolları (THY), bu yılın ocak-kasım döneminde yüzde 85,2 dolulukla 88 milyon 700 bin yolcu taşıdı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İŞKUR, 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık etti",
+   "link": "https://www.trthaber.com/haber/ekonomi/iskur-11-ayda-14-milyona-yakin-ise-yerlestirmeye-aracilik-etti-965875.html",
+   "tarih": "2026-12-08T17:23:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumu (İŞKUR) aracılığıyla 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık ettiklerini açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
+   "tarih": "2026-12-08T13:33:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 227 bin liraya çıktı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Fide sektörüne rekabet soruşturmasında 81,4 milyon lira ceza kesildi",
+   "link": "https://www.trthaber.com/haber/ekonomi/fide-sektorune-rekabet-sorusturmasinda-814-milyon-lira-ceza-kesildi-965856.html",
+   "tarih": "2026-12-08T12:28:00.000Z",
+   "ozet": "Rekabet Kurulu, sebze fidesi üretimi sektöründe faaliyet gösteren 16 şirket ve bir birliğe, yürütülen soruşturma sonucunda uzlaşmayla 81,4 milyon lira idari para cezası…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tek kullanımlık plastik yasağı ile 1,5 milyon tonluk emisyon azaltımı hedefleniyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-yasagi-ile-15-milyon-tonluk-emisyon-azaltimi-hedefleniyor-965848.html",
+   "tarih": "2026-12-08T11:20:00.000Z",
+   "ozet": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik ile birçok tek kullanımlık plastik ürünün piyasaya arzı kademeli olarak yasaklanacak. Düzenleme ile yıllık yaklaşık 750 bin tonluk…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yolcu ve yük taşımacılığında yeşil dönüşüm damgası",
+   "link": "https://www.trthaber.com/haber/ekonomi/yolcu-ve-yuk-tasimaciliginda-yesil-donusum-damgasi-965829.html",
+   "tarih": "2026-12-08T09:18:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Net Sıfır Emisyon Yol Haritası ile yolcu ve yük taşımacılığına yeşil dönüşümün yön verdiğini belirterek, \"Demir yolu ve toplu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türk lirasıyla dış ticaret hacmi 11 ayda 1,5 trilyon lirayı aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-lirasiyla-dis-ticaret-hacmi-11-ayda-15-trilyon-lirayi-asti-965811.html",
+   "tarih": "2026-12-08T08:09:00.000Z",
+   "ozet": "Türk lirasıyla dış ticaret hacmi, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 13,9 artarak 1 trilyon 517 milyar 619 milyon liraya ulaştı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücret için ilk toplantı yarın: Tüm taraflara davet gönderdik",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html",
+   "tarih": "2026-12-08T08:00:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantısı için tüm taraflara yazılı davet gönderildiğini, sosyal diyalog sürecinin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kasım ayının en çok kazandıranı mevduat faizi oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayinin-en-cok-kazandirani-mevduat-faizi-oldu-965810.html",
+   "tarih": "2026-12-08T07:48:00.000Z",
+   "ozet": "Tüketici fiyat endeksi (TÜFE) ile indirgendiğinde kasımda en yüksek aylık reel getiri, yüzde 1,76 ile mevduat faizinde (brüt) gerçekleşti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne 10.726,42 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1072642-puandan-basladi-965799.html",
+   "tarih": "2026-12-08T07:20:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,32 yükselişle 10.726,42 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ticaret Bakanlığı 11 ayda 3 milyar 228 milyon lira ceza kesti",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-11-ayda-3-milyar-228-milyon-lira-ceza-kesti-965794.html",
+   "tarih": "2026-12-08T07:00:00.000Z",
+   "ozet": "Ticaret Bakanlığı, tüketicilerin ekonomik refahını korumak amacıyla yılın 11 ayında 440 bin 346 firma ile 51 milyon 594 bin 103 ürünü denetleyerek yaklaşık 3 milyar 228 milyon…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gram altın güne nasıl başladı?",
+   "link": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-nasil-basladi-965789.html",
+   "tarih": "2026-12-08T06:44:00.000Z",
+   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 210 liradan işlem görüyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gözler Merkez Bankası'nın faiz kararında olacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/gozler-merkez-bankasinin-faiz-kararinda-olacak-965775.html",
+   "tarih": "2026-12-08T05:22:00.000Z",
+   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Cevdet Yılmaz: Türkiye son 24 yılda dünyadan daha hızlı büyüdü",
    "link": "https://www.trthaber.com/haber/ekonomi/cevdet-yilmaz-turkiye-son-24-yilda-dunyadan-daha-hizli-buyudu-965758.html",
@@ -122,97 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
    "tarih": "2026-12-05T10:42:00.000Z",
    "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Uluslararası Havalimanları Konseyi Avrupa Bölgesinin 2026 yılı ekim ayı hava trafik verilerine göre, İstanbul Havalimanı'nın 7,52…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'nin otoyol ağı 4 bin kilometreyi aşacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-otoyol-agi-4-bin-kilometreyi-asacak-965538.html",
-   "tarih": "2026-12-05T10:00:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye'de otoyol ağıyla 30 şehre ulaşım imkanı sağlandığını belirterek, \"Ülkemizdeki otoyol uzunluğunu 2028'de 4 bin 297…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar Fed'in faiz kararına odaklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-965536.html",
-   "tarih": "2026-12-05T09:32:00.000Z",
-   "ozet": "Küresel piyasalarda bu hafta makroekonomik veriler, jeopolitik gelişmeler ve dijital varlıkların güvenliği ile yapay zeka yatırımlarının karlılığına ilişkin endişeler…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ankara'dan 11 ayda 17,6 milyar dolarlık ihracat",
-   "link": "https://www.trthaber.com/haber/ekonomi/ankaradan-11-ayda-176-milyar-dolarlik-ihracat-965533.html",
-   "tarih": "2026-12-05T09:31:00.000Z",
-   "ozet": "Ankara'dan bu yılın 11 aylık döneminde yapılan ihracat, geçen yılın aynı dönemine göre yüzde 21,9 artarak 17 milyar 647 milyon 663 bin dolara yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın son faiz kararı perşembe günü açıklanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-persembe-gunu-aciklanacak-965529.html",
-   "tarih": "2026-12-05T09:15:00.000Z",
-   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Aralık ayı yaşlı ve engelli aylıkları hesaplara yatırılmaya başlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-baslandi-965515.html",
-   "tarih": "2026-12-05T07:35:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, aralık ayında 1 milyon 292 bin 613 vatandaşın hesabına toplam 9,4 milyar lira yaşlı ve engelli aylığı ödemesinin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Dış ticaret denetimlerinde 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/dis-ticaret-denetimlerinde-186-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi-965512.html",
-   "tarih": "2026-12-05T07:08:00.000Z",
-   "ozet": "Ticaret Bakanlığı bu yılın 11 ayında dış ticaret işlemleri kapsamında yapılan sonradan ve ikincil kontrol denetimleri sonucunda toplam 18,6 milyar liralık ek tahakkuk ve ceza…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul ve Gümüşhane'deki bazı taşınmazlar acele kamulaştırılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-ve-gumushanedeki-bazi-tasinmazlar-acele-kamulastirilacak-965510.html",
-   "tarih": "2026-12-05T05:56:00.000Z",
-   "ozet": "İstanbul ve Gümüşhane'de yürütülen projeler nedeniyle bazı taşınmazların acele kamulaştırılması kararlaştırıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tek kullanımlık plastik ürünler yasaklanıyor: Takvim belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-965507.html",
-   "tarih": "2026-12-05T03:41:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca hazırlanan \"Tek Kullanımlık Plastiklere İlişkin Yönetmelik\" ile okso-bozunur plastikler başta olmak üzere birçok tek…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Dağlıoğlu: Dijital etki oluşturmada teknoloji girişimlerinin katkısı olduğunu görüyoruz",
-   "link": "https://www.trthaber.com/haber/ekonomi/daglioglu-dijital-etki-olusturmada-teknoloji-girisimlerinin-katkisi-oldugunu-goruyoruz-965502.html",
-   "tarih": "2026-12-04T21:43:00.000Z",
-   "ozet": "Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, yakın zamanda bir ulusal yapay zeka yol haritası açıklandığını anımsatarak, \"5 milyon vatandaşımızın yapay zeka…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bolat: TDT üyeleriyle dış ticaret hacmimiz yaklaşık 25 kat arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-tdt-uyeleriyle-dis-ticaret-hacmimiz-yaklasik-25-kat-artti-965495.html",
-   "tarih": "2026-12-04T19:33:00.000Z",
-   "ozet": "Ticaret Bakanı Ömer Bolat, \"Türkiye olarak, Türk Dünyası ile ticari ilişkilerimiz son yirmi yılda çok güçlü bir ivme kazanmıştır. 2002'de TDT üyeleriyle yalnızca 871 milyon dolar…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımsal destek ödemesi bugün yapılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-965491.html",
-   "tarih": "2026-12-04T18:18:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon liralık tarımsal destek ödemesinin bugün yapılacağını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-965480.html",
-   "tarih": "2026-12-04T15:26:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altının kilogram fiyatı 6 milyon 72 bin liraya düştü",
-   "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-72-bin-liraya-dustu-965471.html",
-   "tarih": "2026-12-04T13:49:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 72 bin liraya geriledi.",
    "kaynak": "TRT Haber"
   }
  ]
