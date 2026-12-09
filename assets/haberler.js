@@ -1,10 +1,101 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-08T19:35:08.822Z",
+ "guncellendi": "2026-12-09T17:58:19.357Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965996.html",
+   "tarih": "2026-12-09T14:18:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 235 bin liraya çıktı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Turistik ErzurumKars Bölgesel Treni kış sezonunu açıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-kis-sezonunu-aciyor-965992.html",
+   "tarih": "2026-12-09T14:00:00.000Z",
+   "ozet": "TCDD Taşımacılık, Turistik Erzurum-Kars Bölgesel Treni'nin 2026-2027 kış sezonu seferlerine 26 Aralık'ta başlayacağını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "MYK, 110 kişilik Ulusal Teknik Uzman Havuzu oluşturacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/myk-110-kisilik-ulusal-teknik-uzman-havuzu-olusturacak-965970.html",
+   "tarih": "2026-12-09T10:56:00.000Z",
+   "ozet": "Mesleki Yeterlilik Kurumu (MYK), ulusal meslek standartları ve ulusal yeterliliklerin hazırlanması, geliştirilmesi ve güncellenmesi ile denetim ve belgelendirme süreçlerinde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tarımsal yatırımlar organize bölgelere yönlendirilecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-yatirimlar-organize-bolgelere-yonlendirilecek-965966.html",
+   "tarih": "2026-12-09T10:38:00.000Z",
+   "ozet": "Tarım ve Orman Bakanlığı, tarımsal üretim ve tarıma dayalı sanayinin organize tarım bölgelerine (OTB) yönlendirilmesi için harekete geçti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Fırıncılar Federasyonu Başkanı Balcı'dan ekmek fiyatlarına ilişkin açıklama",
+   "link": "https://www.trthaber.com/haber/ekonomi/firincilar-federasyonu-baskani-balcidan-ekmek-fiyatlarina-iliskin-aciklama-965963.html",
+   "tarih": "2026-12-09T10:14:00.000Z",
+   "ozet": "Türkiye Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, ekmekte 2027'nin başında üreticiye nefes aldıracak ve tüketiciyi mağdur etmeyecek bir fiyat belirleyeceklerini söyledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel ekonomilerde istihdam zayıflıyor, faiz artışları kapıda",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-ekonomilerde-istihdam-zayifliyor-faiz-artislari-kapida-965949.html",
+   "tarih": "2026-12-09T09:00:00.000Z",
+   "ozet": "Dünyada önde gelen ekonomilerin birçoğunda iş gücü piyasalarına ilişkin artan endişeler küresel büyüme görünümü üzerinde baskı oluştururken, enflasyonist risklerin varlığını…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İnşaat maliyet endeksi ekimde arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/insaat-maliyet-endeksi-ekimde-artti-965934.html",
+   "tarih": "2026-12-09T07:35:00.000Z",
+   "ozet": "İnşaat maliyet endeksi, ekimde aylık bazda yüzde 1,84, yıllık yüzde 31,91 artış gösterdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yılın 11 ayında 53 ilin ihracatı arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/yilin-11-ayinda-53-ilin-ihracati-artti-965928.html",
+   "tarih": "2026-12-09T06:57:00.000Z",
+   "ozet": "Ticaret Bakanlığı, ocak-kasım döneminde 32 ilin ihracatının 1 milyar doların üzerine çıktığını, 53 ilde ihracat artışı yaşandığını açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar Fed'in faiz kararına odaklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-965925.html",
+   "tarih": "2026-12-09T06:48:00.000Z",
+   "ozet": "Küresel piyasalarda, yapay zeka temasına ilişkin devam eden endişelerden dolayı dün teknoloji şirketlerinde görülen yükselişlerin bugün yerini düşüşlere bırakmasıyla satış baskısı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Brent petrolün varili 90,61 dolardan işlem görüyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/brent-petrolun-varili-9061-dolardan-islem-goruyor-965927.html",
+   "tarih": "2026-12-09T06:46:00.000Z",
+   "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,61 dolar seviyesinde bulunuyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-965923.html",
+   "tarih": "2026-12-09T06:44:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 167 liradan işlem görüyor. Çeyrek altın 10 bin 273 liradan, Cumhuriyet altını 40 bin 857 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yılın son faiz kararı yarın açıklanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-yarin-aciklanacak-965904.html",
+   "tarih": "2026-12-09T03:44:00.000Z",
+   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, yarın açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücret mesaisinde ilk toplantı bugün",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-mesaisinde-ilk-toplanti-bugun-965890.html",
+   "tarih": "2026-12-09T02:15:00.000Z",
+   "ozet": "Yeni asgari ücreti belirleme çalışmalarında ilk toplantı, Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde bugün yapılacak. Süreç doğrudan 8 milyona yakın çalışanı, dolaylı…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "THY'nin taşıdığı yolcu sayısı 11 ayda 88 milyona ulaştı",
    "link": "https://www.trthaber.com/haber/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-milyona-ulasti-965876.html",
@@ -17,13 +108,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/iskur-11-ayda-14-milyona-yakin-ise-yerlestirmeye-aracilik-etti-965875.html",
    "tarih": "2026-12-08T17:23:00.000Z",
    "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumu (İŞKUR) aracılığıyla 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık ettiklerini açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
-   "tarih": "2026-12-08T13:33:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 227 bin liraya çıktı.",
    "kaynak": "TRT Haber"
   },
   {
@@ -129,90 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/turkiye-cimento-ihracatinda-dunya-ikincisi-965706.html",
    "tarih": "2026-12-07T10:06:00.000Z",
    "ozet": "Türkiye Çimento Sanayicileri Birliği (TÜRKÇİMENTO) Başkanı Adil Sani Konukoğlu, Türkiye'nin çimento üretiminde dünyada ilk 5'te, ihracatında ise ikinci sırada yer aldığını söyledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "ASELSAN, 100 ülkede Türk mühendisliğinin imzasını taşıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/aselsan-100-ulkede-turk-muhendisliginin-imzasini-tasiyor-965700.html",
-   "tarih": "2026-12-07T09:28:00.000Z",
-   "ozet": "ASELSAN'ın ürün ve sistemlerini ihraç ettiği ülke sayısı 100'e yükseldi. Şirket, yüksek teknolojiye dayalı ürünleriyle küresel pazardaki varlığını genişletirken bazı ileri…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sanayide çalışan kişi başına üretim endeksi arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/sanayide-calisan-kisi-basina-uretim-endeksi-artti-965690.html",
-   "tarih": "2026-12-07T08:23:00.000Z",
-   "ozet": "Sanayide çalışan kişi başına üretim endeksi, yılın üçüncü çeyreğinde geçen yılın aynı dönemine göre yüzde 1,5 artış gösterdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatları güne nasıl başladı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlari-gune-nasil-basladi-iste-fiyatlar-965676.html",
-   "tarih": "2026-12-07T07:01:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 175 liradan işlem görüyor. Çeyrek altın 10 bin 328 liradan, Cumhuriyet altını 41 bin 50 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gıda işletmelerine kasımda 125 bin 301 denetim yapıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/gida-isletmelerine-kasimda-125-bin-301-denetim-yapildi-965675.html",
-   "tarih": "2026-12-07T06:58:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, kasımda ülke genelinde yaptıkları 125 bin 301 gıda denetimi sonucunda 197,3 milyon lira idari para cezası uyguladıklarını bildirdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar haftaya satış baskısıyla başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-satis-baskisiyla-basladi-965674.html",
-   "tarih": "2026-12-07T06:55:00.000Z",
-   "ozet": "Küresel piyasalar, Nvidia kaynaklı yapay zeka temasına ilişkin endişelerin yatırımcı güvenini olumsuz etkilemeye devam etmesiyle haftaya satış baskısıyla başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK'dan yeni adımlar: Sermaye piyasalarında şeffaflık ve denetim artırılıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/spkdan-yeni-adimlar-sermaye-piyasalarinda-seffaflik-ve-denetim-artiriliyor-965669.html",
-   "tarih": "2026-12-07T06:32:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), pay sahipliği şeffaflığının artırılması, yatırım fonlarına ilişkin düzenlemelerin güçlendirilmesi ve piyasa denetiminin etkinleştirilmesi amacıyla…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sakarya ve Kocaeli'ye yeni yatırımla ilave içme suyu sağlanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/sakarya-ve-kocaeliye-yeni-yatirimla-ilave-icme-suyu-saglanacak-965628.html",
-   "tarih": "2026-12-06T16:02:00.000Z",
-   "ozet": "Bakan Yumaklı, Ballıkaya Barajı'ndan Sakarya ve Kocaeli'ye içme suyu ulaştırılması amacıyla 8 milyar lirayı aşan yatırım yapılacağını söyledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asya Kalkınma Bankası'ndan Türkiye'ye 3,1 milyar dolar finansman",
-   "link": "https://www.trthaber.com/haber/ekonomi/asya-kalkinma-bankasindan-turkiyeye-31-milyar-dolar-finansman-965615.html",
-   "tarih": "2026-12-06T12:40:00.000Z",
-   "ozet": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Hava yolu yolcu sayısı 234,7 milyona ulaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/hava-yolu-yolcu-sayisi-2347-milyona-ulasti-965597.html",
-   "tarih": "2026-12-06T08:48:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yılın 11 ayında direkt transit yolcularla birlikte toplam 234,7 milyon yolcuya hizmet verildiğini açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Dünya turizminde Türkiye zirveye yaklaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/dunya-turizminde-turkiye-zirveye-yaklasti-965596.html",
-   "tarih": "2026-12-06T08:41:00.000Z",
-   "ozet": "Küresel turizmde son 25 yılda yaşanan değişimle Türkiye, 2000 yılında ilk 15 ülke arasında dahi yer almazken 2025'te 62 milyon uluslararası ziyaretçiyle dünyanın en çok turist…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: 2027'nin başında birçok alanda reformu Meclise sunacağız",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027nin-basinda-bircok-alanda-reformu-meclise-sunacagiz-965562.html",
-   "tarih": "2026-12-05T16:00:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, başta sermaye piyasaları olmak üzere birçok alanda reformu Meclise sunacaklarını; reformlara ve kural bazlı uygulamalara kararlılıkla devam…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
-   "link": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
-   "tarih": "2026-12-05T10:42:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Uluslararası Havalimanları Konseyi Avrupa Bölgesinin 2026 yılı ekim ayı hava trafik verilerine göre, İstanbul Havalimanı'nın 7,52…",
    "kaynak": "TRT Haber"
   }
  ]
