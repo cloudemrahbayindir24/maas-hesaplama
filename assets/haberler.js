@@ -1,10 +1,136 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-11T03:34:19.286Z",
+ "guncellendi": "2026-12-11T20:58:39.321Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Tarımsal destek ödemesi bugün yapılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-966271.html",
+   "tarih": "2026-12-11T15:23:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 922 milyon liralık tarımsal destek ödemesinin bugün yapılacağını belirtti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İçişleri Bakanlığının sözleşmeli personel alımı için başvuru süresi uzatıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/icisleri-bakanliginin-sozlesmeli-personel-alimi-icin-basvuru-suresi-uzatildi-966268.html",
+   "tarih": "2026-12-11T15:00:00.000Z",
+   "ozet": "İçişleri Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere alacağı 1170 sözleşmeli personel için başvuru süresi 18 Aralık saat 16.00'ya kadar uzatıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü düşüşle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-tamamladi-966264.html",
+   "tarih": "2026-12-11T13:46:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 160 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurulu'ndan 3 küresel müzik yapımcısı hakkında soruşturma",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-3-kuresel-muzik-yapimcisi-hakkinda-sorusturma-966260.html",
+   "tarih": "2026-12-11T12:37:00.000Z",
+   "ozet": "Rekabet Kurulu, uluslararası düzeyde faaliyet gösteren müzik yapımcısı firmaları Universal, Sony Music ve Warner Music hakkında soruşturma başlatılmasına karar verdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Resmi ilan fiyat tarifesi güncellendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/resmi-ilan-fiyat-tarifesi-guncellendi-966249.html",
+   "tarih": "2026-12-11T11:25:00.000Z",
+   "ozet": "Basın kuruluşlarının resmi ilan yayımlama ücretleri yüzde 40'ın üzerinde artırıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Bolat: Cari işlemler hesabı art arda dört ay fazla verdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-cari-islemler-hesabi-art-arda-dort-ay-fazla-verdi-966238.html",
+   "tarih": "2026-12-11T09:27:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat temmuz, ağustos ve eylül aylarının ardından ekim ayında da cari işlemler hesabının fazla verdiğini belirterek \"Böylece cari işlemler dengesinde art arda…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yerli üretim logosunda tam uyum hedefi",
+   "link": "https://www.trthaber.com/haber/ekonomi/yerli-uretim-logosunda-tam-uyum-hedefi-966221.html",
+   "tarih": "2026-12-11T08:24:00.000Z",
+   "ozet": "Ticaret Bakanlığı, Türkiye'de üretilip perakende satışa sunulan ürünlerin fiyat etiketi ve listelerinde bulunması gereken \"yerli üretim\" logosu uygulamasına, sahada tam uyumun…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'nin su ürünleri ihracatı rekor tazeledi",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-su-urunleri-ihracati-rekor-tazeledi-966218.html",
+   "tarih": "2026-12-11T08:21:00.000Z",
+   "ozet": "Geçen yıl 2 milyar 235 milyon dolarla cumhuriyet tarihi ihracat rekorunu kıran Türk su ürünleri sektörü, bu yılın 11 ayında 2 milyar 392 milyon 791 bin dolarlık dış satımla geçen…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Şimşek: Dış dengede elde edilen kazanımları kalıcı hale getireceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-dis-dengede-elde-edilen-kazanimlari-kalici-hale-getirecegiz-966217.html",
+   "tarih": "2026-12-11T08:18:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, \"Önümüzdeki dönemde yerli ve yenilenebilir kaynakların enerji arzındaki payını artıran, katma değerli üretimi destekleyen politikalarımızı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Motorlu araç sigortalarında yeni dönem",
+   "link": "https://www.trthaber.com/haber/ekonomi/motorlu-arac-sigortalarinda-yeni-donem-966209.html",
+   "tarih": "2026-12-11T07:38:00.000Z",
+   "ozet": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine asgari standartlar getirilirken sigorta şirketleri nakit tazminat ödemelerini KDV dahil tutar üzerinden gerçekleştirecek…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Marmarabirlik üreticilere 651 milyon lira ödeme yapacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/marmarabirlik-ureticilere-651-milyon-lira-odeme-yapacak-966204.html",
+   "tarih": "2026-12-11T07:37:00.000Z",
+   "ozet": "Marmara Zeytin Tarım Satış Kooperatifleri Birliği (Marmarabirlik), 2026-2027 iş yılı ürün alım kampanyası kapsamında üretici ortaklarına 651 milyon liralık ödeme yapacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Aralık ayı Piyasa Katılımcıları Anketi yayımlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-piyasa-katilimcilari-anketi-yayimlandi-966203.html",
+   "tarih": "2026-12-11T07:31:00.000Z",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) aralık ayı Piyasa Katılımcıları Anketi'ne göre Tüketici Fiyat Endeksi'nde (TÜFE) yıl sonu artış beklentisi yüzde 30,04'ten yüzde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ödemeler Dengesi verileri açıklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/odemeler-dengesi-verileri-aciklandi-966201.html",
+   "tarih": "2026-12-11T07:27:00.000Z",
+   "ozet": "Türkiye'nin cari işlemler hesabında ekim ayında 1 milyar 43 milyon dolarlık, altın ve enerji hariç cari işlemler hesabında da 8 milyar 151 milyon dolarlık fazla verildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Toplam ciro endeksi ekimde yıllık bazda arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/toplam-ciro-endeksi-ekimde-yillik-bazda-artti-966199.html",
+   "tarih": "2026-12-11T07:23:00.000Z",
+   "ozet": "Takvim etkisinden arındırılmış sanayi, inşaat, ticaret ve hizmet sektörleri toplam ciro endeksi, ekimde geçen yılın aynı ayına göre yüzde 29 yükseldi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Perakende satış hacmi ekimde yıllık bazda arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/perakende-satis-hacmi-ekimde-yillik-bazda-artti-966198.html",
+   "tarih": "2026-12-11T07:21:00.000Z",
+   "ozet": "Ticaret satış hacmi ekimde yıllık bazda yüzde 4,3 gerilerken perakende satış hacmi yüzde 5,6 yükseliş gösterdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne düşüşle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-966192.html",
+   "tarih": "2026-12-11T06:33:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 14 liradan işlem görüyor. Çeyrek altın 9 bin 975 liradan, cumhuriyet altını 39 bin 900 liradan satılıyor",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar negatif seyrediyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-negatif-seyrediyor-966190.html",
+   "tarih": "2026-12-11T06:32:00.000Z",
+   "ozet": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet cezalarının alt sınırı yükseltildi",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-cezalarinin-alt-siniri-yukseltildi-966179.html",
+   "tarih": "2026-12-11T05:26:00.000Z",
+   "ozet": "Rekabetin Korunması Hakkında Kanun'da yer alan idari para cezalarının alt sınırı, 2027 yılı için yeniden değerleme oranı esas alınarak 386 bin 666 lira 40 kuruşa yükseltildi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Şimşek: 2027'de çok daha güçlü şekilde reel sektörü önceliklendireceğiz",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html",
@@ -87,132 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/nufusun-yuzde-404u-herhangi-bir-takimin-taraftari-degil-966088.html",
    "tarih": "2026-12-10T09:15:00.000Z",
    "ozet": "Türkiye'de geçen yıl 15 ve daha yukarı yaştaki her 10 kişiden 4'ünün takım tutmadığı belirlenirken kadınlarda bu oranın yüzde 54,1 olduğu görüldü.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kadın ve genç istihdamına 220,5 milyar liralık bütçe",
-   "link": "https://www.trthaber.com/haber/ekonomi/kadin-ve-genc-istihdamina-2205-milyar-liralik-butce-966084.html",
-   "tarih": "2026-12-10T09:08:00.000Z",
-   "ozet": "Kadınların, gençlerin ve mesleki yeterliliğe ilişkin belge sahiplerinin istihdamını desteklemek üzere 2027-2029 dönemi için yaklaşık 220,5 milyar lira kaynak ayrıldı. Kadınların…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sanayi üretim endeksi ekimde yıllık bazda arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/sanayi-uretim-endeksi-ekimde-yillik-bazda-artti-966072.html",
-   "tarih": "2026-12-10T07:42:00.000Z",
-   "ozet": "Sanayi üretim endeksi, ekimde aylık bazda yüzde 0,5 gerilerken, yıllık bazda yüzde 2,6 artış gösterdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Dünya Bankasından Türkiye'nin afet hazırlıklarına 603,7 milyon euro destek",
-   "link": "https://www.trthaber.com/haber/ekonomi/dunya-bankasindan-turkiyenin-afet-hazirliklarina-6037-milyon-euro-destek-966070.html",
-   "tarih": "2026-12-10T07:29:00.000Z",
-   "ozet": "Dünya Bankasından sağlanan 603,7 milyon euroluk finansmanla üniversite hastanelerinin altyapısı, mühendislik tasarımları ve afetlere müdahale kapasitesi güçlendirilecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "AB, dijital euro konusunda anlaşmaya vardı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ab-dijital-euro-konusunda-anlasmaya-vardi-966068.html",
-   "tarih": "2026-12-10T07:27:00.000Z",
-   "ozet": "Avrupa Birliği (AB) kurumları, dijital euronun oluşturulması ve nakit kullanımının güvence altına alınmasına yönelik düzenlemelerde anlaşmaya vardı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarım sigortalarında teminat kapsamı genişletildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarim-sigortalarinda-teminat-kapsami-genisletildi-966071.html",
-   "tarih": "2026-12-10T07:25:00.000Z",
-   "ozet": "Tarım sigortaları kapsamında 2027 yılında teminat altına alınacak ürün ve riskler genişletildi. Temel sigorta paketi ve bitkisel ürün sigortasında kış donu kapsamına alınan ürün…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gümrük işlemlerinde usulsüzlük cezasının tutarı yeniden belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/gumruk-islemlerinde-usulsuzluk-cezasinin-tutari-yeniden-belirlendi-966065.html",
-   "tarih": "2026-12-10T07:17:00.000Z",
-   "ozet": "Gümrük Kanunu ve buna dayalı mevzuata aykırı hareket edenlere uygulanan usulsüzlük cezası ile fazla çalışma ücretlerine ilişkin tutarlar, yüzde 27,83 olarak belirlenen yeniden…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-966062.html",
-   "tarih": "2026-12-10T06:50:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 200 liradan işlem görüyor. Çeyrek altın 10 bin 247 liradan, cumhuriyet altını 40 bin 989 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Vergi kayıp ve kaçağıyla mücadelede iki ülkeye yönelik ödemelere kesinti uygulanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/vergi-kayip-ve-kacagiyla-mucadelede-iki-ulkeye-yonelik-odemelere-kesinti-uygulanacak-966059.html",
-   "tarih": "2026-12-10T06:22:00.000Z",
-   "ozet": "Vergi kayıp ve kaçağıyla mücadele amacıyla Bahamalar ve Curaçao'da yerleşik olan veya faaliyette bulunan kurumlara yapılan ödemeler üzerinden yüzde 30 vergi kesintisi yapılacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Çin, Türkiye'den kanatlı eti ve ürünleri ihracatındaki kısıtlamaları kaldırdı",
-   "link": "https://www.trthaber.com/haber/ekonomi/cin-turkiyeden-kanatli-eti-ve-urunleri-ihracatindaki-kisitlamalari-kaldirdi-966056.html",
-   "tarih": "2026-12-10T06:10:00.000Z",
-   "ozet": "Çin, Türkiye'den kanatlı eti ve ürünleri ihracatında uyguladığı kısıtlamaları kaldırdı. Tarım ve Orman Bakanı Yumaklı, \"Dünyanın en büyük pazarlarından birinin kapılarını yeniden…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Nükleer Düzenleme Kurumu 7 personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/nukleer-duzenleme-kurumu-7-personel-alacak-966055.html",
-   "tarih": "2026-12-10T05:50:00.000Z",
-   "ozet": "Nükleer Düzenleme Kurumu, merkez teşkilatında görevlendirilmek üzere giriş sınavıyla 7 veri hazırlama ve kontrol işletmeni alacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Enerji piyasasında yeni dönem",
-   "link": "https://www.trthaber.com/haber/ekonomi/enerji-piyasasinda-yeni-donem-966054.html",
-   "tarih": "2026-12-10T05:40:00.000Z",
-   "ozet": "Yenilenebilir enerji kaynak alanlarının tahsisi, elektrik üretim tesislerinde kapasite artışları, lisanssız üretim tesislerinin lisanslı üretime geçişi ve doğal gaz piyasasına…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "GSS prim borçlarını silen kanun yürürlüğe girdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/gss-prim-borclarini-silen-kanun-yururluge-girdi-966038.html",
-   "tarih": "2026-12-10T04:01:00.000Z",
-   "ozet": "1 Ocak 2017 öncesine ait ödenmemiş Genel Sağlık Sigortası prim borçları silindi. Enerjiden sosyal güvenlik alanına pek çok düzenlemeyi içeren 7 bin 599 Sayılı Kanun Resmi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın son faiz kararı bugün açıklanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-bugun-aciklanacak-966020.html",
-   "tarih": "2026-12-09T21:05:00.000Z",
-   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının faiz kararına çevrilirken, bugün açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965996.html",
-   "tarih": "2026-12-09T14:18:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 235 bin liraya çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Turistik ErzurumKars Bölgesel Treni kış sezonunu açıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-kis-sezonunu-aciyor-965992.html",
-   "tarih": "2026-12-09T14:00:00.000Z",
-   "ozet": "TCDD Taşımacılık, Turistik Erzurum-Kars Bölgesel Treni'nin 2026-2027 kış sezonu seferlerine 26 Aralık'ta başlayacağını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "MYK, 110 kişilik Ulusal Teknik Uzman Havuzu oluşturacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/myk-110-kisilik-ulusal-teknik-uzman-havuzu-olusturacak-965970.html",
-   "tarih": "2026-12-09T10:56:00.000Z",
-   "ozet": "Mesleki Yeterlilik Kurumu (MYK), ulusal meslek standartları ve ulusal yeterliliklerin hazırlanması, geliştirilmesi ve güncellenmesi ile denetim ve belgelendirme süreçlerinde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımsal yatırımlar organize bölgelere yönlendirilecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-yatirimlar-organize-bolgelere-yonlendirilecek-965966.html",
-   "tarih": "2026-12-09T10:38:00.000Z",
-   "ozet": "Tarım ve Orman Bakanlığı, tarımsal üretim ve tarıma dayalı sanayinin organize tarım bölgelerine (OTB) yönlendirilmesi için harekete geçti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Fırıncılar Federasyonu Başkanı Balcı'dan ekmek fiyatlarına ilişkin açıklama",
-   "link": "https://www.trthaber.com/haber/ekonomi/firincilar-federasyonu-baskani-balcidan-ekmek-fiyatlarina-iliskin-aciklama-965963.html",
-   "tarih": "2026-12-09T10:14:00.000Z",
-   "ozet": "Türkiye Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, ekmekte 2027'nin başında üreticiye nefes aldıracak ve tüketiciyi mağdur etmeyecek bir fiyat belirleyeceklerini söyledi.",
    "kaynak": "TRT Haber"
   }
  ]
