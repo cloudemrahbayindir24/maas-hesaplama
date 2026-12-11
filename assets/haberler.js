@@ -1,10 +1,101 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-10T08:19:42.056Z",
+ "guncellendi": "2026-12-11T03:34:19.286Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Şimşek: 2027'de çok daha güçlü şekilde reel sektörü önceliklendireceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html",
+   "tarih": "2026-12-10T18:27:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, \"Bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yeni nesil araç muayene dönemi Ağustos 2027'de başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html",
+   "tarih": "2026-12-10T17:31:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni nesil araç muayene istasyonlarına ilişkin, \"Ağustos 2027'de devreye alıyoruz ve vatandaşın kredi kartı komisyonunu bu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-966136.html",
+   "tarih": "2026-12-10T15:31:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 230 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Şarj istasyonları okul, hastane ve müstakil binalara da kurulabilecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/sarj-istasyonlari-okul-hastane-ve-mustakil-binalara-da-kurulabilecek-966131.html",
+   "tarih": "2026-12-10T14:21:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı’nın hazırladığı yönetmelik değişikliğiyle şarj istasyonlarının kurulabileceği alanlar genişletildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye ile Kanada arasındaki STA müzakerelerinin ilk turu tamamlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-kanada-arasindaki-sta-muzakerelerinin-ilk-turu-tamamlandi-966122.html",
+   "tarih": "2026-12-10T13:29:00.000Z",
+   "ozet": "Ticaret Bakanlığı, Türkiye ile Kanada arasındaki serbest ticaret anlaşması (STA) müzakerelerinin ilk turunun başarıyla tamamlandığını açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kültürel mal ihracatında en büyük pay el sanatlarının",
+   "link": "https://www.trthaber.com/haber/ekonomi/kulturel-mal-ihracatinda-en-buyuk-pay-el-sanatlarinin-966118.html",
+   "tarih": "2026-12-10T12:26:00.000Z",
+   "ozet": "Türkiye'nin el sanatları ürünü ihracatı 2025'te bir önceki yıla göre yüzde 4,7 artarak 10,2 milyar dolara yaklaşırken, bu sektör kültürel mal ihracatının lokomotifi oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Merkez Bankası rezervleri 140,2 milyar dolar oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1402-milyar-dolar-oldu-966112.html",
+   "tarih": "2026-12-10T12:23:00.000Z",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 4 Aralık haftasında bir önceki haftaya göre 3 milyar 592 milyon dolar artışla 140 milyar 249 milyon dolar oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurulu, Elektrolux'e soruşturma açtı",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulu-elektroluxe-sorusturma-acti-966110.html",
+   "tarih": "2026-12-10T12:20:00.000Z",
+   "ozet": "Rekabet Kurulu, Electrolux Dayanıklı Tüketim Mamulleri Sanayi ve Ticaret AŞ (Electrolux) hakkında soruşturma açılmasına karar verdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Mahalli idare şirketlerinin veri giriş sürelerine ilişkin düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/mahalli-idare-sirketlerinin-veri-giris-surelerine-iliskin-duzenleme-966103.html",
+   "tarih": "2026-12-10T11:35:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanlığı, mahalli idare şirketlerinin veri giriş sürelerini, beyanname verme süreleriyle uyumlu olacak şekilde yeniden düzenledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yılın son faiz kararı açıklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-aciklandi-966099.html",
+   "tarih": "2026-12-10T11:00:00.000Z",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK), politika faizi olan bir hafta vadeli repo ihale faiz oranını yüzde 36 seviyesinde sabit tuttu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye, yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijerde-gerceklestirdi-966101.html",
+   "tarih": "2026-12-10T10:58:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdiğini belirterek, \"Nijer'de attığımız bu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Nüfusun yüzde 40,4'ü herhangi bir takımın taraftarı değil",
+   "link": "https://www.trthaber.com/haber/ekonomi/nufusun-yuzde-404u-herhangi-bir-takimin-taraftari-degil-966088.html",
+   "tarih": "2026-12-10T09:15:00.000Z",
+   "ozet": "Türkiye'de geçen yıl 15 ve daha yukarı yaştaki her 10 kişiden 4'ünün takım tutmadığı belirlenirken kadınlarda bu oranın yüzde 54,1 olduğu görüldü.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kadın ve genç istihdamına 220,5 milyar liralık bütçe",
+   "link": "https://www.trthaber.com/haber/ekonomi/kadin-ve-genc-istihdamina-2205-milyar-liralik-butce-966084.html",
+   "tarih": "2026-12-10T09:08:00.000Z",
+   "ozet": "Kadınların, gençlerin ve mesleki yeterliliğe ilişkin belge sahiplerinin istihdamını desteklemek üzere 2027-2029 dönemi için yaklaşık 220,5 milyar lira kaynak ayrıldı. Kadınların…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Sanayi üretim endeksi ekimde yıllık bazda arttı",
    "link": "https://www.trthaber.com/haber/ekonomi/sanayi-uretim-endeksi-ekimde-yillik-bazda-artti-966072.html",
@@ -122,97 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/firincilar-federasyonu-baskani-balcidan-ekmek-fiyatlarina-iliskin-aciklama-965963.html",
    "tarih": "2026-12-09T10:14:00.000Z",
    "ozet": "Türkiye Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, ekmekte 2027'nin başında üreticiye nefes aldıracak ve tüketiciyi mağdur etmeyecek bir fiyat belirleyeceklerini söyledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel ekonomilerde istihdam zayıflıyor, faiz artışları kapıda",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-ekonomilerde-istihdam-zayifliyor-faiz-artislari-kapida-965949.html",
-   "tarih": "2026-12-09T09:00:00.000Z",
-   "ozet": "Dünyada önde gelen ekonomilerin birçoğunda iş gücü piyasalarına ilişkin artan endişeler küresel büyüme görünümü üzerinde baskı oluştururken, enflasyonist risklerin varlığını…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İnşaat maliyet endeksi ekimde arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/insaat-maliyet-endeksi-ekimde-artti-965934.html",
-   "tarih": "2026-12-09T07:35:00.000Z",
-   "ozet": "İnşaat maliyet endeksi, ekimde aylık bazda yüzde 1,84, yıllık yüzde 31,91 artış gösterdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın 11 ayında 53 ilin ihracatı arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-11-ayinda-53-ilin-ihracati-artti-965928.html",
-   "tarih": "2026-12-09T06:57:00.000Z",
-   "ozet": "Ticaret Bakanlığı, ocak-kasım döneminde 32 ilin ihracatının 1 milyar doların üzerine çıktığını, 53 ilde ihracat artışı yaşandığını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar Fed'in faiz kararına odaklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-965925.html",
-   "tarih": "2026-12-09T06:48:00.000Z",
-   "ozet": "Küresel piyasalarda, yapay zeka temasına ilişkin devam eden endişelerden dolayı dün teknoloji şirketlerinde görülen yükselişlerin bugün yerini düşüşlere bırakmasıyla satış baskısı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Brent petrolün varili 90,61 dolardan işlem görüyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/brent-petrolun-varili-9061-dolardan-islem-goruyor-965927.html",
-   "tarih": "2026-12-09T06:46:00.000Z",
-   "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,61 dolar seviyesinde bulunuyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın son faiz kararı yarın açıklanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-yarin-aciklanacak-965904.html",
-   "tarih": "2026-12-09T03:44:00.000Z",
-   "ozet": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararına çevrilirken, yarın açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücret mesaisinde ilk toplantı bugün",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-mesaisinde-ilk-toplanti-bugun-965890.html",
-   "tarih": "2026-12-09T02:15:00.000Z",
-   "ozet": "Yeni asgari ücreti belirleme çalışmalarında ilk toplantı, Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde bugün yapılacak. Süreç doğrudan 8 milyona yakın çalışanı, dolaylı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "THY'nin taşıdığı yolcu sayısı 11 ayda 88 milyona ulaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/thynin-tasidigi-yolcu-sayisi-11-ayda-88-milyona-ulasti-965876.html",
-   "tarih": "2026-12-08T17:34:00.000Z",
-   "ozet": "Türk Hava Yolları (THY), bu yılın ocak-kasım döneminde yüzde 85,2 dolulukla 88 milyon 700 bin yolcu taşıdı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İŞKUR, 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık etti",
-   "link": "https://www.trthaber.com/haber/ekonomi/iskur-11-ayda-14-milyona-yakin-ise-yerlestirmeye-aracilik-etti-965875.html",
-   "tarih": "2026-12-08T17:23:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumu (İŞKUR) aracılığıyla 11 ayda 1,4 milyona yakın işe yerleştirmeye aracılık ettiklerini açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Fide sektörüne rekabet soruşturmasında 81,4 milyon lira ceza kesildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/fide-sektorune-rekabet-sorusturmasinda-814-milyon-lira-ceza-kesildi-965856.html",
-   "tarih": "2026-12-08T12:28:00.000Z",
-   "ozet": "Rekabet Kurulu, sebze fidesi üretimi sektöründe faaliyet gösteren 16 şirket ve bir birliğe, yürütülen soruşturma sonucunda uzlaşmayla 81,4 milyon lira idari para cezası…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tek kullanımlık plastik yasağı ile 1,5 milyon tonluk emisyon azaltımı hedefleniyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/tek-kullanimlik-plastik-yasagi-ile-15-milyon-tonluk-emisyon-azaltimi-hedefleniyor-965848.html",
-   "tarih": "2026-12-08T11:20:00.000Z",
-   "ozet": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik ile birçok tek kullanımlık plastik ürünün piyasaya arzı kademeli olarak yasaklanacak. Düzenleme ile yıllık yaklaşık 750 bin tonluk…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yolcu ve yük taşımacılığında yeşil dönüşüm damgası",
-   "link": "https://www.trthaber.com/haber/ekonomi/yolcu-ve-yuk-tasimaciliginda-yesil-donusum-damgasi-965829.html",
-   "tarih": "2026-12-08T09:18:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Net Sıfır Emisyon Yol Haritası ile yolcu ve yük taşımacılığına yeşil dönüşümün yön verdiğini belirterek, \"Demir yolu ve toplu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türk lirasıyla dış ticaret hacmi 11 ayda 1,5 trilyon lirayı aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turk-lirasiyla-dis-ticaret-hacmi-11-ayda-15-trilyon-lirayi-asti-965811.html",
-   "tarih": "2026-12-08T08:09:00.000Z",
-   "ozet": "Türk lirasıyla dış ticaret hacmi, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 13,9 artarak 1 trilyon 517 milyar 619 milyon liraya ulaştı.",
    "kaynak": "TRT Haber"
   }
  ]
