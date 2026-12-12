@@ -1,10 +1,59 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-11T20:58:39.321Z",
+ "guncellendi": "2026-12-12T19:44:15.644Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Şimşek: 123 fonda 444 bin 995 kişiye 200 milyar lira ödendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-123-fonda-444-bin-995-kisiye-200-milyar-lira-odendi-966378.html",
+   "tarih": "2026-12-12T19:05:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, tasfiye kapsamında 444 bin 995 yatırımcıya toplam 200 milyar lira ödeme yapıldığını, yatırımcıların yüzde 90'ının net yatırım tutarını veya…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakanlık'tan 'imar affı' iddialarına yalanlama",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakanliktan-imar-affi-iddialarina-yalanlama-966365.html",
+   "tarih": "2026-12-12T15:38:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca, bazı sosyal medya hesaplarında ve medya organlarında servis edilen \"imar affı geleceği yönünde çalışma olduğu\" iddialarının…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'ye 10 ayda 9,4 milyar dolar doğrudan yatırım geldi",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyeye-10-ayda-94-milyar-dolar-dogrudan-yatirim-geldi-966335.html",
+   "tarih": "2026-12-12T10:23:00.000Z",
+   "ozet": "Türkiye'ye uluslararası doğrudan yatırım (UDY) girişi, yılın 10 ayında 2025'in aynı dönemine göre yüzde 17 azalışla 9,4 milyar dolara geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
+   "tarih": "2026-12-12T08:56:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalarda gözler merkez bankalarının faiz kararlarına çevrildi",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi-966320.html",
+   "tarih": "2026-12-12T08:25:00.000Z",
+   "ozet": "Küresel piyasalar bu hafta negatif seyrederken gözler gelecek hafta Avrupa Merkez Bankası (ECB), İngiltere Merkez Bankası (BoE) ve Japonya Merkez Bankasının (BoJ) faiz kararlarına…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TİGEM 1120 ton mahsul buğday satacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tigem-1120-ton-mahsul-bugday-satacak-966307.html",
+   "tarih": "2026-12-12T06:30:00.000Z",
+   "ozet": "Tarım İşletmeleri Genel Müdürlüğü (TİGEM) Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğdayın satışını gerçekleştirecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-966305.html",
+   "tarih": "2026-12-12T06:05:00.000Z",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Tarımsal destek ödemesi bugün yapılacak",
    "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-966271.html",
@@ -164,55 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-kanada-arasindaki-sta-muzakerelerinin-ilk-turu-tamamlandi-966122.html",
    "tarih": "2026-12-10T13:29:00.000Z",
    "ozet": "Ticaret Bakanlığı, Türkiye ile Kanada arasındaki serbest ticaret anlaşması (STA) müzakerelerinin ilk turunun başarıyla tamamlandığını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kültürel mal ihracatında en büyük pay el sanatlarının",
-   "link": "https://www.trthaber.com/haber/ekonomi/kulturel-mal-ihracatinda-en-buyuk-pay-el-sanatlarinin-966118.html",
-   "tarih": "2026-12-10T12:26:00.000Z",
-   "ozet": "Türkiye'nin el sanatları ürünü ihracatı 2025'te bir önceki yıla göre yüzde 4,7 artarak 10,2 milyar dolara yaklaşırken, bu sektör kültürel mal ihracatının lokomotifi oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası rezervleri 140,2 milyar dolar oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1402-milyar-dolar-oldu-966112.html",
-   "tarih": "2026-12-10T12:23:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 4 Aralık haftasında bir önceki haftaya göre 3 milyar 592 milyon dolar artışla 140 milyar 249 milyon dolar oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet Kurulu, Elektrolux'e soruşturma açtı",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulu-elektroluxe-sorusturma-acti-966110.html",
-   "tarih": "2026-12-10T12:20:00.000Z",
-   "ozet": "Rekabet Kurulu, Electrolux Dayanıklı Tüketim Mamulleri Sanayi ve Ticaret AŞ (Electrolux) hakkında soruşturma açılmasına karar verdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Mahalli idare şirketlerinin veri giriş sürelerine ilişkin düzenleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/mahalli-idare-sirketlerinin-veri-giris-surelerine-iliskin-duzenleme-966103.html",
-   "tarih": "2026-12-10T11:35:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanlığı, mahalli idare şirketlerinin veri giriş sürelerini, beyanname verme süreleriyle uyumlu olacak şekilde yeniden düzenledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yılın son faiz kararı açıklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-aciklandi-966099.html",
-   "tarih": "2026-12-10T11:00:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK), politika faizi olan bir hafta vadeli repo ihale faiz oranını yüzde 36 seviyesinde sabit tuttu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye, yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijerde-gerceklestirdi-966101.html",
-   "tarih": "2026-12-10T10:58:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdiğini belirterek, \"Nijer'de attığımız bu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Nüfusun yüzde 40,4'ü herhangi bir takımın taraftarı değil",
-   "link": "https://www.trthaber.com/haber/ekonomi/nufusun-yuzde-404u-herhangi-bir-takimin-taraftari-degil-966088.html",
-   "tarih": "2026-12-10T09:15:00.000Z",
-   "ozet": "Türkiye'de geçen yıl 15 ve daha yukarı yaştaki her 10 kişiden 4'ünün takım tutmadığı belirlenirken kadınlarda bu oranın yüzde 54,1 olduğu görüldü.",
    "kaynak": "TRT Haber"
   }
  ]
