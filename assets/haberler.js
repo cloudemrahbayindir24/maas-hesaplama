@@ -1,10 +1,45 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-12T19:44:15.644Z",
+ "guncellendi": "2026-12-13T19:10:48.004Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma",
+   "link": "https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html",
+   "tarih": "2026-12-13T14:47:00.000Z",
+   "ozet": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, \"Şirket yetkilileri tutuklanmış olup, halihazırda…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yat turizminin kapasitesi 4 yeni marinayla artacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/yat-turizminin-kapasitesi-4-yeni-marinayla-artacak-966406.html",
+   "tarih": "2026-12-13T09:47:00.000Z",
+   "ozet": "Bakan Uraloğlu, yat limanı projelerinde çalışmaların devam ettiğini belirterek, \"Datça, Aydıncık, Tekirdağ ve Haliç yat limanı projelerimizle 943 teknelik yeni kapasite…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Elektrik üretimi ekimde yüzde 4,7 arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/elektrik-uretimi-ekimde-yuzde-47-artti-966402.html",
+   "tarih": "2026-12-13T09:03:00.000Z",
+   "ozet": "Türkiye'nin lisanslı elektrik üretimi, ekimde geçen yılın aynı ayına göre yüzde 4,7 artarak 26 milyon 632 bin 448 megavatsaat oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Emtia piyasaları karışık seyrediyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
+   "tarih": "2026-12-13T08:32:00.000Z",
+   "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basliyor-966394.html",
+   "tarih": "2026-12-13T08:24:00.000Z",
+   "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Şimşek: 123 fonda 444 bin 995 kişiye 200 milyar lira ödendi",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-123-fonda-444-bin-995-kisiye-200-milyar-lira-odendi-966378.html",
@@ -178,41 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/rekabet-cezalarinin-alt-siniri-yukseltildi-966179.html",
    "tarih": "2026-12-11T05:26:00.000Z",
    "ozet": "Rekabetin Korunması Hakkında Kanun'da yer alan idari para cezalarının alt sınırı, 2027 yılı için yeniden değerleme oranı esas alınarak 386 bin 666 lira 40 kuruşa yükseltildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: 2027'de çok daha güçlü şekilde reel sektörü önceliklendireceğiz",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html",
-   "tarih": "2026-12-10T18:27:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, \"Bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yeni nesil araç muayene dönemi Ağustos 2027'de başlıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html",
-   "tarih": "2026-12-10T17:31:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni nesil araç muayene istasyonlarına ilişkin, \"Ağustos 2027'de devreye alıyoruz ve vatandaşın kredi kartı komisyonunu bu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-966136.html",
-   "tarih": "2026-12-10T15:31:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 230 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Şarj istasyonları okul, hastane ve müstakil binalara da kurulabilecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/sarj-istasyonlari-okul-hastane-ve-mustakil-binalara-da-kurulabilecek-966131.html",
-   "tarih": "2026-12-10T14:21:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı’nın hazırladığı yönetmelik değişikliğiyle şarj istasyonlarının kurulabileceği alanlar genişletildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye ile Kanada arasındaki STA müzakerelerinin ilk turu tamamlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-kanada-arasindaki-sta-muzakerelerinin-ilk-turu-tamamlandi-966122.html",
-   "tarih": "2026-12-10T13:29:00.000Z",
-   "ozet": "Ticaret Bakanlığı, Türkiye ile Kanada arasındaki serbest ticaret anlaşması (STA) müzakerelerinin ilk turunun başarıyla tamamlandığını açıkladı.",
    "kaynak": "TRT Haber"
   }
  ]
