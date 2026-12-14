@@ -1,10 +1,59 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-13T19:10:48.004Z",
+ "guncellendi": "2026-12-14T08:37:36.092Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Serbest bölgelerden 11 ayda ihracat rekoru",
+   "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-11-ayda-ihracat-rekoru-966484.html",
+   "tarih": "2026-12-14T08:09:00.000Z",
+   "ozet": "Türkiye'deki serbest bölgeler, ocak-kasım döneminde 12 milyar 80 milyon dolarlık ihracat gerçekleştirerek 11 aylık dönemde tüm zamanların en yüksek seviyesine ulaştı. Bölgelerin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İş hayatına geçişte eğitim desteği: 67 bin kişi yararlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/is-hayatina-geciste-egitim-destegi-67-bin-kisi-yararlandi-966482.html",
+   "tarih": "2026-12-14T07:56:00.000Z",
+   "ozet": "2026'nın 11 ayında 14 bin 857 İşbaşı Eğitim Programı'ndan 67 bin vatandaş faydalandırıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar haftaya pozitif seyirle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-pozitif-seyirle-basladi-966478.html",
+   "tarih": "2026-12-14T07:09:00.000Z",
+   "ozet": "Küresel piyasalar, önde gelen merkez bankalarının para politikası kararları ve diplomatik temasların izleneceği haftaya teknoloji hisseleri öncülüğünde pozitif seyirle başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "BIST 100 endeksi güne 10.880,26 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bist-100-endeksi-gune-1088026-puandan-basladi-966475.html",
+   "tarih": "2026-12-14T07:00:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,97 yükselişle 10.880,26 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın yeni haftaya nasıl başladı? İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-yeni-haftaya-nasil-basladi-iste-fiyatlar-966473.html",
+   "tarih": "2026-12-14T06:25:00.000Z",
+   "ozet": "Gram altın, haftanın ilk işlem gününe düşüşle başlamasının ardından 6 bin 108 liradan işlem görüyor. Çeyrek altın 10 bin 132 liradan, Cumhuriyet altını 40 bin 518 liradan…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Orman Genel Müdürlüğü 76 sözleşmeli personel alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/orman-genel-mudurlugu-76-sozlesmeli-personel-alacak-966470.html",
+   "tarih": "2026-12-14T05:55:00.000Z",
+   "ozet": "Tarım ve Orman Bakanlığına bağlı Orman Genel Müdürlüğü (OGM), 76 sözleşmeli silahlı koruma ve güvenlik görevlisi istihdam edecek. OGM'nin konuya ilişkin ilanı, Resmi Gazete'de…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Siber Güvenlik Başkanlığı 255 personel alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
+   "tarih": "2026-12-14T03:21:00.000Z",
+   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek. Bugün başlayan başvuru süreci 25 Aralık'a kadar devam edecek.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma",
    "link": "https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html",
@@ -164,55 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/marmarabirlik-ureticilere-651-milyon-lira-odeme-yapacak-966204.html",
    "tarih": "2026-12-11T07:37:00.000Z",
    "ozet": "Marmara Zeytin Tarım Satış Kooperatifleri Birliği (Marmarabirlik), 2026-2027 iş yılı ürün alım kampanyası kapsamında üretici ortaklarına 651 milyon liralık ödeme yapacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Aralık ayı Piyasa Katılımcıları Anketi yayımlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-piyasa-katilimcilari-anketi-yayimlandi-966203.html",
-   "tarih": "2026-12-11T07:31:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) aralık ayı Piyasa Katılımcıları Anketi'ne göre Tüketici Fiyat Endeksi'nde (TÜFE) yıl sonu artış beklentisi yüzde 30,04'ten yüzde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ödemeler Dengesi verileri açıklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/odemeler-dengesi-verileri-aciklandi-966201.html",
-   "tarih": "2026-12-11T07:27:00.000Z",
-   "ozet": "Türkiye'nin cari işlemler hesabında ekim ayında 1 milyar 43 milyon dolarlık, altın ve enerji hariç cari işlemler hesabında da 8 milyar 151 milyon dolarlık fazla verildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Toplam ciro endeksi ekimde yıllık bazda arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/toplam-ciro-endeksi-ekimde-yillik-bazda-artti-966199.html",
-   "tarih": "2026-12-11T07:23:00.000Z",
-   "ozet": "Takvim etkisinden arındırılmış sanayi, inşaat, ticaret ve hizmet sektörleri toplam ciro endeksi, ekimde geçen yılın aynı ayına göre yüzde 29 yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Perakende satış hacmi ekimde yıllık bazda arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/perakende-satis-hacmi-ekimde-yillik-bazda-artti-966198.html",
-   "tarih": "2026-12-11T07:21:00.000Z",
-   "ozet": "Ticaret satış hacmi ekimde yıllık bazda yüzde 4,3 gerilerken perakende satış hacmi yüzde 5,6 yükseliş gösterdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne düşüşle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-966192.html",
-   "tarih": "2026-12-11T06:33:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 14 liradan işlem görüyor. Çeyrek altın 9 bin 975 liradan, cumhuriyet altını 39 bin 900 liradan satılıyor",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar negatif seyrediyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-negatif-seyrediyor-966190.html",
-   "tarih": "2026-12-11T06:32:00.000Z",
-   "ozet": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet cezalarının alt sınırı yükseltildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-cezalarinin-alt-siniri-yukseltildi-966179.html",
-   "tarih": "2026-12-11T05:26:00.000Z",
-   "ozet": "Rekabetin Korunması Hakkında Kanun'da yer alan idari para cezalarının alt sınırı, 2027 yılı için yeniden değerleme oranı esas alınarak 386 bin 666 lira 40 kuruşa yükseltildi.",
    "kaynak": "TRT Haber"
   }
  ]
