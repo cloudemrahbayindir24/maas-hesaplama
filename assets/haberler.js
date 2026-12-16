@@ -1,10 +1,136 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-16T04:46:30.554Z",
+ "guncellendi": "2026-12-16T18:00:43.946Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Işıkhan'dan emekli maaşı açıklaması",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhandan-emekli-maasi-aciklamasi-966821.html",
+   "tarih": "2026-12-16T16:42:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına ocak ayında yapılacak yasal zammın üzerinde bir artış için çalışmaların sürdüğünü söyledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın gün sonunda geriledi",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gun-sonunda-geriledi-966812.html",
+   "tarih": "2026-12-16T13:55:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 80 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Göktaş: 15 binden fazla kadın girişimcimizi eticaretle buluşturduk",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-goktas-15-binden-fazla-kadin-girisimcimizi-e-ticaretle-bulusturduk-966809.html",
+   "tarih": "2026-12-16T13:42:00.000Z",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, kadınların üretimde gösterdikleri başarıyı satışa ve kazanca dönüştürmeleri için yeni ticaret kanalları oluşturduklarını…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yapı sektöründe güvenliği artıracak iş birliği",
+   "link": "https://www.trthaber.com/haber/ekonomi/yapi-sektorunde-guvenligi-artiracak-is-birligi-966795.html",
+   "tarih": "2026-12-16T12:16:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Türkiye Odalar ve Borsalar Birliği (TOBB) ve Türk Standartları Enstitüsü (TSE) arasında yapı malzemeleri ile yenilikçi yapı ve…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor-966791.html",
+   "tarih": "2026-12-16T11:51:00.000Z",
+   "ozet": "Ticaret Bakanlığı koordinesinde hazırlıkları süren Esnaf ve Sanatkarlar Stratejisi ve Eylem Planı (ESSEP) ile esnaf ve sanatkarların dijital dönüşümünün hızlandırılması…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Uraloğlu: Zengezur Koridoru'nda yapım için artık bir engel kalmadı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-zengezur-koridorunda-yapim-icin-artik-bir-engel-kalmadi-966782.html",
+   "tarih": "2026-12-16T11:04:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Zengezur Koridoru olarak da bilinen Trump Yolu Projesi'ne ilişkin son imzaların atıldığını belirterek, \"Bundan sonra artık orada…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Eticarette ihlallere uygulanacak para cezaları artırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/e-ticarette-ihlallere-uygulanacak-para-cezalari-artirildi-966781.html",
+   "tarih": "2026-12-16T10:52:00.000Z",
+   "ozet": "Ticaret Bakanlığı, e-ticaret sektöründe kanuna aykırı uygulamalara yönelik idari para cezalarını yüzde 27,83 artırdı. Yeni düzenlemeyle bazı ihlallerde uygulanacak ceza tutarı 1…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı",
+   "link": "https://www.trthaber.com/haber/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani-966779.html",
+   "tarih": "2026-12-16T10:40:00.000Z",
+   "ozet": "Türk Hava Yolları (THY), üniversite öğrencilerinin eğitimleri devam ederken yarı zamanlı çalışmalarına olanak sağlayan \"Take-Off 101\" yetenek programının bu yılki başvurularının…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Konut Fiyat Endeksi kasımda arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/konut-fiyat-endeksi-kasimda-artti-966778.html",
+   "tarih": "2026-12-16T10:25:00.000Z",
+   "ozet": "Konut Fiyat Endeksi (KFE), kasımda aylık bazda yüzde 1,3, yıllık bazda ise yüzde 19,5 arttı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "GİB, 'vergi borçluları'nı açıkladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/gib-vergi-borclularini-acikladi-966777.html",
+   "tarih": "2026-12-16T10:23:00.000Z",
+   "ozet": "Gelir İdaresi Başkanlığı (GİB), 20 Kasım itibarıyla devlete 5 milyon liranın üzerinde vergi borcu olan 79 bin 211 mükellefin 2 trilyon 275 milyar lira ödenmemiş vergi ve cezası…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
+   "link": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
+   "tarih": "2026-12-16T08:26:00.000Z",
+   "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Doğal gazda kademeli tarife nasıl uygulanıyor?",
+   "link": "https://www.trthaber.com/haber/ekonomi/dogal-gazda-kademeli-tarife-nasil-uygulaniyor-966752.html",
+   "tarih": "2026-12-16T08:19:00.000Z",
+   "ozet": "Türkiye genelindeki 22 milyon doğal gaz konut abonesinin yüzde 95'i birinci kademede yer alırken, ikinci kademedeki aboneler toplam konut tüketiminin yaklaşık yüzde 25'ini…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-salcasi-131-ulkenin-mutfaginda-199-milyon-dolarlik-gelir-966740.html",
+   "tarih": "2026-12-16T07:21:00.000Z",
+   "ozet": "Türkiye'nin domates salçası ihracatı, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 12 artarak 199 milyon dolara çıktı. Domates salçası meyve sebze mamulleri dış…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne yükselişle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-966737.html",
+   "tarih": "2026-12-16T07:04:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,20 yükselişle 10.918,60 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "SPK'dan Yatırım Fonlarına İlişkin Rehber'de yeni düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/spkdan-yatirim-fonlarina-iliskin-rehberde-yeni-duzenleme-966735.html",
+   "tarih": "2026-12-16T06:49:00.000Z",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), serbest özel fonların herhangi bir ihraççının sermayesinin veya toplam oy haklarının yüzde 10'undan fazlasına sahip olmasını yasakladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalar PMI verilerine odaklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-pmi-verilerine-odaklandi-966734.html",
+   "tarih": "2026-12-16T06:40:00.000Z",
+   "ozet": "üresel piyasalarda, ABD'de açıklanan makroekonomik verilerin enflasyonist baskıların süreceğine yönelik sinyaller vermesi risk iştahını olumsuz etkilerken, gözler bugün dünya…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-966731.html",
+   "tarih": "2026-12-16T06:35:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 66 liradan işlem görüyor. Çeyrek altın 10 bin 45 liradan, cumhuriyet altını 40 bin 176 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
+   "link": "https://www.trthaber.com/haber/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani-966724.html",
+   "tarih": "2026-12-16T05:26:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanlığı, ihracat yapan ya da yüksek ihracat potansiyeline sahip firmaların uzun vadeli yatırım ve finansman ihtiyaçlarının uygun koşullarla giderilmesi için 2…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı",
    "link": "https://www.trthaber.com/haber/ekonomi/ihrac-edilecek-av-ve-spor-silahlarinda-tse-zorunlulugu-kaldirildi-966720.html",
@@ -87,132 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/hizmet-uretim-endeksi-ekimde-yuzde-11-artti-966600.html",
    "tarih": "2026-12-15T07:18:00.000Z",
    "ozet": "Hizmet üretim endeksi, ekimde aylık bazda yüzde 1,3 azalırken yıllık bazda yüzde 1,1 artış gösterdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ücretli çalışan sayısı ekimde arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ucretli-calisan-sayisi-ekimde-artti-966598.html",
-   "tarih": "2026-12-15T07:14:00.000Z",
-   "ozet": "Sanayi, inşaat ve ticaret-hizmet sektörleri toplamında ücretli çalışan sayısı, ekimde geçen yılın aynı ayına göre yüzde 1,2 artarak 16 milyon 240 bin 768 kişi oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalarda gözler bugünkü verilerde",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-bugunku-verilerde-966587.html",
-   "tarih": "2026-12-15T06:30:00.000Z",
-   "ozet": "Küresel piyasalarda enflasyon, büyüme ve daha fazla sıkılaşma odaklı endişeler risk iştahını törpülerken, gözler bugün ABD'de açıklanacak Üretici Fiyat Endeksi (ÜFE) verisine…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Evde Bakım Yardımı hesaplara yatırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/evde-bakim-yardimi-hesaplara-yatirildi-966585.html",
-   "tarih": "2026-12-15T06:25:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, bu ay toplam 7,8 milyar lira Evde Bakım Yardımı'nı hak sahiplerinin hesaplarına yatırmaya başladıklarını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum: Güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-gune-yukselisle-basladi-966586.html",
-   "tarih": "2026-12-15T06:23:00.000Z",
-   "ozet": "Dün yaşanan düşüşün ardından gram altın, güne yükselişle başlamasının ardından 6 bin 84 liradan işlem görüyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücret maratonunda ikinci toplantı başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-basladi-966582.html",
-   "tarih": "2026-12-15T06:17:00.000Z",
-   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısına Çalışma ve Sosyal Güvenlik Bakanlığı'nda başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücrette gözler ikinci toplantıya çevrildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-966559.html",
-   "tarih": "2026-12-15T03:32:00.000Z",
-   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığında gerçekleştirecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TŞOF: APP plakalar ücretsiz değişim kapsamında değil",
-   "link": "https://www.trthaber.com/haber/ekonomi/tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil-966545.html",
-   "tarih": "2026-12-14T21:41:00.000Z",
-   "ozet": "Türkiye Şoförler ve Otomobilciler Federasyonu (TŞOF) Genel Başkanı Mehmet Yiğiner, araç tescil plakalarına ilişkin yönetmelik değişikliği kapsamında ücretsiz değişim…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücret maratonunda ikinci toplantı bugün",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-bugun-966532.html",
-   "tarih": "2026-12-14T17:00:00.000Z",
-   "ozet": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığı'nda gerçekleştirecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın düşüşünü sürdürüyor: İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-dususunu-surduruyor-iste-fiyatlar-966522.html",
-   "tarih": "2026-12-14T13:48:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 140 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Teknolojide 2027 hedefleri belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/teknolojide-2027-hedefleri-belirlendi-966496.html",
-   "tarih": "2026-12-14T09:09:00.000Z",
-   "ozet": "Sanayi ve Teknoloji Bakanlığınca yürütülen destek programları kapsamında gelecek yıl \"Teknogirişim Rozeti\" verilen girişim sayısının 3 bine yükseltilmesi, 190 yüksek hızlı şarj…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Fındık ihracatı 11 ayda 2,5 milyar doları aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/findik-ihracati-11-ayda-25-milyar-dolari-asti-966494.html",
-   "tarih": "2026-12-14T09:08:00.000Z",
-   "ozet": "Türkiye'den ocak-kasım döneminde yapılan fındık ihracatı 2 milyar 509 milyon 300 bin dolara ulaştı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Serbest bölgelerden 11 ayda ihracat rekoru",
-   "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-11-ayda-ihracat-rekoru-966484.html",
-   "tarih": "2026-12-14T08:09:00.000Z",
-   "ozet": "Türkiye'deki serbest bölgeler, ocak-kasım döneminde 12 milyar 80 milyon dolarlık ihracat gerçekleştirerek 11 aylık dönemde tüm zamanların en yüksek seviyesine ulaştı. Bölgelerin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İş hayatına geçişte eğitim desteği: 67 bin kişi yararlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/is-hayatina-geciste-egitim-destegi-67-bin-kisi-yararlandi-966482.html",
-   "tarih": "2026-12-14T07:56:00.000Z",
-   "ozet": "2026'nın 11 ayında 14 bin 857 İşbaşı Eğitim Programı'ndan 67 bin vatandaş faydalandırıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar haftaya pozitif seyirle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-haftaya-pozitif-seyirle-basladi-966478.html",
-   "tarih": "2026-12-14T07:09:00.000Z",
-   "ozet": "Küresel piyasalar, önde gelen merkez bankalarının para politikası kararları ve diplomatik temasların izleneceği haftaya teknoloji hisseleri öncülüğünde pozitif seyirle başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "BIST 100 endeksi güne 10.880,26 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bist-100-endeksi-gune-1088026-puandan-basladi-966475.html",
-   "tarih": "2026-12-14T07:00:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,97 yükselişle 10.880,26 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın yeni haftaya nasıl başladı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-yeni-haftaya-nasil-basladi-iste-fiyatlar-966473.html",
-   "tarih": "2026-12-14T06:25:00.000Z",
-   "ozet": "Gram altın, haftanın ilk işlem gününe düşüşle başlamasının ardından 6 bin 108 liradan işlem görüyor. Çeyrek altın 10 bin 132 liradan, Cumhuriyet altını 40 bin 518 liradan…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Orman Genel Müdürlüğü 76 sözleşmeli personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/orman-genel-mudurlugu-76-sozlesmeli-personel-alacak-966470.html",
-   "tarih": "2026-12-14T05:55:00.000Z",
-   "ozet": "Tarım ve Orman Bakanlığına bağlı Orman Genel Müdürlüğü (OGM), 76 sözleşmeli silahlı koruma ve güvenlik görevlisi istihdam edecek. OGM'nin konuya ilişkin ilanı, Resmi Gazete'de…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Siber Güvenlik Başkanlığı 255 personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
-   "tarih": "2026-12-14T03:21:00.000Z",
-   "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek. Bugün başlayan başvuru süreci 25 Aralık'a kadar devam edecek.",
    "kaynak": "TRT Haber"
   }
  ]
