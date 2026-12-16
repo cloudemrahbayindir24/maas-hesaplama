@@ -1,10 +1,87 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-15T07:43:20.084Z",
+ "guncellendi": "2026-12-16T04:46:30.554Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ihrac-edilecek-av-ve-spor-silahlarinda-tse-zorunlulugu-kaldirildi-966720.html",
+   "tarih": "2026-12-16T04:25:00.000Z",
+   "ozet": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı. İçişleri Bakanlığının ilgili yönetmeliği Resmi Gazete'de yayımlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Merkez Bankası'ndan kredi ve KMH limit büyümesi düzenlemesi",
+   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasindan-kredi-ve-kmh-limit-buyumesi-duzenlemesi-966719.html",
+   "tarih": "2026-12-16T04:22:00.000Z",
+   "ozet": "Merkez Bankası, kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html",
+   "tarih": "2026-12-15T21:54:00.000Z",
+   "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ticaret Bakanlığından lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama-966683.html",
+   "tarih": "2026-12-15T19:58:00.000Z",
+   "ozet": "Ticaret Bakanlığı, lisanslı depoculuk faaliyeti yürüten bir şirkete ait iki şubede tespit edilen ürün eksikliğine ilişkin idari işlemlerin derhal uygulandığını ve sorumlular…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-966670.html",
+   "tarih": "2026-12-15T15:33:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,08 değer kazanarak 10.896,56 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Aralık ayı SED ödemeleri hesaplara yatırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-sed-odemeleri-hesaplara-yatirildi-966645.html",
+   "tarih": "2026-12-15T11:40:00.000Z",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, çocukların sosyal açıdan desteklenmesi ve eğitim giderlerinin karşılanması için aralık ayına yönelik toplam 2 milyar 318…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kışın sevilen lezzeti kestanenin tanesi 25 liradan satılıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/kisin-sevilen-lezzeti-kestanenin-tanesi-25-liradan-satiliyor-966632.html",
+   "tarih": "2026-12-15T09:48:00.000Z",
+   "ozet": "Kış aylarının vazgeçilmez lezzetlerinden kestane fiyatıyla dikkat çekiyor. Seyyar tezgahlarda 100 gramı 150 TL’den satılan pişmiş kestanenin tane fiyatı 20-25 liraya, kilosu ise…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Zorunlu trafik sigortasında hasar limitleri artıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/zorunlu-trafik-sigortasinda-hasar-limitleri-artiyor-966630.html",
+   "tarih": "2026-12-15T09:36:00.000Z",
+   "ozet": "1 Ocak 2027'den itibaren araç başına maddi hasar teminatı 400 bin liradan 550 bin liraya, kişi başına bedeni zarar teminatı ise 3,6 milyon liradan 5 milyon liraya yükseliyor. Yeni…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bütçe uygulama sonuçları açıklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/butce-uygulama-sonuclari-aciklandi-966621.html",
+   "tarih": "2026-12-15T09:10:00.000Z",
+   "ozet": "Türkiye'nin merkezi yönetim bütçe gelirleri kasımda 1 trilyon 768,2 milyar lira, giderleri 1 trilyon 624,5 milyar lira oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sanayi ve Teknoloji Bakanlığı teknoloji geliştirme bölgelerinde hedef büyüttü",
+   "link": "https://www.trthaber.com/haber/ekonomi/sanayi-ve-teknoloji-bakanligi-teknoloji-gelistirme-bolgelerinde-hedef-buyuttu-966613.html",
+   "tarih": "2026-12-15T08:28:00.000Z",
+   "ozet": "Milli Teknoloji Hamlesi kapsamında verilen desteklerle Türkiye genelindeki teknoloji geliştirme bölgelerinin (TGB) sayısının gelecek yıl 103'e, 2029'da 113'e yükseltilmesi…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari Ücret Tespit Komisyonu ikinci toplantısı sona erdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-966609.html",
+   "tarih": "2026-12-15T08:14:00.000Z",
+   "ozet": "Asgari Ücret Tespit Komisyonunun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki ikinci toplantısı sona erdi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Hizmet üretim endeksi ekimde yüzde 1,1 arttı",
    "link": "https://www.trthaber.com/haber/ekonomi/hizmet-uretim-endeksi-ekimde-yuzde-11-artti-966600.html",
@@ -136,83 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
    "tarih": "2026-12-14T03:21:00.000Z",
    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığınca çeşitli pozisyonlarda 255 personel istihdam edilecek. Bugün başlayan başvuru süreci 25 Aralık'a kadar devam edecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma",
-   "link": "https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html",
-   "tarih": "2026-12-13T14:47:00.000Z",
-   "ozet": "Ticaret Bakanlığı, Muş'un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, \"Şirket yetkilileri tutuklanmış olup, halihazırda…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yat turizminin kapasitesi 4 yeni marinayla artacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/yat-turizminin-kapasitesi-4-yeni-marinayla-artacak-966406.html",
-   "tarih": "2026-12-13T09:47:00.000Z",
-   "ozet": "Bakan Uraloğlu, yat limanı projelerinde çalışmaların devam ettiğini belirterek, \"Datça, Aydıncık, Tekirdağ ve Haliç yat limanı projelerimizle 943 teknelik yeni kapasite…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Elektrik üretimi ekimde yüzde 4,7 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/elektrik-uretimi-ekimde-yuzde-47-artti-966402.html",
-   "tarih": "2026-12-13T09:03:00.000Z",
-   "ozet": "Türkiye'nin lisanslı elektrik üretimi, ekimde geçen yılın aynı ayına göre yüzde 4,7 artarak 26 milyon 632 bin 448 megavatsaat oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Emtia piyasaları karışık seyrediyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
-   "tarih": "2026-12-13T08:32:00.000Z",
-   "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basliyor-966394.html",
-   "tarih": "2026-12-13T08:24:00.000Z",
-   "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: 123 fonda 444 bin 995 kişiye 200 milyar lira ödendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-123-fonda-444-bin-995-kisiye-200-milyar-lira-odendi-966378.html",
-   "tarih": "2026-12-12T19:05:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, tasfiye kapsamında 444 bin 995 yatırımcıya toplam 200 milyar lira ödeme yapıldığını, yatırımcıların yüzde 90'ının net yatırım tutarını veya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakanlık'tan 'imar affı' iddialarına yalanlama",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakanliktan-imar-affi-iddialarina-yalanlama-966365.html",
-   "tarih": "2026-12-12T15:38:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca, bazı sosyal medya hesaplarında ve medya organlarında servis edilen \"imar affı geleceği yönünde çalışma olduğu\" iddialarının…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'ye 10 ayda 9,4 milyar dolar doğrudan yatırım geldi",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyeye-10-ayda-94-milyar-dolar-dogrudan-yatirim-geldi-966335.html",
-   "tarih": "2026-12-12T10:23:00.000Z",
-   "ozet": "Türkiye'ye uluslararası doğrudan yatırım (UDY) girişi, yılın 10 ayında 2025'in aynı dönemine göre yüzde 17 azalışla 9,4 milyar dolara geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
-   "tarih": "2026-12-12T08:56:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalarda gözler merkez bankalarının faiz kararlarına çevrildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi-966320.html",
-   "tarih": "2026-12-12T08:25:00.000Z",
-   "ozet": "Küresel piyasalar bu hafta negatif seyrederken gözler gelecek hafta Avrupa Merkez Bankası (ECB), İngiltere Merkez Bankası (BoE) ve Japonya Merkez Bankasının (BoJ) faiz kararlarına…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TİGEM 1120 ton mahsul buğday satacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tigem-1120-ton-mahsul-bugday-satacak-966307.html",
-   "tarih": "2026-12-12T06:30:00.000Z",
-   "ozet": "Tarım İşletmeleri Genel Müdürlüğü (TİGEM) Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğdayın satışını gerçekleştirecek.",
    "kaynak": "TRT Haber"
   }
  ]
