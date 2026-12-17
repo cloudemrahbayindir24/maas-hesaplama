@@ -1,15 +1,15 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-16T18:00:43.946Z",
+ "guncellendi": "2026-12-17T00:57:30.949Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
   {
-   "baslik": "Bakan Işıkhan'dan emekli maaşı açıklaması",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhandan-emekli-maasi-aciklamasi-966821.html",
+   "baslik": "Bakan Işıkhan: Amacımız çalışanlarımız ve işverenlerimiz için en iyi noktada buluşmak",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-amacimiz-calisanlarimiz-ve-isverenlerimiz-icin-en-iyi-noktada-bulusmak-966821.html",
    "tarih": "2026-12-16T16:42:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına ocak ayında yapılacak yasal zammın üzerinde bir artış için çalışmaların sürdüğünü söyledi.",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 yılı için belirlenecek asgari ücrete ilişkin, \"Amacımız, çalışanlarımız ve işverenlerimiz için mümkün olan en iyi noktada…",
    "kaynak": "TRT Haber"
   },
   {
