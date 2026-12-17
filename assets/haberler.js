@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-17T18:29:12.771Z",
+ "guncellendi": "2026-12-17T22:50:59.825Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
+   "tarih": "2026-12-17T21:21:00.000Z",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), dönem borcu kısmen veya tamamen ödenmemiş bireysel kredi kartları ile ödemesi 30 günden fazla gecikmiş ihtiyaç kredilerinin 48 aya…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Altın fiyatlarında son durum",
    "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-966969.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/dogal-gazda-kademeli-tarife-nasil-uygulaniyor-966752.html",
    "tarih": "2026-12-16T08:19:00.000Z",
    "ozet": "Türkiye genelindeki 22 milyon doğal gaz konut abonesinin yüzde 95'i birinci kademede yer alırken, ikinci kademedeki aboneler toplam konut tüketiminin yaklaşık yüzde 25'ini…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir",
-   "link": "https://www.trthaber.com/haber/ekonomi/turk-salcasi-131-ulkenin-mutfaginda-199-milyon-dolarlik-gelir-966740.html",
-   "tarih": "2026-12-16T07:21:00.000Z",
-   "ozet": "Türkiye'nin domates salçası ihracatı, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 12 artarak 199 milyon dolara çıktı. Domates salçası meyve sebze mamulleri dış…",
    "kaynak": "TRT Haber"
   }
  ]
