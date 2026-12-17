@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-17T00:57:30.949Z",
+ "guncellendi": "2026-12-17T11:00:12.495Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "AnkaraKırıkkaleDelice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti-966937.html",
+   "tarih": "2026-12-17T10:15:00.000Z",
+   "ozet": "42 ilin batıya açılan kapısı konumunda bulunan Kırıkkale'de kara yolu yatırımları devam ediyor. Ankara-Kırıkkale-Delice Otoyolu Projesi'nde fiziki ilerleme yüzde 67'ye ulaştı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
+   "tarih": "2026-12-17T09:24:00.000Z",
+   "ozet": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı, kasım itibarıyla yıllık bazda yüzde 47,7 artarak 515 bin 359'a yükseldi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tarımda çifte rekor beklentisi",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimda-cifte-rekor-beklentisi-966920.html",
+   "tarih": "2026-12-17T08:33:00.000Z",
+   "ozet": "Türkiye'de bu yıl tarımsal hasılanın 90 milyar doları aşması beklenirken üretimin 143,1 milyon ton, ihracatın ise 33 milyar dolarlık yıl sonu hedefiyle rekor seviyeye ulaşması…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Konut fiyatlarındaki artış 6,5 senenin en düşük seviyesinde",
+   "link": "https://www.trthaber.com/haber/ekonomi/konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde-966916.html",
+   "tarih": "2026-12-17T08:26:00.000Z",
+   "ozet": "Konut fiyatlarındaki nominal artış kasımda yıllık bazda yüzde 19,5 olarak gerçekleşirken, bu oran son 6,5 yılın en düşük seviyesi olarak kayıtlara geçti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Konut satışları geçen yılın aynı ayına göre düştü",
+   "link": "https://www.trthaber.com/haber/ekonomi/konut-satislari-gecen-yilin-ayni-ayina-gore-dustu-966896.html",
+   "tarih": "2026-12-17T07:27:00.000Z",
+   "ozet": "Türkiye genelinde kasımda satılan toplam konut sayısı, geçen yılın aynı ayına göre yüzde 11,4 azalışla 130 bin 167 olarak hesaplandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne 10.775,67 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1077567-puandan-basladi-966888.html",
+   "tarih": "2026-12-17T07:01:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,63 yükselişle 10.775,67 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum: İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-iste-fiyatlar-966885.html",
+   "tarih": "2026-12-17T06:24:00.000Z",
+   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İhracatı yasak ve kotalı doğal çiçek soğanları belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/ihracati-yasak-ve-kotali-dogal-cicek-soganlari-belirlendi-966882.html",
+   "tarih": "2026-12-17T06:14:00.000Z",
+   "ozet": "Tarım ve Orman Bakanlığı, 2027 yılı için ihracatı yasak ve kotaya tabi doğal çiçek soğanlarının türlerini belirledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Aldatıcı indirim reklamlarına 47 milyon lirayı aşan ceza",
+   "link": "https://www.trthaber.com/haber/ekonomi/aldatici-indirim-reklamlarina-47-milyon-lirayi-asan-ceza-966879.html",
+   "tarih": "2026-12-17T05:41:00.000Z",
+   "ozet": "Ticaret Bakanlığı Reklam Kurulunca, 2026 yılında indirimli satış reklamlarına ilişkin görüşülen 167 dosyanın 159'unda mevzuata aykırılık tespit edildi. İlgili dosyalara reklam…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hazine ve Maliye Bakanlığı 100 vergi müfettiş yardımcısı alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/hazine-ve-maliye-bakanligi-100-vergi-mufettis-yardimcisi-alacak-966859.html",
+   "tarih": "2026-12-17T03:28:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanlığı vergi müfettiş yardımcısı alacak. Bakanlık istihdam edilecek kadro sayısını 100 kişi olarak açıkladı.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Işıkhan: Amacımız çalışanlarımız ve işverenlerimiz için en iyi noktada buluşmak",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-amacimiz-calisanlarimiz-ve-isverenlerimiz-icin-en-iyi-noktada-bulusmak-966821.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasindan-kredi-ve-kmh-limit-buyumesi-duzenlemesi-966719.html",
    "tarih": "2026-12-16T04:22:00.000Z",
    "ozet": "Merkez Bankası, kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html",
-   "tarih": "2026-12-15T21:54:00.000Z",
-   "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığından lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama-966683.html",
-   "tarih": "2026-12-15T19:58:00.000Z",
-   "ozet": "Ticaret Bakanlığı, lisanslı depoculuk faaliyeti yürüten bir şirkete ait iki şubede tespit edilen ürün eksikliğine ilişkin idari işlemlerin derhal uygulandığını ve sorumlular…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-966670.html",
-   "tarih": "2026-12-15T15:33:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,08 değer kazanarak 10.896,56 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Aralık ayı SED ödemeleri hesaplara yatırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-sed-odemeleri-hesaplara-yatirildi-966645.html",
-   "tarih": "2026-12-15T11:40:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, çocukların sosyal açıdan desteklenmesi ve eğitim giderlerinin karşılanması için aralık ayına yönelik toplam 2 milyar 318…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kışın sevilen lezzeti kestanenin tanesi 25 liradan satılıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/kisin-sevilen-lezzeti-kestanenin-tanesi-25-liradan-satiliyor-966632.html",
-   "tarih": "2026-12-15T09:48:00.000Z",
-   "ozet": "Kış aylarının vazgeçilmez lezzetlerinden kestane fiyatıyla dikkat çekiyor. Seyyar tezgahlarda 100 gramı 150 TL’den satılan pişmiş kestanenin tane fiyatı 20-25 liraya, kilosu ise…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Zorunlu trafik sigortasında hasar limitleri artıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/zorunlu-trafik-sigortasinda-hasar-limitleri-artiyor-966630.html",
-   "tarih": "2026-12-15T09:36:00.000Z",
-   "ozet": "1 Ocak 2027'den itibaren araç başına maddi hasar teminatı 400 bin liradan 550 bin liraya, kişi başına bedeni zarar teminatı ise 3,6 milyon liradan 5 milyon liraya yükseliyor. Yeni…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bütçe uygulama sonuçları açıklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/butce-uygulama-sonuclari-aciklandi-966621.html",
-   "tarih": "2026-12-15T09:10:00.000Z",
-   "ozet": "Türkiye'nin merkezi yönetim bütçe gelirleri kasımda 1 trilyon 768,2 milyar lira, giderleri 1 trilyon 624,5 milyar lira oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sanayi ve Teknoloji Bakanlığı teknoloji geliştirme bölgelerinde hedef büyüttü",
-   "link": "https://www.trthaber.com/haber/ekonomi/sanayi-ve-teknoloji-bakanligi-teknoloji-gelistirme-bolgelerinde-hedef-buyuttu-966613.html",
-   "tarih": "2026-12-15T08:28:00.000Z",
-   "ozet": "Milli Teknoloji Hamlesi kapsamında verilen desteklerle Türkiye genelindeki teknoloji geliştirme bölgelerinin (TGB) sayısının gelecek yıl 103'e, 2029'da 113'e yükseltilmesi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari Ücret Tespit Komisyonu ikinci toplantısı sona erdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-966609.html",
-   "tarih": "2026-12-15T08:14:00.000Z",
-   "ozet": "Asgari Ücret Tespit Komisyonunun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki ikinci toplantısı sona erdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Hizmet üretim endeksi ekimde yüzde 1,1 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/hizmet-uretim-endeksi-ekimde-yuzde-11-artti-966600.html",
-   "tarih": "2026-12-15T07:18:00.000Z",
-   "ozet": "Hizmet üretim endeksi, ekimde aylık bazda yüzde 1,3 azalırken yıllık bazda yüzde 1,1 artış gösterdi.",
    "kaynak": "TRT Haber"
   }
  ]
