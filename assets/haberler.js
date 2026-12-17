@@ -1,10 +1,59 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-17T11:00:12.495Z",
+ "guncellendi": "2026-12-17T18:29:12.771Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-966969.html",
+   "tarih": "2026-12-17T13:51:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 124 bin liraya çıktı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 personel alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-personel-alacak-966966.html",
+   "tarih": "2026-12-17T12:53:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, merkez ve taşra teşkilatlarında istihdam etmek üzere 498 sözleşmeli personel alacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolar-oldu-966955.html",
+   "tarih": "2026-12-17T11:46:00.000Z",
+   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 11 Aralık haftasında bir önceki haftaya göre 4 milyar 52 milyon dolar artışla 144 milyar 301 milyon dolar oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-803-milyar-lira-oldu-966953.html",
+   "tarih": "2026-12-17T11:38:00.000Z",
+   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 11 Aralık itibarıyla 29 trilyon 802 milyar 578 milyon liraya yükseldi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TCMB Para Politikası Kurulu Toplantı Özeti yayımlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/tcmb-para-politikasi-kurulu-toplanti-ozeti-yayimlandi-966954.html",
+   "tarih": "2026-12-17T11:36:00.000Z",
+   "ozet": "TCMB Para Politikası Kurulu Toplantı Özeti'nde, \"Enerji arzı, tedarik zincirleri ve taşıma maliyetlerine ilişkin belirsizlikler sürerken, söz konusu belirsizliklerin süresi ve…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Antalya Havalimanı kasımda 1,5 milyondan fazla yolcu ağırladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/antalya-havalimani-kasimda-15-milyondan-fazla-yolcu-agirladi-966950.html",
+   "tarih": "2026-12-17T11:27:00.000Z",
+   "ozet": "Antalya Havalimanı'nda kasım ayında 1 milyon 592 bin 871 yolcuya hizmet verildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Akkuyu'nun 2. Güç Ünitesi'nde kilit koruma sistemlerinden birinin montajı tamamlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2-guc-unitesinde-kilit-koruma-sistemlerinden-birinin-montaji-tamamlandi-966938.html",
+   "tarih": "2026-12-17T10:18:00.000Z",
+   "ozet": "Akkuyu Nükleer Güç Santrali'nin (NGS) 2. Güç Ünitesi'nde, pasif kor su basma sisteminin üçüncü ve son kademesine ait hidrolik tankların montajı tamamlandı.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "AnkaraKırıkkaleDelice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
    "link": "https://www.trthaber.com/haber/ekonomi/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti-966937.html",
@@ -164,55 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/turk-salcasi-131-ulkenin-mutfaginda-199-milyon-dolarlik-gelir-966740.html",
    "tarih": "2026-12-16T07:21:00.000Z",
    "ozet": "Türkiye'nin domates salçası ihracatı, ocak-kasım döneminde geçen yılın aynı dönemine kıyasla yüzde 12 artarak 199 milyon dolara çıktı. Domates salçası meyve sebze mamulleri dış…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-966737.html",
-   "tarih": "2026-12-16T07:04:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,20 yükselişle 10.918,60 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK'dan Yatırım Fonlarına İlişkin Rehber'de yeni düzenleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/spkdan-yatirim-fonlarina-iliskin-rehberde-yeni-duzenleme-966735.html",
-   "tarih": "2026-12-16T06:49:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), serbest özel fonların herhangi bir ihraççının sermayesinin veya toplam oy haklarının yüzde 10'undan fazlasına sahip olmasını yasakladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar PMI verilerine odaklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-pmi-verilerine-odaklandi-966734.html",
-   "tarih": "2026-12-16T06:40:00.000Z",
-   "ozet": "üresel piyasalarda, ABD'de açıklanan makroekonomik verilerin enflasyonist baskıların süreceğine yönelik sinyaller vermesi risk iştahını olumsuz etkilerken, gözler bugün dünya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-966731.html",
-   "tarih": "2026-12-16T06:35:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 66 liradan işlem görüyor. Çeyrek altın 10 bin 45 liradan, cumhuriyet altını 40 bin 176 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
-   "link": "https://www.trthaber.com/haber/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani-966724.html",
-   "tarih": "2026-12-16T05:26:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanlığı, ihracat yapan ya da yüksek ihracat potansiyeline sahip firmaların uzun vadeli yatırım ve finansman ihtiyaçlarının uygun koşullarla giderilmesi için 2…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ihrac-edilecek-av-ve-spor-silahlarinda-tse-zorunlulugu-kaldirildi-966720.html",
-   "tarih": "2026-12-16T04:25:00.000Z",
-   "ozet": "İhraç edilecek av ve spor silahlarında TSE zorunluluğu kaldırıldı. İçişleri Bakanlığının ilgili yönetmeliği Resmi Gazete'de yayımlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası'ndan kredi ve KMH limit büyümesi düzenlemesi",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasindan-kredi-ve-kmh-limit-buyumesi-duzenlemesi-966719.html",
-   "tarih": "2026-12-16T04:22:00.000Z",
-   "ozet": "Merkez Bankası, kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı.",
    "kaynak": "TRT Haber"
   }
  ]
