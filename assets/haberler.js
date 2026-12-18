@@ -1,10 +1,31 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-18T18:09:58.326Z",
+ "guncellendi": "2026-12-18T22:51:24.856Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
+   "tarih": "2026-12-18T21:28:00.000Z",
+   "ozet": "Bakan Bolat, Avrupa Birliği'nin 'Made in EU' düzenlemesi eleştirdi. Kararın Avrupa'daki üreticileri ve istihdamı olumsuz etkileyeceğini belirtti. Bolat, Avrupa Birliği ile her…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiyenin-sanayide-guclenmesi-avrupaya-da-guc-katmaktadir-967122.html",
+   "tarih": "2026-12-18T19:25:00.000Z",
+   "ozet": "Bakan Kacır, AB'nin Sanayi Hızlandırıcı Yasası'nın Türkiye sanayide zayıf düştüğü için gündeme gelmiş bir konu olmadığını belirterek, \"Bu, Avrupa, sanayide ve teknolojide küresel…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html",
+   "tarih": "2026-12-18T18:35:00.000Z",
+   "ozet": "Merkez Bankası 2027 Yılı Para Politikası metnini yayımladı. Buna göre, Para Politikası Kurulu, önceden açıklanan bir takvim çerçevesinde önümüzdeki yıl 8 toplantı yapacak.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
    "link": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
@@ -192,27 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2-guc-unitesinde-kilit-koruma-sistemlerinden-birinin-montaji-tamamlandi-966938.html",
    "tarih": "2026-12-17T10:18:00.000Z",
    "ozet": "Akkuyu Nükleer Güç Santrali'nin (NGS) 2. Güç Ünitesi'nde, pasif kor su basma sisteminin üçüncü ve son kademesine ait hidrolik tankların montajı tamamlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "AnkaraKırıkkaleDelice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti-966937.html",
-   "tarih": "2026-12-17T10:15:00.000Z",
-   "ozet": "42 ilin batıya açılan kapısı konumunda bulunan Kırıkkale'de kara yolu yatırımları devam ediyor. Ankara-Kırıkkale-Delice Otoyolu Projesi'nde fiziki ilerleme yüzde 67'ye ulaştı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
-   "tarih": "2026-12-17T09:24:00.000Z",
-   "ozet": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı, kasım itibarıyla yıllık bazda yüzde 47,7 artarak 515 bin 359'a yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımda çifte rekor beklentisi",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimda-cifte-rekor-beklentisi-966920.html",
-   "tarih": "2026-12-17T08:33:00.000Z",
-   "ozet": "Türkiye'de bu yıl tarımsal hasılanın 90 milyar doları aşması beklenirken üretimin 143,1 milyon ton, ihracatın ise 33 milyar dolarlık yıl sonu hedefiyle rekor seviyeye ulaşması…",
    "kaynak": "TRT Haber"
   }
  ]
