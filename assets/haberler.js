@@ -1,10 +1,38 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-18T10:37:03.551Z",
+ "guncellendi": "2026-12-18T18:09:58.326Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
+   "tarih": "2026-12-18T16:08:00.000Z",
+   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 2,17 ve dolar/TL yüzde 0,40 değer kazanırken, euro/TL yüzde 0,49, altının gram fiyatı yüzde 1,32 değer kaybetti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altının günü düşüşle kapattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
+   "tarih": "2026-12-18T13:50:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 85 bin liraya düştü.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-967094.html",
+   "tarih": "2026-12-18T13:03:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul Havalimanı'nın günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı olduğunu duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967083.html",
+   "tarih": "2026-12-18T12:14:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 3 milyar 93 milyon 135 bin liralık tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "DOA ile 1 milyar 200 milyon ambalaj geri dönüşüme kazandırıldı",
    "link": "https://www.trthaber.com/haber/ekonomi/doa-ile-1-milyar-200-milyon-ambalaj-geri-donusume-kazandirildi-967073.html",
@@ -185,34 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/tarimda-cifte-rekor-beklentisi-966920.html",
    "tarih": "2026-12-17T08:33:00.000Z",
    "ozet": "Türkiye'de bu yıl tarımsal hasılanın 90 milyar doları aşması beklenirken üretimin 143,1 milyon ton, ihracatın ise 33 milyar dolarlık yıl sonu hedefiyle rekor seviyeye ulaşması…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Konut fiyatlarındaki artış 6,5 senenin en düşük seviyesinde",
-   "link": "https://www.trthaber.com/haber/ekonomi/konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde-966916.html",
-   "tarih": "2026-12-17T08:26:00.000Z",
-   "ozet": "Konut fiyatlarındaki nominal artış kasımda yıllık bazda yüzde 19,5 olarak gerçekleşirken, bu oran son 6,5 yılın en düşük seviyesi olarak kayıtlara geçti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Konut satışları geçen yılın aynı ayına göre düştü",
-   "link": "https://www.trthaber.com/haber/ekonomi/konut-satislari-gecen-yilin-ayni-ayina-gore-dustu-966896.html",
-   "tarih": "2026-12-17T07:27:00.000Z",
-   "ozet": "Türkiye genelinde kasımda satılan toplam konut sayısı, geçen yılın aynı ayına göre yüzde 11,4 azalışla 130 bin 167 olarak hesaplandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne 10.775,67 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1077567-puandan-basladi-966888.html",
-   "tarih": "2026-12-17T07:01:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,63 yükselişle 10.775,67 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum: İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-iste-fiyatlar-966885.html",
-   "tarih": "2026-12-17T06:24:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.",
    "kaynak": "TRT Haber"
   }
  ]
