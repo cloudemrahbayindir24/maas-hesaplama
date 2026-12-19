@@ -1,10 +1,31 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-19T10:06:20.404Z",
+ "guncellendi": "2026-12-19T15:29:16.527Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
+   "tarih": "2026-12-19T14:43:00.000Z",
+   "ozet": "Gelecek yıl için enerji verimliliğinde uygulanacak destek bedeli üst limiti, Verimlilik Artırıcı Proje (VAP) Destek Programında ve Enerji Performans Sözleşmeleri (EPS) Destek…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html",
+   "tarih": "2026-12-19T13:03:00.000Z",
+   "ozet": "Türkiye'de çevre koruma harcamaları, 2021-2025 döneminde 9 katına çıkarak 66,4 milyardan 603,9 milyar liraya çıktı. Geçen yıl en yüksek harcama, 338 milyar lirayla atık…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html",
+   "tarih": "2026-12-19T12:48:00.000Z",
+   "ozet": "Türkiye'de imalat sanayisi alanında faaliyet gösteren yüksek teknolojili yeni girişim sayısı 2016-2025 döneminde yüzde 91,7 artışla 277'den 531'e yükseldi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
    "link": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
@@ -192,27 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/gelir-idaresinin-tasra-teskilatinda-yeni-donem-967040.html",
    "tarih": "2026-12-18T07:00:00.000Z",
    "ozet": "Defterdarlıkların organizasyon yapıları, görevleri, yetki ve sorumlulukları, merkez teşkilatıyla ilişkileri ile çalışma usul ve esasları yeniden düzenlendi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gram altın güne düşüşle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-dususle-basladi-967035.html",
-   "tarih": "2026-12-18T06:41:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 6 bin 76 liradan işlem görüyor. Çeyrek altın 10 bin 66 liradan, cumhuriyet altını 40 bin 266 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalarda yapay zeka iyimserliği",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-yapay-zeka-iyimserligi-967039.html",
-   "tarih": "2026-12-18T06:40:00.000Z",
-   "ozet": "Küresel piyasalarda, yapay zeka sektörüne yönelik iyimserlik büyük ölçüde korunurken, dünyanın önde gelen merkez bankalarının önemli bir bölümü yılın son para politikası…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Nükleer enerjide mevzuata aykırı fiillere ilişkin para cezaları yeniden belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/nukleer-enerjide-mevzuata-aykiri-fiillere-iliskin-para-cezalari-yeniden-belirlendi-967031.html",
-   "tarih": "2026-12-18T06:08:00.000Z",
-   "ozet": "Nükleer, radyoaktif atık ve radyasyon tesislerinde mevzuata aykırı fiiller dolayısıyla 2027'de uygulanacak idari para cezaları, yeniden değerleme oranı olarak belirlenen yüzde…",
    "kaynak": "TRT Haber"
   }
  ]
