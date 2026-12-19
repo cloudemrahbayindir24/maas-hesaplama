@@ -1,10 +1,73 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-18T22:51:24.856Z",
+ "guncellendi": "2026-12-19T10:06:20.404Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
+   "link": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
+   "tarih": "2026-12-19T09:34:00.000Z",
+   "ozet": "Yargıtay 9. Hukuk Dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
+   "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
+   "tarih": "2026-12-19T09:04:00.000Z",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html",
+   "tarih": "2026-12-19T08:49:00.000Z",
+   "ozet": "Türksat 5B üzerinden sunulan veri hizmetleriyle yurt dışına 150 milyon liranın üzerinde ihracat gerçekleştirilirken, yine aynı uydu üzerinden 500 milyon liranın üzerinde satış…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin",
+   "link": "https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html",
+   "tarih": "2026-12-19T08:30:00.000Z",
+   "ozet": "Uzmanlar, kentsel dönüşümün yoğun olduğu bölgelerde bazı emlakçıların binaların dönüşüm sürecine ilişkin bilgileri kiracılardan gizleyebildiğini belirterek, vatandaşların konut…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Turistik Doğu Ekspresi yola çıkıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html",
+   "tarih": "2026-12-19T08:15:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 21 Aralık'ta başlayacak Turistik Doğu Ekspresi'nin 2026-2027 sezonunda Ankara-Kars güzergahında karşılıklı olarak toplam 70 sefer…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
+   "link": "https://www.trthaber.com/haber/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-967147.html",
+   "tarih": "2026-12-19T08:10:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı 13. Başvuru Çağrı İlanı'nın yayımlandığını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye, plastik poşet uygulamasıyla 50 milyar lira tasarruf sağladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-plastik-poset-uygulamasiyla-50-milyar-lira-tasarruf-sagladi-967146.html",
+   "tarih": "2026-12-19T08:06:00.000Z",
+   "ozet": "Türkiye, 2019'da hayata geçirdiği plastik poşetlerin ücretlendirilmesi uygulamasıyla yaklaşık 3,6 milyon ton plastik atığın oluşumunun önüne geçerek yaklaşık 50 milyar lira…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "BİK'ten gazete ve haber sitelerine yapay zeka yasağı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bikten-gazete-ve-haber-sitelerine-yapay-zeka-yasagi-967144.html",
+   "tarih": "2026-12-19T07:58:00.000Z",
+   "ozet": "Basın İlan Kurumu, resmi ilan şartlarında değişikliğe gitti. Buna göre, gazete ve haber sitelerinde yapay zekayla otomatik içerik üretimine izin verilmeyecek, trafik ölçümünde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
+   "tarih": "2026-12-19T03:59:00.000Z",
+   "ozet": "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle kapsam dahilindeki taşıtlarda araç takip ve kamera sistemi, görüntü kayıt cihazı ile acil durum butonu bulundurma…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
@@ -150,69 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/nukleer-enerjide-mevzuata-aykiri-fiillere-iliskin-para-cezalari-yeniden-belirlendi-967031.html",
    "tarih": "2026-12-18T06:08:00.000Z",
    "ozet": "Nükleer, radyoaktif atık ve radyasyon tesislerinde mevzuata aykırı fiiller dolayısıyla 2027'de uygulanacak idari para cezaları, yeniden değerleme oranı olarak belirlenen yüzde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Taksiler için mali cihaz uygulamasında ayrıntılar netleşti",
-   "link": "https://www.trthaber.com/haber/ekonomi/taksiler-icin-mali-cihaz-uygulamasinda-ayrintilar-netlesti-967027.html",
-   "tarih": "2026-12-18T05:52:00.000Z",
-   "ozet": "Taksiler için \"mali cihaz\" uygulamasında gerekli şartları taşıyan mükelleflerin hasılat esaslı kazanç tespiti uygulamasından yararlanabilmesine ilişkin düzenlemenin usul ve…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
-   "tarih": "2026-12-17T21:21:00.000Z",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), dönem borcu kısmen veya tamamen ödenmemiş bireysel kredi kartları ile ödemesi 30 günden fazla gecikmiş ihtiyaç kredilerinin 48 aya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-966969.html",
-   "tarih": "2026-12-17T13:51:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 124 bin liraya çıktı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 personel alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-personel-alacak-966966.html",
-   "tarih": "2026-12-17T12:53:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, merkez ve taşra teşkilatlarında istihdam etmek üzere 498 sözleşmeli personel alacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolar-oldu-966955.html",
-   "tarih": "2026-12-17T11:46:00.000Z",
-   "ozet": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 11 Aralık haftasında bir önceki haftaya göre 4 milyar 52 milyon dolar artışla 144 milyar 301 milyon dolar oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-803-milyar-lira-oldu-966953.html",
-   "tarih": "2026-12-17T11:38:00.000Z",
-   "ozet": "Bankacılık sektörünün toplam kredi hacmi, 11 Aralık itibarıyla 29 trilyon 802 milyar 578 milyon liraya yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TCMB Para Politikası Kurulu Toplantı Özeti yayımlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tcmb-para-politikasi-kurulu-toplanti-ozeti-yayimlandi-966954.html",
-   "tarih": "2026-12-17T11:36:00.000Z",
-   "ozet": "TCMB Para Politikası Kurulu Toplantı Özeti'nde, \"Enerji arzı, tedarik zincirleri ve taşıma maliyetlerine ilişkin belirsizlikler sürerken, söz konusu belirsizliklerin süresi ve…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Antalya Havalimanı kasımda 1,5 milyondan fazla yolcu ağırladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/antalya-havalimani-kasimda-15-milyondan-fazla-yolcu-agirladi-966950.html",
-   "tarih": "2026-12-17T11:27:00.000Z",
-   "ozet": "Antalya Havalimanı'nda kasım ayında 1 milyon 592 bin 871 yolcuya hizmet verildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Akkuyu'nun 2. Güç Ünitesi'nde kilit koruma sistemlerinden birinin montajı tamamlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2-guc-unitesinde-kilit-koruma-sistemlerinden-birinin-montaji-tamamlandi-966938.html",
-   "tarih": "2026-12-17T10:18:00.000Z",
-   "ozet": "Akkuyu Nükleer Güç Santrali'nin (NGS) 2. Güç Ünitesi'nde, pasif kor su basma sisteminin üçüncü ve son kademesine ait hidrolik tankların montajı tamamlandı.",
    "kaynak": "TRT Haber"
   }
  ]
