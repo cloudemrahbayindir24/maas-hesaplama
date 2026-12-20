@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-19T15:29:16.527Z",
+ "guncellendi": "2026-12-20T10:12:12.129Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
+   "link": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
+   "tarih": "2026-12-20T08:47:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
    "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-abnin-made-in-eu-duzenlemesi-henuz-yasalasmadi-967041.html",
    "tarih": "2026-12-18T07:02:00.000Z",
    "ozet": "Ticaret Bakanlığı, Avrupa Birliği'nin (AB) kamuoyunda \"Made in EU\" olarak anılan Sanayi Hızlandırma Yasası (IAA) düzenlemesinin henüz yasalaşmadığını, Avrupa Parlamentosunun (AP)…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gelir İdaresi'nin taşra teşkilatında yeni dönem",
-   "link": "https://www.trthaber.com/haber/ekonomi/gelir-idaresinin-tasra-teskilatinda-yeni-donem-967040.html",
-   "tarih": "2026-12-18T07:00:00.000Z",
-   "ozet": "Defterdarlıkların organizasyon yapıları, görevleri, yetki ve sorumlulukları, merkez teşkilatıyla ilişkileri ile çalışma usul ve esasları yeniden düzenlendi.",
    "kaynak": "TRT Haber"
   }
  ]
