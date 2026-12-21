@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-21T11:54:49.164Z",
+ "guncellendi": "2026-12-21T21:42:12.345Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Borsa günü 11.098,00 puandan kapattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html",
+   "tarih": "2026-12-21T15:29:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html",
+   "tarih": "2026-12-21T13:40:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 75 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
    "link": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html",
    "tarih": "2026-12-18T18:35:00.000Z",
    "ozet": "Merkez Bankası 2027 Yılı Para Politikası metnini yayımladı. Buna göre, Para Politikası Kurulu, önceden açıklanan bir takvim çerçevesinde önümüzdeki yıl 8 toplantı yapacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
-   "tarih": "2026-12-18T16:08:00.000Z",
-   "ozet": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 2,17 ve dolar/TL yüzde 0,40 değer kazanırken, euro/TL yüzde 0,49, altının gram fiyatı yüzde 1,32 değer kaybetti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altının günü düşüşle kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
-   "tarih": "2026-12-18T13:50:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 85 bin liraya düştü.",
    "kaynak": "TRT Haber"
   }
  ]
