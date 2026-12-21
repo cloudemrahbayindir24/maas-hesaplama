@@ -1,123 +1,123 @@
 /* Otomatik üretilir: node _kaynak/kur-guncelle.js — elle düzenlemeyin. */
 window.KURLAR = {
  "kaynak": "TCMB",
- "tarih": "18.12.2026",
- "bultenNo": "2026/239",
+ "tarih": "21.12.2026",
+ "bultenNo": "2026/240",
  "kurlar": [
   {
    "kod": "USD",
    "isim": "ABD DOLARI",
    "birim": 1,
-   "dovizAlis": 51.2318,
-   "dovizSatis": 51.3241,
-   "efektifAlis": 51.1959,
-   "efektifSatis": 51.4011
+   "dovizAlis": 51.3481,
+   "dovizSatis": 51.4406,
+   "efektifAlis": 51.3122,
+   "efektifSatis": 51.5178
   },
   {
    "kod": "AUD",
    "isim": "AVUSTRALYA DOLARI",
    "birim": 1,
-   "dovizAlis": 33.0669,
-   "dovizSatis": 33.2825,
-   "efektifAlis": 32.9148,
-   "efektifSatis": 33.4822
+   "dovizAlis": 33.1996,
+   "dovizSatis": 33.4161,
+   "efektifAlis": 33.0469,
+   "efektifSatis": 33.6166
   },
   {
    "kod": "DKK",
    "isim": "DANİMARKA KRONU",
    "birim": 1,
-   "dovizAlis": 7.3367,
-   "dovizSatis": 7.3728,
-   "efektifAlis": 7.3316,
-   "efektifSatis": 7.3897
+   "dovizAlis": 7.3325,
+   "dovizSatis": 7.3685,
+   "efektifAlis": 7.3274,
+   "efektifSatis": 7.3855
   },
   {
    "kod": "EUR",
    "isim": "EURO",
    "birim": 1,
-   "dovizAlis": 54.9333,
-   "dovizSatis": 55.0322,
-   "efektifAlis": 54.8948,
-   "efektifSatis": 55.1148
+   "dovizAlis": 54.901,
+   "dovizSatis": 54.9999,
+   "efektifAlis": 54.8625,
+   "efektifSatis": 55.0824
   },
   {
    "kod": "GBP",
    "isim": "İNGİLİZ STERLİNİ",
    "birim": 1,
-   "dovizAlis": 65.437,
-   "dovizSatis": 65.7781,
-   "efektifAlis": 65.3912,
-   "efektifSatis": 65.8768
+   "dovizAlis": 65.5057,
+   "dovizSatis": 65.8472,
+   "efektifAlis": 65.4598,
+   "efektifSatis": 65.946
   },
   {
    "kod": "CHF",
    "isim": "İSVİÇRE FRANGI",
    "birim": 1,
-   "dovizAlis": 58.9747,
-   "dovizSatis": 59.3533,
-   "efektifAlis": 58.8862,
-   "efektifSatis": 59.4423
+   "dovizAlis": 59.045,
+   "dovizSatis": 59.4241,
+   "efektifAlis": 58.9564,
+   "efektifSatis": 59.5132
   },
   {
    "kod": "SEK",
    "isim": "İSVEÇ KRONU",
    "birim": 1,
-   "dovizAlis": 4.8441,
-   "dovizSatis": 4.8943,
-   "efektifAlis": 4.8408,
-   "efektifSatis": 4.9056
+   "dovizAlis": 4.8585,
+   "dovizSatis": 4.9088,
+   "efektifAlis": 4.8551,
+   "efektifSatis": 4.9201
   },
   {
    "kod": "CAD",
    "isim": "KANADA DOLARI",
    "birim": 1,
-   "dovizAlis": 35.4489,
-   "dovizSatis": 35.6088,
-   "efektifAlis": 35.3178,
-   "efektifSatis": 35.7441
+   "dovizAlis": 35.5769,
+   "dovizSatis": 35.7373,
+   "efektifAlis": 35.4452,
+   "efektifSatis": 35.8731
   },
   {
    "kod": "KWD",
    "isim": "KUVEYT DİNARI",
    "birim": 1,
-   "dovizAlis": 164.2315,
-   "dovizSatis": 166.3805,
-   "efektifAlis": 161.7681,
-   "efektifSatis": 168.8762
+   "dovizAlis": 164.6044,
+   "dovizSatis": 166.7583,
+   "efektifAlis": 162.1354,
+   "efektifSatis": 169.2597
   },
   {
    "kod": "NOK",
    "isim": "NORVEÇ KRONU",
    "birim": 1,
-   "dovizAlis": 5.1113,
-   "dovizSatis": 5.1456,
-   "efektifAlis": 5.1077,
-   "efektifSatis": 5.1575
+   "dovizAlis": 5.1395,
+   "dovizSatis": 5.174,
+   "efektifAlis": 5.1359,
+   "efektifSatis": 5.1859
   },
   {
    "kod": "SAR",
    "isim": "SUUDİ ARABİSTAN RİYALİ",
    "birim": 1,
-   "dovizAlis": 13.6562,
-   "dovizSatis": 13.6808,
-   "efektifAlis": 13.5538,
-   "efektifSatis": 13.7834
+   "dovizAlis": 13.6876,
+   "dovizSatis": 13.7123,
+   "efektifAlis": 13.5849,
+   "efektifSatis": 13.8151
   },
   {
    "kod": "JPY",
    "isim": "JAPON YENİ",
    "birim": 100,
-   "dovizAlis": 31.6755,
-   "dovizSatis": 31.8853,
-   "efektifAlis": 31.5583,
-   "efektifSatis": 32.0064
+   "dovizAlis": 31.6926,
+   "dovizSatis": 31.9025,
+   "efektifAlis": 31.5753,
+   "efektifSatis": 32.0237
   },
   {
    "kod": "RON",
    "isim": "RUMEN LEYİ",
    "birim": 1,
-   "dovizAlis": 10.2128,
-   "dovizSatis": 10.3464,
+   "dovizAlis": 10.2083,
+   "dovizSatis": 10.3419,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -125,8 +125,8 @@ window.KURLAR = {
    "kod": "RUB",
    "isim": "RUS RUBLESİ",
    "birim": 1,
-   "dovizAlis": 0.61288,
-   "dovizSatis": 0.6209,
+   "dovizAlis": 0.61406,
+   "dovizSatis": 0.6221,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -134,8 +134,8 @@ window.KURLAR = {
    "kod": "CNY",
    "isim": "ÇİN YUANI",
    "birim": 1,
-   "dovizAlis": 7.5997,
-   "dovizSatis": 7.6991,
+   "dovizAlis": 7.6142,
+   "dovizSatis": 7.7138,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -143,8 +143,8 @@ window.KURLAR = {
    "kod": "PKR",
    "isim": "PAKİSTAN RUPİSİ",
    "birim": 1,
-   "dovizAlis": 0.18413,
-   "dovizSatis": 0.18654,
+   "dovizAlis": 0.1847,
+   "dovizSatis": 0.18712,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -152,8 +152,8 @@ window.KURLAR = {
    "kod": "QAR",
    "isim": "KATAR RİYALİ",
    "birim": 1,
-   "dovizAlis": 13.971,
-   "dovizSatis": 14.1538,
+   "dovizAlis": 14.0125,
+   "dovizSatis": 14.1958,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -161,8 +161,8 @@ window.KURLAR = {
    "kod": "KRW",
    "isim": "GÜNEY KORE WONU",
    "birim": 1,
-   "dovizAlis": 0.03786,
-   "dovizSatis": 0.03835,
+   "dovizAlis": 0.03828,
+   "dovizSatis": 0.03878,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -170,8 +170,8 @@ window.KURLAR = {
    "kod": "AZN",
    "isim": "AZERBAYCAN YENİ MANATI",
    "birim": 1,
-   "dovizAlis": 29.9674,
-   "dovizSatis": 30.3595,
+   "dovizAlis": 30.0355,
+   "dovizSatis": 30.4285,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -179,8 +179,8 @@ window.KURLAR = {
    "kod": "AED",
    "isim": "BİRLEŞİK ARAP EMİRLİKLERİ DİRHEMİ",
    "birim": 1,
-   "dovizAlis": 13.87,
-   "dovizSatis": 14.0515,
+   "dovizAlis": 13.9022,
+   "dovizSatis": 14.0841,
    "efektifAlis": null,
    "efektifSatis": null
   },
@@ -188,17 +188,17 @@ window.KURLAR = {
    "kod": "KZT",
    "isim": "KAZAKİSTAN TENGESİ",
    "birim": 1,
-   "dovizAlis": 0.10995,
-   "dovizSatis": 0.11139,
+   "dovizAlis": 0.11002,
+   "dovizSatis": 0.11145,
    "efektifAlis": null,
    "efektifSatis": null
   }
  ],
  "altin": {
-  "onsTL": 188709.09,
-  "gramTL": 6067.14,
-  "tarih": "2026-12-18",
+  "onsTL": 187756.5,
+  "gramTL": 6036.51,
+  "tarih": "2026-12-20",
   "kaynak": "Uluslararası ons fiyatı (fawazahmed0/currency-api)"
  },
- "guncellendi": "2026-12-18T17:54:41.107Z"
+ "guncellendi": "2026-12-21T21:19:33.538Z"
 };
