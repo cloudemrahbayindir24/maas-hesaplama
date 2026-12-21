@@ -1,10 +1,94 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-20T10:12:12.129Z",
+ "guncellendi": "2026-12-21T11:54:49.164Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html",
+   "tarih": "2026-12-21T10:26:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, bu yılki asgari ücret sürecinin tamamlanmasının ardından ocak ya da şubat ayının başında Asgari Ücret Tespit Komisyonu'nun…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html",
+   "tarih": "2026-12-21T09:57:00.000Z",
+   "ozet": "TCDD, 57 tren teşkil işçisi ve 20 istasyon operasyon işçisi olmak üzere toplam 77 işçi alımı yapacak. Başvurular 25 Aralık'a kadar İŞKUR üzerinden alınacak, adaylar 14 Ocak…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "OSD'den Made in Europe uyarısı: Gümrük Birliği hükümlerine aykırı",
+   "link": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html",
+   "tarih": "2026-12-21T08:52:00.000Z",
+   "ozet": "Otomotiv Sanayii Derneği (OSD), Avrupa otomotiv sanayisinin ayrılmaz bir parçası olan Türkiye'nin \"Made in Europe\" düzenlemesinin dışında bırakılmasının Gümrük Birliği'ne aykırı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurumu ihlallere 23 milyar lira ceza kesti",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html",
+   "tarih": "2026-12-21T08:31:00.000Z",
+   "ozet": "Rekabet Kurumu Başkanı Birol Küle, kurul olarak bu yıl teşebbüslere yaklaşık 23 milyar lira para cezası kestiklerini, son iki yılda kesilen ceza tutarının da 35 milyar liraya…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kozmetik ürünlerde her derde deva tanıtımına izin yok",
+   "link": "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html",
+   "tarih": "2026-12-21T08:29:00.000Z",
+   "ozet": "Ticaret Bakanlığı Tüketicinin Korunması ve Piyasa Gözetimi Genel Müdürü Avni Dilber, kozmetik ürünlerin ilaç gibi tanıtılmasının ve sağlık sorunlarına çözüm sunduğu yönünde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İhtiyaç sahibi çocuklar için 24,1 milyar liralık Sosyal ve Ekonomik Destek ödemesi",
+   "link": "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html",
+   "tarih": "2026-12-21T08:28:00.000Z",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların aile ortamında sağlıklı gelişimlerini sürdürebilmeleri ve aile bütünlüğünün korunması amacıyla yürüttüğü Sosyal ve Ekonomik Destek…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/aile-ve-genclik-fonu-ile-bu-ay-1-milyar-42-milyon-lira-odeme-yapildi-967306.html",
+   "tarih": "2026-12-21T08:25:00.000Z",
+   "ozet": "Aile ve Gençlik Fonu kapsamında bu ay 9 bin 138 gence 1 milyar 42 milyon lira ödeme yapıldı. Bugüne kadar ise evlilik yolundaki 258 bin 818 gence yaklaşık 25 milyar 124 milyon…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TMSF, bir şirketi satışa çıkardı",
+   "link": "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html",
+   "tarih": "2026-12-21T07:02:00.000Z",
+   "ozet": "Tasarruf Mevduatı Sigorta Fonu (TMSF), Güçbirliği Tekstil Makineleri Ticari ve İktisadi Bütünlüğü'nü 14 milyon 260 bin lira muhammen bedelle satışa çıkardı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Serbest bölgelerden yılın 11 ayında 12 milyar dolarlık ihracat",
+   "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html",
+   "tarih": "2026-12-21T06:47:00.000Z",
+   "ozet": "Ticaret Bakanlığı, Türkiye genelindeki 19 serbest bölgenin toplam ihracatının 11 ayda yıllık yüzde 6,9 artışla 12,08 milyar dolara ulaştığını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın haftaya artışla başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html",
+   "tarih": "2026-12-21T06:39:00.000Z",
+   "ozet": "Gram altın, haftanın ilk işlem gününe yükselişle başlamasının ardından 6 bin 52 liradan işlem görüyor. Çeyrek altın 10 bin 66 liradan, Cumhuriyet altını 40 bin 163 liradan…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Turistik Doğu Ekspresi yeni sezonun ilk seferine çıkıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html",
+   "tarih": "2026-12-21T04:46:00.000Z",
+   "ozet": "Turistik Doğu Ekspresi, 2026-2027 kış sezonu kapsamında ilk seferine bugün çıkıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücrette kritik hafta",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html",
+   "tarih": "2026-12-21T03:35:00.000Z",
+   "ozet": "Milyonlarca çalışanın merakla beklediği 2027 yılı asgari ücretinin belirlenmesi sürecinde gözler, gelecek hafta yapılacak 3'üncü toplantıya çevrildi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
    "link": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
@@ -129,90 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
    "tarih": "2026-12-18T13:50:00.000Z",
    "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 85 bin liraya düştü.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-967094.html",
-   "tarih": "2026-12-18T13:03:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul Havalimanı'nın günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı olduğunu duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967083.html",
-   "tarih": "2026-12-18T12:14:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 3 milyar 93 milyon 135 bin liralık tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DOA ile 1 milyar 200 milyon ambalaj geri dönüşüme kazandırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/doa-ile-1-milyar-200-milyon-ambalaj-geri-donusume-kazandirildi-967073.html",
-   "tarih": "2026-12-18T10:31:00.000Z",
-   "ozet": "Türkiye Çevre Ajansı Başkanı Nurullah Öztürk, Depozitosu Olan Ambalajlar (DOA) sistemiyle 1 Temmuz 2026'da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gayrimenkul sektöründe istihdam 10 yılda yüzde 108 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/gayrimenkul-sektorunde-istihdam-10-yilda-yuzde-108-artti-967061.html",
-   "tarih": "2026-12-18T08:34:00.000Z",
-   "ozet": "Gayrimenkul faaliyetleri sektöründe ücretli çalışan sayısı, Ocak 2017'den Ekim 2026'ya kadar geçen dönemde yüzde 108,2 artışla 67 bin 14'ten 139 bin 548'e ulaşarak rekor seviyeyi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Su yönetiminde yerli HİDROTÜRK dönemi başlıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/su-yonetiminde-yerli-hidroturk-donemi-basliyor-967059.html",
-   "tarih": "2026-12-18T08:32:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, su kaynaklarının yönetimine ilişkin hidroloji, su kalitesi ve su tahsisi modellerini tek çatı altında toplayacak yerli HİDROTÜRK modelinin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Doğal gaz tasarruf tedbirleri yüzde 30'a varan verimlilik sağlıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/dogal-gaz-tasarruf-tedbirleri-yuzde-30a-varan-verimlilik-sagliyor-967055.html",
-   "tarih": "2026-12-18T08:08:00.000Z",
-   "ozet": "Kış mevsiminde artan doğal gaz kullanımına yönelik tasarruf tedbirleri, yüzde 30'a varan verimlilik sağlıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İTO Başkanı Avdagiç: Bu kararla Avrupa üretim ve istihdam kaybına uğrayacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/ito-baskani-avdagic-bu-kararla-avrupa-uretim-ve-istihdam-kaybina-ugrayacak-967025.html",
-   "tarih": "2026-12-18T08:01:00.000Z",
-   "ozet": "İstanbul Ticaret Odası Başkanı Şekib Avdagiç, Avrupa Birliği'nin Türkiye'nin ticaretini kısıtlayıcı adımlarını eleştirdi. Avdagiç, \"Türkiye'nin Gümrük Birliği anlaşmasından gelen…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SGK'nın eDevlet hizmetlerini kullanım sayısı 1,4 milyarı aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/sgknin-e-devlet-hizmetlerini-kullanim-sayisi-14-milyari-asti-967051.html",
-   "tarih": "2026-12-18T07:49:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumunun (SGK) e-Devlet'ten sunduğu hizmetlerin kullanım sayısının bu yıl 1,4 milyarı aştığını bildirdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sosyal korumaya 2025'te 6,8 trilyon lira harcandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/sosyal-korumaya-2025te-68-trilyon-lira-harcandi-967050.html",
-   "tarih": "2026-12-18T07:36:00.000Z",
-   "ozet": "Türkiye'de 2025'te sosyal koruma harcamaları bir önceki yıla göre yüzde 37,5 artışla 6 trilyon 825 milyar 981 milyon lira olurken, en fazla yardımı emekliler ve yaşlılar aldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TPAO, Batman'da 5 yıl petrol arayacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tpao-batmanda-5-yil-petrol-arayacak-967048.html",
-   "tarih": "2026-12-18T07:16:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967046.html",
-   "tarih": "2026-12-18T07:16:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,18 yükselişle 10.911,36 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığı: AB'nin Made in EU düzenlemesi henüz yasalaşmadı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-abnin-made-in-eu-duzenlemesi-henuz-yasalasmadi-967041.html",
-   "tarih": "2026-12-18T07:02:00.000Z",
-   "ozet": "Ticaret Bakanlığı, Avrupa Birliği'nin (AB) kamuoyunda \"Made in EU\" olarak anılan Sanayi Hızlandırma Yasası (IAA) düzenlemesinin henüz yasalaşmadığını, Avrupa Parlamentosunun (AP)…",
    "kaynak": "TRT Haber"
   }
  ]
