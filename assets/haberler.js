@@ -1,10 +1,73 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-21T21:42:12.345Z",
+ "guncellendi": "2026-12-22T11:42:27.465Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html",
+   "tarih": "2026-12-22T11:17:00.000Z",
+   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücrette 3. toplantı bugün yapılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-bugun-yapilacak-967470.html",
+   "tarih": "2026-12-22T10:13:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde Asgari Ücret Tespit Komisyonu’nun 3. toplantısı bugün saat 16.30'da yapılacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'nin rüzgar ve güneş enerjisi gücü 45 bin megavatı aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ruzgar-ve-gunes-enerjisi-gucu-45-bin-megavati-asti-967465.html",
+   "tarih": "2026-12-22T09:31:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, toplam elektrik kurulu gücün 129 bin 168 megavata yükseldiğini belirterek, \"Rüzgâr ve güneş enerjisinde 45 bin megavatı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'den 70'ten fazla ülkeye 15 milyon dolarlık çiçek ihracatı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyeden-70ten-fazla-ulkeye-15-milyon-dolarlik-cicek-ihracati-967445.html",
+   "tarih": "2026-12-22T08:10:00.000Z",
+   "ozet": "Türkiye'den Noel ve yılbaşı dolayısıyla 70'ten fazla ülkeye 100 milyon dal kesme çiçek gönderildi. İhracattan yaklaşık 15 milyon dolar gelir elde edildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "AJet, 4 uçağı daha filosuna kattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ajet-4-ucagi-daha-filosuna-katti-967439.html",
+   "tarih": "2026-12-22T07:46:00.000Z",
+   "ozet": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
+   "tarih": "2026-12-22T07:12:00.000Z",
+   "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altında düşüş sürüyor: İşte son fiyatlar",
+   "link": "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html",
+   "tarih": "2026-12-22T06:31:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 966 liradan işlem görüyor. Çeyrek altın 9 bin 918 liradan, cumhuriyet altını 39 bin 672 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html",
+   "tarih": "2026-12-22T00:30:00.000Z",
+   "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html",
+   "tarih": "2026-12-21T23:42:00.000Z",
+   "ozet": "Sağlık Bakanlığınca, taşra teşkilatındaki çeşitli pozisyonlar için 8 bin 939 sürekli işçi alımı yapılacak.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Borsa günü 11.098,00 puandan kapattı",
    "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html",
@@ -150,69 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html",
    "tarih": "2026-12-19T08:49:00.000Z",
    "ozet": "Türksat 5B üzerinden sunulan veri hizmetleriyle yurt dışına 150 milyon liranın üzerinde ihracat gerçekleştirilirken, yine aynı uydu üzerinden 500 milyon liranın üzerinde satış…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin",
-   "link": "https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html",
-   "tarih": "2026-12-19T08:30:00.000Z",
-   "ozet": "Uzmanlar, kentsel dönüşümün yoğun olduğu bölgelerde bazı emlakçıların binaların dönüşüm sürecine ilişkin bilgileri kiracılardan gizleyebildiğini belirterek, vatandaşların konut…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Turistik Doğu Ekspresi yola çıkıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html",
-   "tarih": "2026-12-19T08:15:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 21 Aralık'ta başlayacak Turistik Doğu Ekspresi'nin 2026-2027 sezonunda Ankara-Kars güzergahında karşılıklı olarak toplam 70 sefer…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
-   "link": "https://www.trthaber.com/haber/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-967147.html",
-   "tarih": "2026-12-19T08:10:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı 13. Başvuru Çağrı İlanı'nın yayımlandığını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye, plastik poşet uygulamasıyla 50 milyar lira tasarruf sağladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-plastik-poset-uygulamasiyla-50-milyar-lira-tasarruf-sagladi-967146.html",
-   "tarih": "2026-12-19T08:06:00.000Z",
-   "ozet": "Türkiye, 2019'da hayata geçirdiği plastik poşetlerin ücretlendirilmesi uygulamasıyla yaklaşık 3,6 milyon ton plastik atığın oluşumunun önüne geçerek yaklaşık 50 milyar lira…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "BİK'ten gazete ve haber sitelerine yapay zeka yasağı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bikten-gazete-ve-haber-sitelerine-yapay-zeka-yasagi-967144.html",
-   "tarih": "2026-12-19T07:58:00.000Z",
-   "ozet": "Basın İlan Kurumu, resmi ilan şartlarında değişikliğe gitti. Buna göre, gazete ve haber sitelerinde yapay zekayla otomatik içerik üretimine izin verilmeyecek, trafik ölçümünde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
-   "tarih": "2026-12-19T03:59:00.000Z",
-   "ozet": "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle kapsam dahilindeki taşıtlarda araç takip ve kamera sistemi, görüntü kayıt cihazı ile acil durum butonu bulundurma…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
-   "tarih": "2026-12-18T21:28:00.000Z",
-   "ozet": "Bakan Bolat, Avrupa Birliği'nin 'Made in EU' düzenlemesi eleştirdi. Kararın Avrupa'daki üreticileri ve istihdamı olumsuz etkileyeceğini belirtti. Bolat, Avrupa Birliği ile her…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiyenin-sanayide-guclenmesi-avrupaya-da-guc-katmaktadir-967122.html",
-   "tarih": "2026-12-18T19:25:00.000Z",
-   "ozet": "Bakan Kacır, AB'nin Sanayi Hızlandırıcı Yasası'nın Türkiye sanayide zayıf düştüğü için gündeme gelmiş bir konu olmadığını belirterek, \"Bu, Avrupa, sanayide ve teknolojide küresel…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html",
-   "tarih": "2026-12-18T18:35:00.000Z",
-   "ozet": "Merkez Bankası 2027 Yılı Para Politikası metnini yayımladı. Buna göre, Para Politikası Kurulu, önceden açıklanan bir takvim çerçevesinde önümüzdeki yıl 8 toplantı yapacak.",
    "kaynak": "TRT Haber"
   }
  ]
