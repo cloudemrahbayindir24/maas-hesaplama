@@ -1,22 +1,64 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-22T11:42:27.465Z",
+ "guncellendi": "2026-12-22T19:56:16.969Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
   {
+   "baslik": "Bakan Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html",
+   "tarih": "2026-12-22T19:21:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat, vatandaşların gelirlerindeki artışı fırsata çevirmeye kalkışan, fahiş fiyat artışlarına yeltenenlere fırsat verilmeyeceğini belirterek, \"Bu doğrultuda…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yeni asgari ücret belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
+   "tarih": "2026-12-22T17:30:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Testpit Komisyonu'nun 3'üncü toplantısının ardından milyonlarca çalışanın beklediği kararı duyurdu. Buna göre, yeni…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Uraloğlu: Uçuş ağımızı 133 ülkede 357 noktaya ulaştırdık",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
+   "tarih": "2026-12-22T16:57:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Türk Hava Yollarımızın Çin’in Chengdu şehrine başlattığı seferlerle uluslararası uçuş ağımıza yeni bir halka daha ekleyerek 357…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html",
+   "tarih": "2026-12-22T16:00:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücrette 3. toplantı başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html",
+   "tarih": "2026-12-22T13:46:00.000Z",
+   "ozet": "Asgari Ücret Tespit Komisyonu'nun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki üçüncü toplantısı başladı. Çalışma ve Sosyal Güvenlik Bakanlığı'nda…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
+   "link": "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html",
+   "tarih": "2026-12-22T12:34:00.000Z",
+   "ozet": "Dış Ekonomik İlişkiler Kurulu (DEİK) Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html",
+   "tarih": "2026-12-22T11:32:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek 2027 beklentilerine ilişkin, \"Türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. Bununla birlikte finansal koşullar daha…",
+   "kaynak": "TRT Haber"
+  },
+  {
    "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
    "link": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html",
    "tarih": "2026-12-22T11:17:00.000Z",
    "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücrette 3. toplantı bugün yapılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-bugun-yapilacak-967470.html",
-   "tarih": "2026-12-22T10:13:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde Asgari Ücret Tespit Komisyonu’nun 3. toplantısı bugün saat 16.30'da yapılacak.",
    "kaynak": "TRT Haber"
   },
   {
@@ -171,48 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
    "tarih": "2026-12-20T08:47:00.000Z",
    "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
-   "tarih": "2026-12-19T14:43:00.000Z",
-   "ozet": "Gelecek yıl için enerji verimliliğinde uygulanacak destek bedeli üst limiti, Verimlilik Artırıcı Proje (VAP) Destek Programında ve Enerji Performans Sözleşmeleri (EPS) Destek…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html",
-   "tarih": "2026-12-19T13:03:00.000Z",
-   "ozet": "Türkiye'de çevre koruma harcamaları, 2021-2025 döneminde 9 katına çıkarak 66,4 milyardan 603,9 milyar liraya çıktı. Geçen yıl en yüksek harcama, 338 milyar lirayla atık…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html",
-   "tarih": "2026-12-19T12:48:00.000Z",
-   "ozet": "Türkiye'de imalat sanayisi alanında faaliyet gösteren yüksek teknolojili yeni girişim sayısı 2016-2025 döneminde yüzde 91,7 artışla 277'den 531'e yükseldi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
-   "link": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
-   "tarih": "2026-12-19T09:34:00.000Z",
-   "ozet": "Yargıtay 9. Hukuk Dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-   "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
-   "tarih": "2026-12-19T09:04:00.000Z",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html",
-   "tarih": "2026-12-19T08:49:00.000Z",
-   "ozet": "Türksat 5B üzerinden sunulan veri hizmetleriyle yurt dışına 150 milyon liranın üzerinde ihracat gerçekleştirilirken, yine aynı uydu üzerinden 500 milyon liranın üzerinde satış…",
    "kaynak": "TRT Haber"
   }
  ]
