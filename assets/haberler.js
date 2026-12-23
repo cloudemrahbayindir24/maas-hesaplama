@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-23T11:34:00.611Z",
+ "guncellendi": "2026-12-23T19:37:33.678Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
+   "tarih": "2026-12-23T19:15:00.000Z",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa ülkeleri ile otomotivde derin bir iş birliğinin olduğunu belirterek, \"Birlikte üretiyor, birlikte kazanıyoruz. Bu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html",
+   "tarih": "2026-12-23T14:49:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 45 bin lira oldu.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
    "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html",
@@ -188,13 +202,6 @@ window.HABERLER = {
    "kaynak": "TRT Haber"
   },
   {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html",
-   "tarih": "2026-12-21T13:40:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 75 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
    "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
    "link": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html",
    "tarih": "2026-12-21T10:26:00.000Z",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html",
    "tarih": "2026-12-21T09:57:00.000Z",
    "ozet": "TCDD, 57 tren teşkil işçisi ve 20 istasyon operasyon işçisi olmak üzere toplam 77 işçi alımı yapacak. Başvurular 25 Aralık'a kadar İŞKUR üzerinden alınacak, adaylar 14 Ocak…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "OSD'den Made in Europe uyarısı: Gümrük Birliği hükümlerine aykırı",
-   "link": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html",
-   "tarih": "2026-12-21T08:52:00.000Z",
-   "ozet": "Otomotiv Sanayii Derneği (OSD), Avrupa otomotiv sanayisinin ayrılmaz bir parçası olan Türkiye'nin \"Made in Europe\" düzenlemesinin dışında bırakılmasının Gümrük Birliği'ne aykırı…",
    "kaynak": "TRT Haber"
   }
  ]
