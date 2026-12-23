@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-22T19:56:16.969Z",
+ "guncellendi": "2026-12-23T11:34:00.611Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html",
+   "tarih": "2026-12-23T09:42:00.000Z",
+   "ozet": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi. Haksız fiyat artışı yapan işletmelere aykırılık başına 2027'de 230 bin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Güvensiz ürünlere göz açtırılmıyor: 2 bin 7 firmaya 30,1 milyon liralık ceza",
+   "link": "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html",
+   "tarih": "2026-12-23T07:16:00.000Z",
+   "ozet": "Ticaret Bakanlığı, tüketicilerin sağlık ve güvenliğini korumak amacıyla yılın 11 ayında 2 bin 7 firmada 1 milyon 425 bin 125 ürünü denetleyerek mevzuata aykırılıklar nedeniyle 30…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
+   "tarih": "2026-12-23T06:53:00.000Z",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html",
+   "tarih": "2026-12-23T06:30:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 949 liradan işlem görüyor. Çeyrek altın 9 bin 929 liradan, Cumhuriyet altını 39 bin 721 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+   "link": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
+   "tarih": "2026-12-23T06:07:00.000Z",
+   "ozet": "IPARD III Programı 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında kırmızı et, kanatlı eti, süt ve yumurta sektörlerinde 157 projeye 2 milyar lira destek verilecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+   "link": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html",
+   "tarih": "2026-12-23T01:55:00.000Z",
+   "ozet": "Uluslararası Para Fonu (IMF), Ukrayna'ya yönelik kredi programının ikinci ve üçüncü gözden geçirmelerini tamamlayarak ülkeye yaklaşık 1,6 milyar dolarlık finansman sağlanmasının…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "2027 yılı noterlik ücret tarifesi belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-noterlik-ucret-tarifesi-belirlendi-967547.html",
+   "tarih": "2026-12-22T21:16:00.000Z",
+   "ozet": "Adalet Bakanlığınca hazırlanan ve 1 Ocak 2027'den itibaren uygulanacak tarifeye göre, bir noterlik işleminde alınacak en düşük noter ücreti 77,64 lira, sayfa başına yazı ücreti…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "2027 yılı tanıklık ücret tarifesi belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html",
+   "tarih": "2026-12-22T21:09:00.000Z",
+   "ozet": "Adalet Bakanlığınca hazırlanan tarifeye göre, 2027 yılında ceza muhakemesi sırasında çağrılan tanıklara kaybettikleri zamanla orantılı olarak günlük 170 ila 260 liraya kadar ücret…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak-967543.html",
+   "tarih": "2026-12-22T20:49:00.000Z",
+   "ozet": "Sağlık Bakanlığınca yapılan düzenlemeyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanmış ülkeler arasında ürünün en düşük fabrika çıkış fiyatının bulunduğu 5 ülke…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yeni asgari ücretin detayları belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucretin-detaylari-belli-oldu-967538.html",
+   "tarih": "2026-12-22T19:55:00.000Z",
+   "ozet": "Yeni yılda brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenen asgari ücretin işverene aylık maliyeti 53 bin 170 lira 43 kuruş oldu.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecek",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html",
    "tarih": "2026-12-21T08:52:00.000Z",
    "ozet": "Otomotiv Sanayii Derneği (OSD), Avrupa otomotiv sanayisinin ayrılmaz bir parçası olan Türkiye'nin \"Made in Europe\" düzenlemesinin dışında bırakılmasının Gümrük Birliği'ne aykırı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet Kurumu ihlallere 23 milyar lira ceza kesti",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html",
-   "tarih": "2026-12-21T08:31:00.000Z",
-   "ozet": "Rekabet Kurumu Başkanı Birol Küle, kurul olarak bu yıl teşebbüslere yaklaşık 23 milyar lira para cezası kestiklerini, son iki yılda kesilen ceza tutarının da 35 milyar liraya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kozmetik ürünlerde her derde deva tanıtımına izin yok",
-   "link": "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html",
-   "tarih": "2026-12-21T08:29:00.000Z",
-   "ozet": "Ticaret Bakanlığı Tüketicinin Korunması ve Piyasa Gözetimi Genel Müdürü Avni Dilber, kozmetik ürünlerin ilaç gibi tanıtılmasının ve sağlık sorunlarına çözüm sunduğu yönünde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İhtiyaç sahibi çocuklar için 24,1 milyar liralık Sosyal ve Ekonomik Destek ödemesi",
-   "link": "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html",
-   "tarih": "2026-12-21T08:28:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların aile ortamında sağlıklı gelişimlerini sürdürebilmeleri ve aile bütünlüğünün korunması amacıyla yürüttüğü Sosyal ve Ekonomik Destek…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/aile-ve-genclik-fonu-ile-bu-ay-1-milyar-42-milyon-lira-odeme-yapildi-967306.html",
-   "tarih": "2026-12-21T08:25:00.000Z",
-   "ozet": "Aile ve Gençlik Fonu kapsamında bu ay 9 bin 138 gence 1 milyar 42 milyon lira ödeme yapıldı. Bugüne kadar ise evlilik yolundaki 258 bin 818 gence yaklaşık 25 milyar 124 milyon…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TMSF, bir şirketi satışa çıkardı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html",
-   "tarih": "2026-12-21T07:02:00.000Z",
-   "ozet": "Tasarruf Mevduatı Sigorta Fonu (TMSF), Güçbirliği Tekstil Makineleri Ticari ve İktisadi Bütünlüğü'nü 14 milyon 260 bin lira muhammen bedelle satışa çıkardı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Serbest bölgelerden yılın 11 ayında 12 milyar dolarlık ihracat",
-   "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html",
-   "tarih": "2026-12-21T06:47:00.000Z",
-   "ozet": "Ticaret Bakanlığı, Türkiye genelindeki 19 serbest bölgenin toplam ihracatının 11 ayda yıllık yüzde 6,9 artışla 12,08 milyar dolara ulaştığını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın haftaya artışla başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html",
-   "tarih": "2026-12-21T06:39:00.000Z",
-   "ozet": "Gram altın, haftanın ilk işlem gününe yükselişle başlamasının ardından 6 bin 52 liradan işlem görüyor. Çeyrek altın 10 bin 66 liradan, Cumhuriyet altını 40 bin 163 liradan…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Turistik Doğu Ekspresi yeni sezonun ilk seferine çıkıyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html",
-   "tarih": "2026-12-21T04:46:00.000Z",
-   "ozet": "Turistik Doğu Ekspresi, 2026-2027 kış sezonu kapsamında ilk seferine bugün çıkıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücrette kritik hafta",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html",
-   "tarih": "2026-12-21T03:35:00.000Z",
-   "ozet": "Milyonlarca çalışanın merakla beklediği 2027 yılı asgari ücretinin belirlenmesi sürecinde gözler, gelecek hafta yapılacak 3'üncü toplantıya çevrildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
-   "link": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
-   "tarih": "2026-12-20T08:47:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı…",
    "kaynak": "TRT Haber"
   }
  ]
