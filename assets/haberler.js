@@ -1,10 +1,45 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-24T11:36:46.264Z",
+ "guncellendi": "2026-12-24T19:33:06.727Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
+   "tarih": "2026-12-24T19:12:00.000Z",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ticaret Bakanlığı: Made in EU konusunda ortak çalışmalarımızı sürdürüyoruz",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html",
+   "tarih": "2026-12-24T16:41:00.000Z",
+   "ozet": "Ticaret Bakanlığı otomotiv sektöründeki entegrasyonu derinleştirmek ve ortak menfaatleri korumak amacıyla Avrupa Birliği (AB) kurumları ve üye ülkeler nezdinde özel sektörle eş…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html",
+   "tarih": "2026-12-24T15:25:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 90 bin lira oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bu yıl 1 milyon 346 bin gıda denetimi gerçekleştirildi",
+   "link": "https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html",
+   "tarih": "2026-12-24T13:56:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, bu yıl toplam 1 milyon 346 bin gıda denetimi gerçekleştirdiklerini belirterek, \"Uygunsuzluk tespit edilen bütün başlıklarda 2 milyar 370…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
+   "link": "https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html",
+   "tarih": "2026-12-24T13:03:00.000Z",
+   "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu. Dijital ikiz altyapısı, jeolojik ve iklim kaynaklı risklerin…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "İmalat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı",
    "link": "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html",
@@ -178,41 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
    "tarih": "2026-12-22T16:57:00.000Z",
    "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Türk Hava Yollarımızın Çin’in Chengdu şehrine başlattığı seferlerle uluslararası uçuş ağımıza yeni bir halka daha ekleyerek 357…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa günü düşüşle tamamladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html",
-   "tarih": "2026-12-22T16:00:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,52 değer kaybederek 10.929,59 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücrette 3. toplantı başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html",
-   "tarih": "2026-12-22T13:46:00.000Z",
-   "ozet": "Asgari Ücret Tespit Komisyonu'nun, 2027'de geçerli olacak asgari ücreti belirleme çalışmaları kapsamındaki üçüncü toplantısı başladı. Çalışma ve Sosyal Güvenlik Bakanlığı'nda…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
-   "link": "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html",
-   "tarih": "2026-12-22T12:34:00.000Z",
-   "ozet": "Dış Ekonomik İlişkiler Kurulu (DEİK) Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'nin (AB) transatlantik ilişkilerde ortaya koyduğu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html",
-   "tarih": "2026-12-22T11:32:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek 2027 beklentilerine ilişkin, \"Türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. Bununla birlikte finansal koşullar daha…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html",
-   "tarih": "2026-12-22T11:17:00.000Z",
-   "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya…",
    "kaynak": "TRT Haber"
   }
  ]
