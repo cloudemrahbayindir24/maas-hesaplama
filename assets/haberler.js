@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-23T19:37:33.678Z",
+ "guncellendi": "2026-12-24T11:36:46.264Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "İmalat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html",
+   "tarih": "2026-12-24T11:27:00.000Z",
+   "ozet": "İmalat sektöründe faaliyet gösteren işverenlerin yararlandığı 5 puanlık Sosyal Güvenlik Kurumu prim indiriminin uygulanma süresi, 31 Aralık 2027'ye kadar uzatıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Planlı Alanlar İmar Yönetmeliği'nde düzenlemeler yapıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi-967736.html",
+   "tarih": "2026-12-24T07:19:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Planlı Alanlar İmar Yönetmeliği'nde değişiklik yaparak, mimar ve mühendislere mesleki sorumluluk sigortası zorunluluğu…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne 11.016,46 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1101646-puandan-basladi-967731.html",
+   "tarih": "2026-12-24T07:01:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
+   "tarih": "2026-12-24T06:54:00.000Z",
+   "ozet": "Yeni asgari ücretin 1 Ocak'tan itibaren geçerli olmasıyla, işsizlik ödeneğinden Genel Sağlık Sigortası (GSS) primine, kıdem tazminatından staj ücretine kadar birçok ödeme…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Doğum yardımı ödemeleri hesaplara yatırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-967725.html",
+   "tarih": "2026-12-24T06:35:00.000Z",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, aralık ayı doğum yardımı ödemelerinin bugün itibarıyla annelerin hesaplarına yatırıldığını belirterek, \"İlk çocuk için tek…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne yükselişle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html",
+   "tarih": "2026-12-24T06:27:00.000Z",
+   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 62 liradan işlem görüyor. Çeyrek altın 10 bin 126 liradan, Cumhuriyet altını 40 bin 543 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Memurların zam ve tazminatlarına ilişkin mevcut düzenleme 2027'de de uygulanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
+   "tarih": "2026-12-24T06:26:00.000Z",
+   "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin karar ve eki cetvellerin uygulanmasına 2027'de de devam edilecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "10 yılını dolduran sayaçların 2027 yılı sonuna kadar muayenesi veya değişimi gerekiyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/10-yilini-dolduran-sayaclarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor-967719.html",
+   "tarih": "2026-12-24T06:24:00.000Z",
+   "ozet": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayeneleri yaptırılacak veya geçerli muayenesi olan sayaçlarla değiştirilecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ölçü aletlerinin 2027 yılı muayene ve damgalama bedelleri belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi-967720.html",
+   "tarih": "2026-12-24T06:21:00.000Z",
+   "ozet": "Ölçü ve ölçü aletleri için gelecek yıl alınacak muayene ve damgalama bedelleri düzenlendi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Taksi işletmecilerinin KDV oranı yüzde 1,5 oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu-967714.html",
+   "tarih": "2026-12-24T05:57:00.000Z",
+   "ozet": "Ticari taksi işletmeciliği yapan mükelleflere katma değer vergisi (KDV) bakımından hasılat esaslı vergilendirme usulünden yararlanma imkanı getirildi. Uygulama kapsamında taksi…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html",
    "tarih": "2026-12-22T11:17:00.000Z",
    "ozet": "Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'nin rüzgar ve güneş enerjisi gücü 45 bin megavatı aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ruzgar-ve-gunes-enerjisi-gucu-45-bin-megavati-asti-967465.html",
-   "tarih": "2026-12-22T09:31:00.000Z",
-   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, toplam elektrik kurulu gücün 129 bin 168 megavata yükseldiğini belirterek, \"Rüzgâr ve güneş enerjisinde 45 bin megavatı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'den 70'ten fazla ülkeye 15 milyon dolarlık çiçek ihracatı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyeden-70ten-fazla-ulkeye-15-milyon-dolarlik-cicek-ihracati-967445.html",
-   "tarih": "2026-12-22T08:10:00.000Z",
-   "ozet": "Türkiye'den Noel ve yılbaşı dolayısıyla 70'ten fazla ülkeye 100 milyon dal kesme çiçek gönderildi. İhracattan yaklaşık 15 milyon dolar gelir elde edildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "AJet, 4 uçağı daha filosuna kattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ajet-4-ucagi-daha-filosuna-katti-967439.html",
-   "tarih": "2026-12-22T07:46:00.000Z",
-   "ozet": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
-   "tarih": "2026-12-22T07:12:00.000Z",
-   "ozet": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altında düşüş sürüyor: İşte son fiyatlar",
-   "link": "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html",
-   "tarih": "2026-12-22T06:31:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 966 liradan işlem görüyor. Çeyrek altın 9 bin 918 liradan, cumhuriyet altını 39 bin 672 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html",
-   "tarih": "2026-12-22T00:30:00.000Z",
-   "ozet": "ABD Merkez Bankası (Fed), en büyük ve en karmaşık bankalara yönelik ek sermaye gerekliliğinin 2027 sonuna kadar 2026 seviyelerinde tutulacağını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html",
-   "tarih": "2026-12-21T23:42:00.000Z",
-   "ozet": "Sağlık Bakanlığınca, taşra teşkilatındaki çeşitli pozisyonlar için 8 bin 939 sürekli işçi alımı yapılacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa günü 11.098,00 puandan kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html",
-   "tarih": "2026-12-21T15:29:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
-   "link": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html",
-   "tarih": "2026-12-21T10:26:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, bu yılki asgari ücret sürecinin tamamlanmasının ardından ocak ya da şubat ayının başında Asgari Ücret Tespit Komisyonu'nun…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html",
-   "tarih": "2026-12-21T09:57:00.000Z",
-   "ozet": "TCDD, 57 tren teşkil işçisi ve 20 istasyon operasyon işçisi olmak üzere toplam 77 işçi alımı yapacak. Başvurular 25 Aralık'a kadar İŞKUR üzerinden alınacak, adaylar 14 Ocak…",
    "kaynak": "TRT Haber"
   }
  ]
