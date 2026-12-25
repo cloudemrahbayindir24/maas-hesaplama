@@ -1,10 +1,31 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-25T11:36:13.535Z",
+ "guncellendi": "2026-12-25T19:20:53.420Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html",
+   "tarih": "2026-12-25T18:23:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat, \"Türkiye olarak Avrupa Birliği ile olan ticaret ortaklığımızın korunması ve iki tarafın da bu noktada güçlü entegrasyonunun devam etmesi için gereken…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html",
+   "tarih": "2026-12-25T15:23:00.000Z",
+   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü düşüşle kapattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html",
+   "tarih": "2026-12-25T13:49:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 50 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
    "link": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
@@ -192,27 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/10-yilini-dolduran-sayaclarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor-967719.html",
    "tarih": "2026-12-24T06:24:00.000Z",
    "ozet": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayeneleri yaptırılacak veya geçerli muayenesi olan sayaçlarla değiştirilecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ölçü aletlerinin 2027 yılı muayene ve damgalama bedelleri belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi-967720.html",
-   "tarih": "2026-12-24T06:21:00.000Z",
-   "ozet": "Ölçü ve ölçü aletleri için gelecek yıl alınacak muayene ve damgalama bedelleri düzenlendi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Taksi işletmecilerinin KDV oranı yüzde 1,5 oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu-967714.html",
-   "tarih": "2026-12-24T05:57:00.000Z",
-   "ozet": "Ticari taksi işletmeciliği yapan mükelleflere katma değer vergisi (KDV) bakımından hasılat esaslı vergilendirme usulünden yararlanma imkanı getirildi. Uygulama kapsamında taksi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
-   "tarih": "2026-12-23T19:15:00.000Z",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa ülkeleri ile otomotivde derin bir iş birliğinin olduğunu belirterek, \"Birlikte üretiyor, birlikte kazanıyoruz. Bu…",
    "kaynak": "TRT Haber"
   }
  ]
