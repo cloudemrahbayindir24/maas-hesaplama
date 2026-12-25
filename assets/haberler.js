@@ -1,10 +1,108 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-24T19:33:06.727Z",
+ "guncellendi": "2026-12-25T11:36:13.535Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
+   "tarih": "2026-12-25T10:45:00.000Z",
+   "ozet": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Akkuyu'nun 2'nci ünitesinde taşıma portalının yatay kirişleri monte edildi",
+   "link": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html",
+   "tarih": "2026-12-25T09:39:00.000Z",
+   "ozet": "Akkuyu Nükleer Güç Santrali'nin (NGS) 2'nci ünitesinde taşıma portalının ana taşıyıcı elemanları olan yatay kirişlerin montajının tamamlandığı belirtildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bitkisel üretim tahıllar ve diğer bitkisel ürünlerde arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html",
+   "tarih": "2026-12-25T08:58:00.000Z",
+   "ozet": "Bitkisel üretim, bu yıl 2025'e göre tahıllar ve diğer bitkisel ürünlerde yüzde 17,1, meyveler, içecek ve baharat bitkilerinde yüzde 62,9 artarken, sebzelerde yüzde 0,3 azaldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TOKİ, bu yıl 200 bine yakın konutu sahiplerine teslim etti",
+   "link": "https://www.trthaber.com/haber/ekonomi/toki-bu-yil-200-bine-yakin-konutu-sahiplerine-teslim-etti-967861.html",
+   "tarih": "2026-12-25T08:42:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Toplu Konut İdaresi Başkanlığı (TOKİ), bu yıl 199 bin 623 konutu hak sahiplerine teslim etti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Teknolojik Ürün Belgesi sahibi ARGE ürünü sayısı 600'ü aştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti-967856.html",
+   "tarih": "2026-12-25T08:24:00.000Z",
+   "ozet": "AR-GE projeleriyle geliştirilen ürünlerin teknolojik niteliğini tescillemek ve kamu alımlarında kullanımını yaygınlaştırmak amacıyla 600'ü aşkın ürün için Teknolojik Ürün Belgesi…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Karadeniz'deki güvenlik sorunu meyve ihracatını raylara taşıdı",
+   "link": "https://www.trthaber.com/haber/ekonomi/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi-967853.html",
+   "tarih": "2026-12-25T07:26:00.000Z",
+   "ozet": "Karadeniz'de deniz ulaşımında yaşanan güvenlik sorunları nedeniyle Türkiye'den Rusya'ya yaş meyve ihracatında demir yolu taşımacılığı devreye alındı. Bu kapsamda, 2 yük treniyle…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "SGK, 66 ilacı daha geri ödeme listesine ekledi",
+   "link": "https://www.trthaber.com/haber/ekonomi/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi-967851.html",
+   "tarih": "2026-12-25T07:17:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumu (SGK) aracılığıyla 63'ü yerli üretim olmak üzere 66 ilacı daha geri ödeme listesine aldıklarını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne yükselişle başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html",
+   "tarih": "2026-12-25T07:01:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,20 yükselişle 11.116,45 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Enerji piyasalarında uygulanacak cezalar yeniden belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html",
+   "tarih": "2026-12-25T06:59:00.000Z",
+   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html",
+   "tarih": "2026-12-25T06:55:00.000Z",
+   "ozet": "Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü, taşra teşkilatında görevlendirilmek üzere 52 havalimanı kurtarma ve yangınla mücadele (ARFF) memuru ile 11'i asistan 19'u…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html",
+   "tarih": "2026-12-25T06:49:00.000Z",
+   "ozet": "Ticaret Bakanlığı'nın Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik'te yaptığı değişiklik, Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın güne artışla başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html",
+   "tarih": "2026-12-25T06:36:00.000Z",
+   "ozet": "Güne yatay seyirle başlayan gram altın 6 bin 35 liradan işlem görüyor. Çeyrek altın 10 bin 29 liradan, cumhuriyet altını 40 bin 116 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Tüketici hakem heyetlerine başvurularda parasal limit 237 bin liraya çıkarıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
+   "tarih": "2026-12-25T06:28:00.000Z",
+   "ozet": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya yükseltildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Şimşek: Eldeki imkanları emeklilerimiz için seferber edeceğiz",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html",
+   "tarih": "2026-12-24T19:39:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanları büyük oranda emekliler için seferber edeceklerini belirterek, \"İlkesel karar var, kapsayıcı olacak. Kimseyi dışlamayacağız…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
    "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
@@ -115,104 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html",
    "tarih": "2026-12-23T19:15:00.000Z",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa ülkeleri ile otomotivde derin bir iş birliğinin olduğunu belirterek, \"Birlikte üretiyor, birlikte kazanıyoruz. Bu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html",
-   "tarih": "2026-12-23T14:49:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 45 bin lira oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html",
-   "tarih": "2026-12-23T09:42:00.000Z",
-   "ozet": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi. Haksız fiyat artışı yapan işletmelere aykırılık başına 2027'de 230 bin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Güvensiz ürünlere göz açtırılmıyor: 2 bin 7 firmaya 30,1 milyon liralık ceza",
-   "link": "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html",
-   "tarih": "2026-12-23T07:16:00.000Z",
-   "ozet": "Ticaret Bakanlığı, tüketicilerin sağlık ve güvenliğini korumak amacıyla yılın 11 ayında 2 bin 7 firmada 1 milyon 425 bin 125 ürünü denetleyerek mevzuata aykırılıklar nedeniyle 30…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
-   "tarih": "2026-12-23T06:53:00.000Z",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html",
-   "tarih": "2026-12-23T06:30:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 949 liradan işlem görüyor. Çeyrek altın 9 bin 929 liradan, Cumhuriyet altını 39 bin 721 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
-   "link": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
-   "tarih": "2026-12-23T06:07:00.000Z",
-   "ozet": "IPARD III Programı 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında kırmızı et, kanatlı eti, süt ve yumurta sektörlerinde 157 projeye 2 milyar lira destek verilecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
-   "link": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html",
-   "tarih": "2026-12-23T01:55:00.000Z",
-   "ozet": "Uluslararası Para Fonu (IMF), Ukrayna'ya yönelik kredi programının ikinci ve üçüncü gözden geçirmelerini tamamlayarak ülkeye yaklaşık 1,6 milyar dolarlık finansman sağlanmasının…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "2027 yılı noterlik ücret tarifesi belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-noterlik-ucret-tarifesi-belirlendi-967547.html",
-   "tarih": "2026-12-22T21:16:00.000Z",
-   "ozet": "Adalet Bakanlığınca hazırlanan ve 1 Ocak 2027'den itibaren uygulanacak tarifeye göre, bir noterlik işleminde alınacak en düşük noter ücreti 77,64 lira, sayfa başına yazı ücreti…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "2027 yılı tanıklık ücret tarifesi belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html",
-   "tarih": "2026-12-22T21:09:00.000Z",
-   "ozet": "Adalet Bakanlığınca hazırlanan tarifeye göre, 2027 yılında ceza muhakemesi sırasında çağrılan tanıklara kaybettikleri zamanla orantılı olarak günlük 170 ila 260 liraya kadar ücret…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak-967543.html",
-   "tarih": "2026-12-22T20:49:00.000Z",
-   "ozet": "Sağlık Bakanlığınca yapılan düzenlemeyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanmış ülkeler arasında ürünün en düşük fabrika çıkış fiyatının bulunduğu 5 ülke…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yeni asgari ücretin detayları belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucretin-detaylari-belli-oldu-967538.html",
-   "tarih": "2026-12-22T19:55:00.000Z",
-   "ozet": "Yeni yılda brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenen asgari ücretin işverene aylık maliyeti 53 bin 170 lira 43 kuruş oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html",
-   "tarih": "2026-12-22T19:21:00.000Z",
-   "ozet": "Ticaret Bakanı Ömer Bolat, vatandaşların gelirlerindeki artışı fırsata çevirmeye kalkışan, fahiş fiyat artışlarına yeltenenlere fırsat verilmeyeceğini belirterek, \"Bu doğrultuda…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yeni asgari ücret belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
-   "tarih": "2026-12-22T17:30:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Testpit Komisyonu'nun 3'üncü toplantısının ardından milyonlarca çalışanın beklediği kararı duyurdu. Buna göre, yeni…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Uraloğlu: Uçuş ağımızı 133 ülkede 357 noktaya ulaştırdık",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
-   "tarih": "2026-12-22T16:57:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Türk Hava Yollarımızın Çin’in Chengdu şehrine başlattığı seferlerle uluslararası uçuş ağımıza yeni bir halka daha ekleyerek 357…",
    "kaynak": "TRT Haber"
   }
  ]
