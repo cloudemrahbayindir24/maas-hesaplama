@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-25T19:20:53.420Z",
+ "guncellendi": "2026-12-25T23:28:02.273Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html",
+   "tarih": "2026-12-25T20:26:00.000Z",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
+   "link": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
+   "tarih": "2026-12-25T19:55:00.000Z",
+   "ozet": "İstanbul Sabiha Gökçen Havalimanı'nda ikinci pistin hizmete açılmasının üzerinden 3 yıl geçti. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sabiha Gökçen Havalimanı'nda bu…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html",
    "tarih": "2026-12-24T06:27:00.000Z",
    "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 62 liradan işlem görüyor. Çeyrek altın 10 bin 126 liradan, Cumhuriyet altını 40 bin 543 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Memurların zam ve tazminatlarına ilişkin mevcut düzenleme 2027'de de uygulanacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
-   "tarih": "2026-12-24T06:26:00.000Z",
-   "ozet": "Devlet memurlarına ödenecek zam ve tazminatlara ilişkin karar ve eki cetvellerin uygulanmasına 2027'de de devam edilecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "10 yılını dolduran sayaçların 2027 yılı sonuna kadar muayenesi veya değişimi gerekiyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/10-yilini-dolduran-sayaclarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor-967719.html",
-   "tarih": "2026-12-24T06:24:00.000Z",
-   "ozet": "Elektrik sayaçlarından 10 yılını dolduranların 2027 yılı sonuna kadar muayeneleri yaptırılacak veya geçerli muayenesi olan sayaçlarla değiştirilecek.",
    "kaynak": "TRT Haber"
   }
  ]
