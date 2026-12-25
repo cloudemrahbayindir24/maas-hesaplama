@@ -195,10 +195,10 @@ window.KURLAR = {
   }
  ],
  "altin": {
-  "onsTL": 187881.22,
-  "gramTL": 6040.52,
-  "tarih": "2026-12-25",
+  "onsTL": 188341.09,
+  "gramTL": 6055.31,
+  "tarih": "2026-12-24",
   "kaynak": "Uluslararası ons fiyatı (fawazahmed0/currency-api)"
  },
- "guncellendi": "2026-12-25T19:04:25.113Z"
+ "guncellendi": "2026-12-25T19:47:08.020Z"
 };
