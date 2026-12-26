@@ -1,10 +1,94 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-25T23:28:02.273Z",
+ "guncellendi": "2026-12-26T11:01:27.820Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Milli hızlı tren tüm testlerden geçti",
+   "link": "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html",
+   "tarih": "2026-12-26T10:27:00.000Z",
+   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 225 kilometre hız kapasiteli milli hızlı trenin tüm testleri başarıyla tamamladığını ve test sürecinde 36 bin 200 kilometre…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+   "link": "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html",
+   "tarih": "2026-12-26T10:26:00.000Z",
+   "ozet": "Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul Havalimanı'nda yılda 110120 bin eşya unutuluyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html",
+   "tarih": "2026-12-26T09:36:00.000Z",
+   "ozet": "İstanbul Havalimanı'nda günde ortalama 350 eşya Kayıp ve Buluntu Eşya Birimine teslim ediliyor. Gözlükten laptoba, araç lastiğinden derin dondurucuya kadar yılda 110-120 bin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "KVKK'ya yapılan başvuruların yüzde 95'i sonuçlandırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi-967970.html",
+   "tarih": "2026-12-26T09:26:00.000Z",
+   "ozet": "KVKK'nın göreve başladığı 2017'den günümüze kadar aldığı 76 bin 951 başvurunun 73 bin 114'ü sonuçlandırıldı; böylece kuruma yapılan başvuruların yüzde 95'inden fazlası…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kiraz, kayısı ve şeftalide yüzde 100'ü aşan artış üreticiyi mutlu etti",
+   "link": "https://www.trthaber.com/haber/ekonomi/kiraz-kayisi-ve-seftalide-yuzde-100u-asan-artis-ureticiyi-mutlu-etti-967964.html",
+   "tarih": "2026-12-26T08:40:00.000Z",
+   "ozet": "Türkiye'de bu yıl bitkisel üretimde rekor kırılırken kiraz, kayısı ve şeftali gibi meyveler yüzde 100'ün üzerindeki artışla üreticisini mutlu etti.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçları açıklanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html",
+   "tarih": "2026-12-26T08:35:00.000Z",
+   "ozet": "Türkiye İstatistik Kurumu (TÜİK) ile Tarım ve Orman Bakanlığı iş birliğiyle yapılan Cumhuriyet tarihinin en kapsamlı genel tarım sayımının sonuçlarının 29 Aralık Salı günü…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kamulaştırılmadan ağaçlandırılan araziye eş değer taşınmaz verilecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek-967959.html",
+   "tarih": "2026-12-26T07:31:00.000Z",
+   "ozet": "Orman idaresince, kamulaştırılmadan ağaçlandırılan özel mülkiyetteki taşınmazlardan orman olarak kullanılmasına karar verilenlere karşılık, sahiplerine 2/B kapsamındakilerden veya…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek-967953.html",
+   "tarih": "2026-12-26T06:37:00.000Z",
+   "ozet": "İçme suyu arıtma tesislerini işletecek personelin eğitimi ve sertifikalandırılmasına ilişkin usul ve esaslar belirlendi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html",
+   "tarih": "2026-12-26T06:36:00.000Z",
+   "ozet": "Terör örgütlerine finansman sağladıkları yönünde makul sebeplerin ortadan kalkması sebebiyle 11 kişinin mal varlığının dondurulmasına ilişkin karar kaldırılırken 9 gerçek ve 11…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hukuk davalarında 2027 yılı gider avansı ve tanık ücretleri belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/hukuk-davalarinda-2027-yili-gider-avansi-ve-tanik-ucretleri-belirlendi-967951.html",
+   "tarih": "2026-12-26T06:33:00.000Z",
+   "ozet": "Hukuk davalarında tanıklara 2027'de 170 ila 260 lira ücret ödenecek. Dava açarken yatırılan gider avansında, tebligat ücreti dışındaki iş ve işlemler için 700 lira alınacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "2027 yılı bilirkişilik ücretleri belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
+   "tarih": "2026-12-26T06:30:00.000Z",
+   "ozet": "Adalet Bakanlığı'nın 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
+   "link": "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
+   "tarih": "2026-12-26T06:22:00.000Z",
+   "ozet": "İzmir'de yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi ve tek seferlik 125 bin lira…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır",
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html",
@@ -129,90 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
    "tarih": "2026-12-25T06:28:00.000Z",
    "ozet": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya yükseltildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Şimşek: Eldeki imkanları emeklilerimiz için seferber edeceğiz",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html",
-   "tarih": "2026-12-24T19:39:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanları büyük oranda emekliler için seferber edeceklerini belirterek, \"İlkesel karar var, kapsayıcı olacak. Kimseyi dışlamayacağız…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-   "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
-   "tarih": "2026-12-24T19:12:00.000Z",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığı: Made in EU konusunda ortak çalışmalarımızı sürdürüyoruz",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html",
-   "tarih": "2026-12-24T16:41:00.000Z",
-   "ozet": "Ticaret Bakanlığı otomotiv sektöründeki entegrasyonu derinleştirmek ve ortak menfaatleri korumak amacıyla Avrupa Birliği (AB) kurumları ve üye ülkeler nezdinde özel sektörle eş…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html",
-   "tarih": "2026-12-24T15:25:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 90 bin lira oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bu yıl 1 milyon 346 bin gıda denetimi gerçekleştirildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html",
-   "tarih": "2026-12-24T13:56:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, bu yıl toplam 1 milyon 346 bin gıda denetimi gerçekleştirdiklerini belirterek, \"Uygunsuzluk tespit edilen bütün başlıklarda 2 milyar 370…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
-   "link": "https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html",
-   "tarih": "2026-12-24T13:03:00.000Z",
-   "ozet": "Trans Anadolu Doğal Gaz Boru Hattı (TANAP), 1811 kilometrelik boru hattının dijital ikizini oluşturdu. Dijital ikiz altyapısı, jeolojik ve iklim kaynaklı risklerin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İmalat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html",
-   "tarih": "2026-12-24T11:27:00.000Z",
-   "ozet": "İmalat sektöründe faaliyet gösteren işverenlerin yararlandığı 5 puanlık Sosyal Güvenlik Kurumu prim indiriminin uygulanma süresi, 31 Aralık 2027'ye kadar uzatıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Planlı Alanlar İmar Yönetmeliği'nde düzenlemeler yapıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi-967736.html",
-   "tarih": "2026-12-24T07:19:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Planlı Alanlar İmar Yönetmeliği'nde değişiklik yaparak, mimar ve mühendislere mesleki sorumluluk sigortası zorunluluğu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne 11.016,46 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1101646-puandan-basladi-967731.html",
-   "tarih": "2026-12-24T07:01:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
-   "tarih": "2026-12-24T06:54:00.000Z",
-   "ozet": "Yeni asgari ücretin 1 Ocak'tan itibaren geçerli olmasıyla, işsizlik ödeneğinden Genel Sağlık Sigortası (GSS) primine, kıdem tazminatından staj ücretine kadar birçok ödeme…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Doğum yardımı ödemeleri hesaplara yatırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-967725.html",
-   "tarih": "2026-12-24T06:35:00.000Z",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, aralık ayı doğum yardımı ödemelerinin bugün itibarıyla annelerin hesaplarına yatırıldığını belirterek, \"İlk çocuk için tek…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html",
-   "tarih": "2026-12-24T06:27:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 62 liradan işlem görüyor. Çeyrek altın 10 bin 126 liradan, Cumhuriyet altını 40 bin 543 liradan satılıyor.",
    "kaynak": "TRT Haber"
   }
  ]
