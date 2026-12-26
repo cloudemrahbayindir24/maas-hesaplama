@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-26T11:01:27.820Z",
+ "guncellendi": "2026-12-26T18:09:11.822Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html",
+   "tarih": "2026-12-26T13:57:00.000Z",
+   "ozet": "Millî İstihbarat Teşkilâtı, suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan \"AlfaSystems\" adlı yasa dışı ödeme sistemi ile farklı adlar altında faaliyet…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Milli hızlı tren tüm testlerden geçti",
    "link": "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html",
    "tarih": "2026-12-25T06:36:00.000Z",
    "ozet": "Güne yatay seyirle başlayan gram altın 6 bin 35 liradan işlem görüyor. Çeyrek altın 10 bin 29 liradan, cumhuriyet altını 40 bin 116 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tüketici hakem heyetlerine başvurularda parasal limit 237 bin liraya çıkarıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
-   "tarih": "2026-12-25T06:28:00.000Z",
-   "ozet": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya yükseltildi.",
    "kaynak": "TRT Haber"
   }
  ]
