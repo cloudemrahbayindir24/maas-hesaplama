@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-27T11:12:38.723Z",
+ "guncellendi": "2026-12-27T18:29:44.573Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Türkşeker 259 sürekli işçi alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+   "tarih": "2026-12-27T16:34:00.000Z",
+   "ozet": "Türkiye Şeker Fabrikaları AŞ (Türkşeker), bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html",
+   "tarih": "2026-12-27T11:12:00.000Z",
+   "ozet": "Ekonomi Koordinasyon Kurulu yarın Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanacak.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
    "link": "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi-967853.html",
    "tarih": "2026-12-25T07:26:00.000Z",
    "ozet": "Karadeniz'de deniz ulaşımında yaşanan güvenlik sorunları nedeniyle Türkiye'den Rusya'ya yaş meyve ihracatında demir yolu taşımacılığı devreye alındı. Bu kapsamda, 2 yük treniyle…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SGK, 66 ilacı daha geri ödeme listesine ekledi",
-   "link": "https://www.trthaber.com/haber/ekonomi/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi-967851.html",
-   "tarih": "2026-12-25T07:17:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Sosyal Güvenlik Kurumu (SGK) aracılığıyla 63'ü yerli üretim olmak üzere 66 ilacı daha geri ödeme listesine aldıklarını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html",
-   "tarih": "2026-12-25T07:01:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,20 yükselişle 11.116,45 puandan başladı.",
    "kaynak": "TRT Haber"
   }
  ]
