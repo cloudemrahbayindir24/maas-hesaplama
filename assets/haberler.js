@@ -1,10 +1,38 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-26T18:09:11.822Z",
+ "guncellendi": "2026-12-27T11:12:38.723Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html",
+   "tarih": "2026-12-27T08:55:00.000Z",
+   "ozet": "Türkiye'nin yıllık 100 tonluk altın üretimi hedefi doğrultusunda mevcut projelerin devreye alınmasıyla 2027'de üretimin 35 tona, daha olumlu senaryoda ise 40 tona yaklaşabileceği…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Apartman ve sitelerde fazla aidatın 2027'den düşülmesi önerisi",
+   "link": "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html",
+   "tarih": "2026-12-27T08:36:00.000Z",
+   "ozet": "Tesis Yöneticileri Konfederasyonu (TESKON) Genel Başkanı Yahya Sağır, apartman ve sitelerde 2026 hesaplarının denetlenmesini, fazla tahsil edilen tutarların 2027 aidatlarından…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye tarımı 2026'da üretim ve rekor ihracatla öne çıktı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti-968025.html",
+   "tarih": "2026-12-27T08:27:00.000Z",
+   "ozet": "Türkiye tarımında 2026'da üretim ve ihracat artışı öne çıktı. Tarım sektörünün ihracatı ocak-eylül döneminde 27,1 milyar dolara ulaşırken, yıl genelinde 143 milyon tonun üzerinde…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html",
+   "tarih": "2026-12-27T06:12:00.000Z",
+   "ozet": "Elektrikte serbest tüketici limiti, 2027'de 300 kilovatsaat olarak uygulanacak.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı",
    "link": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html",
@@ -185,34 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html",
    "tarih": "2026-12-25T07:01:00.000Z",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,20 yükselişle 11.116,45 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Enerji piyasalarında uygulanacak cezalar yeniden belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html",
-   "tarih": "2026-12-25T06:59:00.000Z",
-   "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html",
-   "tarih": "2026-12-25T06:55:00.000Z",
-   "ozet": "Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü, taşra teşkilatında görevlendirilmek üzere 52 havalimanı kurtarma ve yangınla mücadele (ARFF) memuru ile 11'i asistan 19'u…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html",
-   "tarih": "2026-12-25T06:49:00.000Z",
-   "ozet": "Ticaret Bakanlığı'nın Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik'te yaptığı değişiklik, Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın güne artışla başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html",
-   "tarih": "2026-12-25T06:36:00.000Z",
-   "ozet": "Güne yatay seyirle başlayan gram altın 6 bin 35 liradan işlem görüyor. Çeyrek altın 10 bin 29 liradan, cumhuriyet altını 40 bin 116 liradan satılıyor.",
    "kaynak": "TRT Haber"
   }
  ]
