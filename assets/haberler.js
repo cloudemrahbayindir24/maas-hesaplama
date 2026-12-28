@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-27T18:29:44.573Z",
+ "guncellendi": "2026-12-28T13:15:42.742Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "THY'den avantajlı bilet kampanyası",
+   "link": "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
+   "tarih": "2026-12-28T12:35:00.000Z",
+   "ozet": "Türk Hava Yolları (THY), İstanbul çıkışlı veya varışlı KKTC seferlerinde vergi ve harçlar hariç 1199 liradan başlayan avantajlı biletleri satışa sundu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html",
+   "tarih": "2026-12-28T11:34:00.000Z",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"İşgücü Uyum Programımız ve İŞKUR Gençlik Programımız kapsamında katılımcılarımıza günlük; 1375 lira ödeme yapıyorduk. 2027 yılı…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
+   "tarih": "2026-12-28T09:14:00.000Z",
+   "ozet": "İç piyasadaki su ürünleri yetiştiricilerinin yem ihtiyacını karşılamak amacıyla kurulan balık yemi tesisleri, Türkiye'nin su ürünleri üretimindeki büyüme sayesinde güçlendi…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yeni yılda birçok düzenleme devreye girecek",
+   "link": "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
+   "tarih": "2026-12-28T08:45:00.000Z",
+   "ozet": "Araç kiralamadan alışverişlerdeki yazar kasa işlemlerine, trafik sigortasından tarımsal desteklere kadar birçok alanda yeni uygulamalar 1 Ocak 2027'de başlayacak.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html",
+   "tarih": "2026-12-28T08:15:00.000Z",
+   "ozet": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabetçi yapıyı korurken bu teknolojinin sunduğu imkanlardan yararlanarak denetim kapasitelerini de güçlendireceklerini…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sıfır Atık Projesi ile ekonomiye 365 milyar lira kazandırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi-968102.html",
+   "tarih": "2026-12-28T08:03:00.000Z",
+   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan'ın himayelerinde 2017'de başlatılan Sıfır Atık Projesi ile bugüne kadar ülke ekonomisine 365 milyar lira kazandırıldı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html",
+   "tarih": "2026-12-28T07:54:00.000Z",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), 25 Aralık itibarıyla toplamda, 131 fon içindeki 123 fonda 444 bin 995 tekil yatırımcıya 199,5 milyar lira ödeme yapıldığını açıkladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html",
+   "tarih": "2026-12-28T07:12:00.000Z",
+   "ozet": "2026 yılının son Ekonomi Koordinasyon Kurulu (EKK) toplantısı Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yapıldı. Toplantıda emtia fiyatları, küresel enflasyon başta…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın haftaya nasıl başladı? İşte fiyatlar...",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html",
+   "tarih": "2026-12-28T06:41:00.000Z",
+   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 990 liradan işlem görüyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
+   "tarih": "2026-12-28T05:40:00.000Z",
+   "ozet": "Ticaret Bakanlığı, bazı alışveriş merkezlerinin, cuma namazı vaktinde iş yerini kısa süreli kapalı tutmak ve çalışanlarının ibadet etmesine imkan sağlamak isteyen işletme…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Türkşeker 259 sürekli işçi alacak",
    "link": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html",
    "tarih": "2026-12-25T20:26:00.000Z",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
-   "link": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
-   "tarih": "2026-12-25T19:55:00.000Z",
-   "ozet": "İstanbul Sabiha Gökçen Havalimanı'nda ikinci pistin hizmete açılmasının üzerinden 3 yıl geçti. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sabiha Gökçen Havalimanı'nda bu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html",
-   "tarih": "2026-12-25T18:23:00.000Z",
-   "ozet": "Ticaret Bakanı Ömer Bolat, \"Türkiye olarak Avrupa Birliği ile olan ticaret ortaklığımızın korunması ve iki tarafın da bu noktada güçlü entegrasyonunun devam etmesi için gereken…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html",
-   "tarih": "2026-12-25T15:23:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın günü düşüşle kapattı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html",
-   "tarih": "2026-12-25T13:49:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 50 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
-   "tarih": "2026-12-25T10:45:00.000Z",
-   "ozet": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Akkuyu'nun 2'nci ünitesinde taşıma portalının yatay kirişleri monte edildi",
-   "link": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html",
-   "tarih": "2026-12-25T09:39:00.000Z",
-   "ozet": "Akkuyu Nükleer Güç Santrali'nin (NGS) 2'nci ünitesinde taşıma portalının ana taşıyıcı elemanları olan yatay kirişlerin montajının tamamlandığı belirtildi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bitkisel üretim tahıllar ve diğer bitkisel ürünlerde arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html",
-   "tarih": "2026-12-25T08:58:00.000Z",
-   "ozet": "Bitkisel üretim, bu yıl 2025'e göre tahıllar ve diğer bitkisel ürünlerde yüzde 17,1, meyveler, içecek ve baharat bitkilerinde yüzde 62,9 artarken, sebzelerde yüzde 0,3 azaldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TOKİ, bu yıl 200 bine yakın konutu sahiplerine teslim etti",
-   "link": "https://www.trthaber.com/haber/ekonomi/toki-bu-yil-200-bine-yakin-konutu-sahiplerine-teslim-etti-967861.html",
-   "tarih": "2026-12-25T08:42:00.000Z",
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Toplu Konut İdaresi Başkanlığı (TOKİ), bu yıl 199 bin 623 konutu hak sahiplerine teslim etti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Teknolojik Ürün Belgesi sahibi ARGE ürünü sayısı 600'ü aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti-967856.html",
-   "tarih": "2026-12-25T08:24:00.000Z",
-   "ozet": "AR-GE projeleriyle geliştirilen ürünlerin teknolojik niteliğini tescillemek ve kamu alımlarında kullanımını yaygınlaştırmak amacıyla 600'ü aşkın ürün için Teknolojik Ürün Belgesi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Karadeniz'deki güvenlik sorunu meyve ihracatını raylara taşıdı",
-   "link": "https://www.trthaber.com/haber/ekonomi/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi-967853.html",
-   "tarih": "2026-12-25T07:26:00.000Z",
-   "ozet": "Karadeniz'de deniz ulaşımında yaşanan güvenlik sorunları nedeniyle Türkiye'den Rusya'ya yaş meyve ihracatında demir yolu taşımacılığı devreye alındı. Bu kapsamda, 2 yük treniyle…",
    "kaynak": "TRT Haber"
   }
  ]
