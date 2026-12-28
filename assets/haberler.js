@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-28T13:15:42.742Z",
+ "guncellendi": "2026-12-28T23:24:17.704Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
+   "tarih": "2026-12-28T14:30:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 20 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html",
+   "tarih": "2026-12-28T13:55:00.000Z",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, AK Parti iktidarları döneminde KOSGEB destekleri kapsamında 78 binden fazla kadın girişimciye 23,5 milyar lira destek sağlandığını…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "THY'den avantajlı bilet kampanyası",
    "link": "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
    "tarih": "2026-12-26T06:30:00.000Z",
    "ozet": "Adalet Bakanlığı'nın 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi, Resmi Gazete'de yayımlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-   "link": "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-   "tarih": "2026-12-26T06:22:00.000Z",
-   "ozet": "İzmir'de yürütülecek kentsel dönüşüm uygulamaları kapsamında hak sahiplerine bir konut için 875 bin liraya kadar hibe, 875 bin liraya kadar kredi ve tek seferlik 125 bin lira…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html",
-   "tarih": "2026-12-25T20:26:00.000Z",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Avrupa'nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatması mümkün değildir. 'Made in…",
    "kaynak": "TRT Haber"
   }
  ]
