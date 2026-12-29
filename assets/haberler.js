@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-29T12:41:19.693Z",
+ "guncellendi": "2026-12-29T20:49:17.868Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html",
+   "tarih": "2026-12-29T15:24:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
+   "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html",
+   "tarih": "2026-12-29T13:29:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 12 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
    "link": "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html",
    "tarih": "2026-12-28T07:12:00.000Z",
    "ozet": "2026 yılının son Ekonomi Koordinasyon Kurulu (EKK) toplantısı Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yapıldı. Toplantıda emtia fiyatları, küresel enflasyon başta…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın haftaya nasıl başladı? İşte fiyatlar...",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html",
-   "tarih": "2026-12-28T06:41:00.000Z",
-   "ozet": "Gram altın, güne düşüşle başlamasının ardından 5 bin 990 liradan işlem görüyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
-   "tarih": "2026-12-28T05:40:00.000Z",
-   "ozet": "Ticaret Bakanlığı, bazı alışveriş merkezlerinin, cuma namazı vaktinde iş yerini kısa süreli kapalı tutmak ve çalışanlarının ibadet etmesine imkan sağlamak isteyen işletme…",
    "kaynak": "TRT Haber"
   }
  ]
