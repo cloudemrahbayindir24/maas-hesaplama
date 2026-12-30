@@ -1,10 +1,178 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-29T20:49:17.868Z",
+ "guncellendi": "2026-12-30T11:56:43.903Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html",
+   "tarih": "2026-12-30T11:12:00.000Z",
+   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ülkenin sanayi alanlarını büyütmeye devam ettiklerini belirterek, \"Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi (OSB)…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+   "link": "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
+   "tarih": "2026-12-30T11:04:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerince Adana genelinde yürütülen denetimlerde, atık suları ve tehlikeli atık motor yağlarını boş araziye döken işletmeye 10…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Nail Olpak: Öncelikli hedefimiz Made in EU düzenlemesi kapsamına alınmak",
+   "link": "https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html",
+   "tarih": "2026-12-30T10:45:00.000Z",
+   "ozet": "Dış Ekonomik İlişkiler Kurulu (DEİK) Başkanı Nail Olpak, Türkiye’nin müzakereler yoluyla düzenleme kapsamına alınmasının öncelikli hedefleri olduğunu belirterek, \"Beklentimiz…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türk mühendisler Akkuyu NGS'nin Ana Kontrol Odası'nda",
+   "link": "https://www.trthaber.com/haber/ekonomi/turk-muhendisler-akkuyu-ngsnin-ana-kontrol-odasinda-968451.html",
+   "tarih": "2026-12-30T10:40:00.000Z",
+   "ozet": "Nükleer Düzenleme Kurumunca yetki belgesi verilen Türk mühendisler, Mersin'deki Akkuyu Nükleer Güç Santralinin (NGS) \"beyni\" olarak nitelendirilen Ana Kontrol Odası'nda görev…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Bolat: Başta emekliler olmak üzere toplumsal kesimler rahatlatılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-basta-emekliler-olmak-uzere-toplumsal-kesimler-rahatlatilacak-968449.html",
+   "tarih": "2026-12-30T10:23:00.000Z",
+   "ozet": "Ticaret Bakanı Ömer Bolat, 2027'de başta emekliler olmak üzere toplumun farklı kesimlerine yönelik adımlar atılacağını belirterek, \"Bütçedeki deprem harcamalarının payı artık…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İtalyaTürkiyTürkiyeİtalya ticaretinde 2027 için 30,7 milyar dolar beklentisie ticaretinde 2027 için 30,7 milyar dolar beklentisi",
+   "link": "https://www.trthaber.com/haber/ekonomi/italya-turkiyturkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisie-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html",
+   "tarih": "2026-12-30T10:17:00.000Z",
+   "ozet": "İtalyan Dış Ticaret ve Tanıtım Ajansı (ITA) İstanbul Direktörü Marco Pintus, Türkiye'de enflasyondaki düşüşün sürmesi, sabit sermaye yatırımlarının canlanması ve Avrupa…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye ile Ukrayna ticaretinde yeni dönem",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html",
+   "tarih": "2026-12-30T10:10:00.000Z",
+   "ozet": "Türkiye-Ukrayna ekonomik ilişkilerinde Serbest Ticaret Anlaşması'nın yeni işbirliği kapılarını açması ve iki ülke arasındaki ticaret hacminin 10 milyar dolara çıkarılması…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye'de doğrudan turizm amaçlı istihdam 5 yılda yüzde 51,5 arttı",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html",
+   "tarih": "2026-12-30T08:58:00.000Z",
+   "ozet": "Türkiye'de doğrudan turizm amaçlı istihdam, 2021-2025 döneminde yüzde 51,5 artarak 782 binden 1 milyon 185 bine yükseldi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yanıltıcı reklam ve haksız ticari uygulamalara 309 milyon lira ceza",
+   "link": "https://www.trthaber.com/haber/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-lira-ceza-968427.html",
+   "tarih": "2026-12-30T08:40:00.000Z",
+   "ozet": "Reklam Kurulu, 2026 yılında karara bağladığı 1464 dosyada aldatıcı reklam ve haksız ticari uygulamalar nedeniyle 309 milyon lirayı aşan idari para cezası uyguladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa İstanbul'da yılbaşı tatili nedeniyle takas takvimi değişti",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti-968411.html",
+   "tarih": "2026-12-30T07:30:00.000Z",
+   "ozet": "Borsa İstanbul'da, 30 Aralık 2026 günü (bugün) yapılacak işlemlerin takası, yılbaşı tatili sebebiyle 4 Ocak Pazartesi, yarınki işlemlerin takası da 5 Ocak Salı günü…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Enerji verimliliğine ilişkin idari para cezaları artırıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html",
+   "tarih": "2026-12-30T07:06:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı, Enerji Verimliliği Kanunu kapsamında 2027'de uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TÜRKPATENT uzman yardımcısı alacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html",
+   "tarih": "2026-12-30T07:06:00.000Z",
+   "ozet": "Türk Patent ve Marka Kurumu (TÜRKPATENT), 18 sınai mülkiyet uzman yardımcısı istihdam edecek.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Serbest muhasebecilikte 2027 tarifesi belli oldu",
+   "link": "https://www.trthaber.com/haber/ekonomi/serbest-muhasebecilikte-2027-tarifesi-belli-oldu-968402.html",
+   "tarih": "2026-12-30T07:04:00.000Z",
+   "ozet": "Serbest muhasebecilik, serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik işlemleri için gelecek yıl uygulanacak asgari ücret tarifesi belli oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Küresel piyasalarda dalgalanma sürüyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-dalgalanma-suruyor-968401.html",
+   "tarih": "2026-12-30T07:01:00.000Z",
+   "ozet": "Küresel piyasalarda, artan jeopolitik ve ticari gerilimler, siber saldırı girişimlerinin yapay zeka sektörüne etkilerine dair endişeler ve tahvil piyasalarında satış baskısının…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa güne 11.503,99 puandan başladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html",
+   "tarih": "2026-12-30T07:00:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,24 artışla 11.503,99 puandan başladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Kasım ayı işsizlik rakamları açıklandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-issizlik-rakamlari-aciklandi-968399.html",
+   "tarih": "2026-12-30T06:54:00.000Z",
+   "ozet": "Türkiye'de işsizlik oranı, kasımda bir önceki aya göre 0,9 puan artarak yüzde 9,3 oldu. Bu dönemde işsiz sayısı 3 milyon 352 bin kişi olarak belirlendi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın fiyatlarında son durum",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968395.html",
+   "tarih": "2026-12-30T06:48:00.000Z",
+   "ozet": "Gram altın, güne yükselişle başlamasının ardından 5 bin 934 liradan işlem görüyor. Çeyrek altın 9 bin 845 liradan, Cumhuriyet altını 39 bin 377 liradan satılıyor.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gümrük müşavirliğinde asgari ücretler belirlendi",
+   "link": "https://www.trthaber.com/haber/ekonomi/gumruk-musavirliginde-asgari-ucretler-belirlendi-968394.html",
+   "tarih": "2026-12-30T06:45:00.000Z",
+   "ozet": "Gümrük müşavirliği ve yetkilendirilmiş gümrük müşavirliği hizmetlerinde gelecek yıl uygulanacak asgari ücret tarifesi belli oldu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi",
+   "link": "https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html",
+   "tarih": "2026-12-30T06:42:00.000Z",
+   "ozet": "icari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, cep telefonu gibi cihazlar için 2027 yılında tahsil edilecek bandrol bedellerinde değişikliğe gidilmedi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Ticaret Bakanlığı'na 245 personel alınacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html",
+   "tarih": "2026-12-30T06:35:00.000Z",
+   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak. Bakanlığın işe alım ilanı Resmi Gazete'de yayımlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "TürkiyeAB ticaretinde yeni dönem",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html",
+   "tarih": "2026-12-30T06:03:00.000Z",
+   "ozet": "Türkiye-AB ticaretinde yeni dönem başlıyor. Gümrük işlemleri hızlanacak, maliyetler azalacak. Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü programlarının…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+   "tarih": "2026-12-29T21:13:00.000Z",
+   "ozet": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı",
+   "link": "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html",
+   "tarih": "2026-12-29T21:08:00.000Z",
+   "ozet": "Sermaye Piyasası Kurulu (SPK), tasfiyesine karar verilen 131 fonun 97’sinin tasfiyesinin tamamlandığını, geriye kalan 34 fondan 12'sinde ise 31 Aralık itibarıyla tasfiye sürecinin…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html",
+   "tarih": "2026-12-29T21:05:00.000Z",
+   "ozet": "Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı, yeni yılın ilk gününde ücretsiz hizmet verecek.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Borsa günü yükselişle tamamladı",
    "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html",
@@ -45,174 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/arabuluculugun-yeni-ucret-tarifesi-belli-oldu-968262.html",
    "tarih": "2026-12-29T09:10:00.000Z",
    "ozet": "Özel hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesi için 2027'de yapılacak ödemeye ilişkin asgari ücret tarifesi belirlendi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html",
-   "tarih": "2026-12-29T08:59:00.000Z",
-   "ozet": "2026'da jeopolitik gerilimler, enerji tedarikindeki aksaklıklar ve teknoloji rekabetinin yanı sıra hızlanan yapay zeka talebi ile kritik minerallerin artan önemi, küresel ticaret…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sanayi yatırımlarının yeni belirleyicisi temiz ve ucuz elektrik olacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html",
-   "tarih": "2026-12-29T08:56:00.000Z",
-   "ozet": "Düşük karbonlu üretim hedefleri doğrultusunda ülkelerin sanayi rekabetçiliği ile uluslararası yatırım çekme potansiyelinde, temiz ve rekabetçi maliyetli elektriğe erişimin temel…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "HAK Başkanı Soylu: 3 bine yakın üretim tesisinin helal belgeleri, helal akreditasyon güvencesine kavuştu",
-   "link": "https://www.trthaber.com/haber/ekonomi/hak-baskani-soylu-3-bine-yakin-uretim-tesisinin-helal-belgeleri-helal-akreditasyon-guvencesine-kavustu-968255.html",
-   "tarih": "2026-12-29T08:46:00.000Z",
-   "ozet": "Helal Akreditasyon Kurumu (HAK) Başkanı Zafer Soylu, bugüne kadar ürün, hizmet ve personel belgelendirmesi ile laboratuvar analizleri gibi alanlarda faaliyet gösteren kuruluşlara…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yili-86-milyon-yolcuyla-tamamlayacak-968247.html",
-   "tarih": "2026-12-29T08:33:00.000Z",
-   "ozet": "İstanbul Havalimanı işletmecisi İGA'nın Üst Yöneticisi (CEO) Selahattin Bilgen, \"2026 yılını çok zorlu şartlara rağmen büyümeyle noktalayacağız. Yılda 90 milyon yolcu (hedefiyle)…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel kömür talebinde rekor beklentisi",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html",
-   "tarih": "2026-12-29T08:25:00.000Z",
-   "ozet": "Orta Doğu'daki çatışmalar ve yüksek seyreden sıvılaştırılmış doğal gaz (LNG) fiyatlarının etkisiyle küresel kömür talebinin yıl sonu itibarıyla 8,9 milyar tonla rekor seviyeye…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html",
-   "tarih": "2026-12-29T08:15:00.000Z",
-   "ozet": "TUSAŞ tarafından geliştirilen T129 ATAK'ın yerli ve milli silah sistemleriyle Bangladeş Hava Kuvvetlerine tedarikine ilişkin nihai sözleşmenin Dakka'da imzalanmasıyla, Nijerya ve…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html",
-   "tarih": "2026-12-29T07:54:00.000Z",
-   "ozet": "EPDK Başkanı Mustafa Yılmaz, Kasım ayında Türkiye’de elektrikli araç sayısının 520 bin 918’e ulaştığını, bu araçlara hizmet veren şarj noktası sayısının ise 50 bin 694 olduğunu…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SRCKURYE belgesi için süre 1 Temmuz 2027'ye kadar uzatıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-kadar-uzatildi-968235.html",
-   "tarih": "2026-12-29T07:54:00.000Z",
-   "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, kuryelerin SRC-KURYE mesleki yeterlilik belgesi almasına ilişkin sürenin 1 Temmuz 2027 tarihine kadar uzatıldığını duyurdu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı",
-   "link": "https://www.trthaber.com/haber/ekonomi/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-968229.html",
-   "tarih": "2026-12-29T07:29:00.000Z",
-   "ozet": "Türkiye'de turizm amaçlı toplam tüketim değeri 2025'te 5 trilyon 165 milyar 545 milyon 796 bin lira olarak belirlendi. Doğrudan turizm amaçlı istihdam edilen kişi sayısı 2025'te 1…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Hazine ve Maliye Bakanlığı 74 uzman yardımcısı alacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak-968225.html",
-   "tarih": "2026-12-29T07:09:00.000Z",
-   "ozet": "Hazine ve Maliye Bakanlığı, merkez teşkilatında görevlendirilmek üzere 74 uzman yardımcısı istihdam edecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Borsa güne 11.070,16 puandan başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1107016-puandan-basladi-968221.html",
-   "tarih": "2026-12-29T07:00:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,24 yükselişle 11.070,16 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kamu konutlarının 2027 aylık kira bedelleri belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html",
-   "tarih": "2026-12-29T06:33:00.000Z",
-   "ozet": "Kamu konutlarının 2027 aylık kira bedelleri kerpiç, ahşap, bağdadi ve benzeri konutlarda metrekaresi 13,08 lira, kalorifersiz konutlarda metrekaresi 20,44 lira, kaloriferli…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında dalgalanma sürüyor: Güne yükselişle başladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi-968212.html",
-   "tarih": "2026-12-29T06:22:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 6 bin 7 liradan işlem görüyor. Çeyrek altın 9 bin 958 liradan, cumhuriyet altını 39 bin 837 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Küresel piyasalar karışık seyrediyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-karisik-seyrediyor-968208.html",
-   "tarih": "2026-12-29T06:06:00.000Z",
-   "ozet": "Küresel piyasalar, artan jeopolitik ve ticari gerilimlerden kaynaklı belirsizliklerle karışık seyrediyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
-   "tarih": "2026-12-28T14:30:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 20 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html",
-   "tarih": "2026-12-28T13:55:00.000Z",
-   "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, AK Parti iktidarları döneminde KOSGEB destekleri kapsamında 78 binden fazla kadın girişimciye 23,5 milyar lira destek sağlandığını…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "THY'den avantajlı bilet kampanyası",
-   "link": "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
-   "tarih": "2026-12-28T12:35:00.000Z",
-   "ozet": "Türk Hava Yolları (THY), İstanbul çıkışlı veya varışlı KKTC seferlerinde vergi ve harçlar hariç 1199 liradan başlayan avantajlı biletleri satışa sundu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html",
-   "tarih": "2026-12-28T11:34:00.000Z",
-   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, \"İşgücü Uyum Programımız ve İŞKUR Gençlik Programımız kapsamında katılımcılarımıza günlük; 1375 lira ödeme yapıyorduk. 2027 yılı…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
-   "link": "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
-   "tarih": "2026-12-28T09:14:00.000Z",
-   "ozet": "İç piyasadaki su ürünleri yetiştiricilerinin yem ihtiyacını karşılamak amacıyla kurulan balık yemi tesisleri, Türkiye'nin su ürünleri üretimindeki büyüme sayesinde güçlendi…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yeni yılda birçok düzenleme devreye girecek",
-   "link": "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
-   "tarih": "2026-12-28T08:45:00.000Z",
-   "ozet": "Araç kiralamadan alışverişlerdeki yazar kasa işlemlerine, trafik sigortasından tarımsal desteklere kadar birçok alanda yeni uygulamalar 1 Ocak 2027'de başlayacak.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
-   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html",
-   "tarih": "2026-12-28T08:15:00.000Z",
-   "ozet": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabetçi yapıyı korurken bu teknolojinin sunduğu imkanlardan yararlanarak denetim kapasitelerini de güçlendireceklerini…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sıfır Atık Projesi ile ekonomiye 365 milyar lira kazandırıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi-968102.html",
-   "tarih": "2026-12-28T08:03:00.000Z",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan'ın himayelerinde 2017'de başlatılan Sıfır Atık Projesi ile bugüne kadar ülke ekonomisine 365 milyar lira kazandırıldı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
-   "link": "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html",
-   "tarih": "2026-12-28T07:54:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), 25 Aralık itibarıyla toplamda, 131 fon içindeki 123 fonda 444 bin 995 tekil yatırımcıya 199,5 milyar lira ödeme yapıldığını açıkladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html",
-   "tarih": "2026-12-28T07:12:00.000Z",
-   "ozet": "2026 yılının son Ekonomi Koordinasyon Kurulu (EKK) toplantısı Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında yapıldı. Toplantıda emtia fiyatları, küresel enflasyon başta…",
    "kaynak": "TRT Haber"
   }
  ]
