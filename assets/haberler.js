@@ -1,10 +1,45 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-30T11:56:43.903Z",
+ "guncellendi": "2026-12-30T20:17:05.144Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+   "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html",
+   "tarih": "2026-12-30T18:11:00.000Z",
+   "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların gayrimenkul değerleme hizmetleri ile kredi işlemlerinde uygulanan parasal sınırları ve oranları güncel ekonomik…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html",
+   "tarih": "2026-12-30T15:24:00.000Z",
+   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Altın günü düşüşle kapattı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-968483.html",
+   "tarih": "2026-12-30T13:39:00.000Z",
+   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 5 milyon 930 bin liraya geriledi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Bakan Kurum: İLBANK ile 28,2 milyar lira yatırım gerçekleştirdik",
+   "link": "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html",
+   "tarih": "2026-12-30T13:28:00.000Z",
+   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, \"2026'da şehirlerimizin geleceğine yatırım yaptık, yerel yönetimlerimizin hizmet kapasitesini güçlendirdik. İLBANK ile…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html",
+   "tarih": "2026-12-30T12:08:00.000Z",
+   "ozet": "Gelir İdaresi Başkanlığı (GİB), gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren e-Beyan uygulaması…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
    "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html",
@@ -41,8 +76,8 @@ window.HABERLER = {
    "kaynak": "TRT Haber"
   },
   {
-   "baslik": "İtalyaTürkiyTürkiyeİtalya ticaretinde 2027 için 30,7 milyar dolar beklentisie ticaretinde 2027 için 30,7 milyar dolar beklentisi",
-   "link": "https://www.trthaber.com/haber/ekonomi/italya-turkiyturkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisie-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html",
+   "baslik": "Türkiyeİtalya ticaretinde 2027 için 30,7 milyar dolar beklentisi",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html",
    "tarih": "2026-12-30T10:17:00.000Z",
    "ozet": "İtalyan Dış Ticaret ve Tanıtım Ajansı (ITA) İstanbul Direktörü Marco Pintus, Türkiye'de enflasyondaki düşüşün sürmesi, sabit sermaye yatırımlarının canlanması ve Avrupa…",
    "kaynak": "TRT Haber"
@@ -174,45 +209,10 @@ window.HABERLER = {
    "kaynak": "TRT Haber"
   },
   {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html",
-   "tarih": "2026-12-29T15:24:00.000Z",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
    "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
    "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html",
    "tarih": "2026-12-29T13:29:00.000Z",
    "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 12 bin liraya geriledi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
-   "link": "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html",
-   "tarih": "2026-12-29T11:19:00.000Z",
-   "ozet": "Körfez İşbirliği Konseyi (KİK) üyesi ülkeler, Avrupa Birliği'nin (AB) iklim ve sürdürülebilirlik düzenlemelerinin enerji tedarik güvenliğini tehlikeye atabileceği ve büyük…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
-   "link": "https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html",
-   "tarih": "2026-12-29T10:08:00.000Z",
-   "ozet": "Türkiye'deki cep telefonu operatörleri arasında numara taşıma sayısı geçen yılın sonu itibarıyla 216 milyon 359 bin 240 olurken, bu sayı sabit telefonlarda 2 milyon 958 bin 205…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Akaryakıtta ÖTV artışı uygulanmayacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
-   "tarih": "2026-12-29T09:38:00.000Z",
-   "ozet": "Enflasyonla mücadele kapsamında akaryakıt ÖTV'sine ilişkin yeni bir adım planlanıyor. Hazine ve Maliye Bakanlığı, ocak ayında otomatik olarak güncellenen akaryakıtta ÖTV artışının…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Arabuluculuğun yeni ücret tarifesi belli oldu",
-   "link": "https://www.trthaber.com/haber/ekonomi/arabuluculugun-yeni-ucret-tarifesi-belli-oldu-968262.html",
-   "tarih": "2026-12-29T09:10:00.000Z",
-   "ozet": "Özel hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesi için 2027'de yapılacak ödemeye ilişkin asgari ücret tarifesi belirlendi.",
    "kaynak": "TRT Haber"
   }
  ]
