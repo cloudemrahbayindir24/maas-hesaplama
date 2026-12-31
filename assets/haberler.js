@@ -1,10 +1,80 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2026-12-30T20:17:05.144Z",
+ "guncellendi": "2026-12-31T12:25:03.198Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-ekipleri-2357-kg-uyusturucu-ele-gecirdi-968625.html",
+   "tarih": "2026-12-31T11:39:00.000Z",
+   "ozet": "Ticaret Bakanlığı Gümrükler Muhafaza ekiplerince, İstanbul Havalimanı, Edirne İpsala ve Hakkari Esendere Gümrük Kapılarında gerçekleştirilen üç ayrı operasyonda toplam 235 kilo…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html",
+   "tarih": "2026-12-31T08:59:00.000Z",
+   "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, enerjide 2026 yılı değerlendirmesini ve 2027 hedeflerini paylaştı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi-968581.html",
+   "tarih": "2026-12-31T08:02:00.000Z",
+   "ozet": "İstanbul ve Sabiha Gökçen havalimanları bu yıl seyahat eden yolcu sayısı ve uçuş trafikleriyle tüm zamanların en yoğun dönemini yaşadı. İstanbul Havalimanı'nda bu yıl ağırlanan 86…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+   "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html",
+   "tarih": "2026-12-31T07:48:00.000Z",
+   "ozet": "2027 Yılı Merkezi Yönetim Bütçe Kanunu, 1 Ocak 2027'de yürürlüğe girmek üzere Resmi Gazete'nin mükerrer sayısında yayımlandı.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html",
+   "tarih": "2026-12-31T07:28:00.000Z",
+   "ozet": "Taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması amacıyla geliştirilen Güvenli Ödeme Sistemi yarından itibaren zorunlu olarak…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
+   "link": "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+   "tarih": "2026-12-31T07:09:00.000Z",
+   "ozet": "İş yerlerinde 100 ve üzeri çalışan bulunması durumunda, ani kalp durmalarına erken müdahale amacıyla taşınabilir otomatik şok cihazı (OED) bulundurulması zorunlu hale getirildi.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Taşınmaz satışında güvenli ödeme dönemi başlıyor",
+   "link": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html",
+   "tarih": "2026-12-31T06:26:00.000Z",
+   "ozet": "Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi'nin 1 Ocak 2027 itibarıyla zorunlu uygulamaya alınacağını duyurdu.",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Devlet tahvili ve hazine bonosu gelirlerindeki tevkifat uygulaması uzatıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerindeki-tevkifat-uygulamasi-uzatildi-968558.html",
+   "tarih": "2026-12-31T06:24:00.000Z",
+   "ozet": "Devlet tahvili ve hazine bonoları ile Hazine tarafından kurulan varlık kiralama şirketlerince ihraç edilen kira sertifikalarından elde edilen gelirlere ilişkin yüzde sıfır…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı",
+   "link": "https://www.trthaber.com/haber/ekonomi/hazine-faiz-destekli-esnaf-kredilerine-kullanim-kolayligi-968553.html",
+   "tarih": "2026-12-31T06:00:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanlığı tarafından Halk Bankası aracılığıyla esnafa verilen Hazine faiz destekli kredilerde maliyetlerin azaltılması ve kullandırım sürecinin kolaylaştırılması…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Sigaranın ÖTV'sinde yeni düzenleme",
+   "link": "https://www.trthaber.com/haber/ekonomi/sigaranin-otvsinde-yeni-duzenleme-968552.html",
+   "tarih": "2026-12-31T05:59:00.000Z",
+   "ozet": "Cumhurbaşkanı kararıyla sigara ve bazı tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlendi.",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
    "link": "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html",
@@ -143,76 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html",
    "tarih": "2026-12-30T07:00:00.000Z",
    "ozet": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,24 artışla 11.503,99 puandan başladı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Kasım ayı işsizlik rakamları açıklandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-issizlik-rakamlari-aciklandi-968399.html",
-   "tarih": "2026-12-30T06:54:00.000Z",
-   "ozet": "Türkiye'de işsizlik oranı, kasımda bir önceki aya göre 0,9 puan artarak yüzde 9,3 oldu. Bu dönemde işsiz sayısı 3 milyon 352 bin kişi olarak belirlendi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altın fiyatlarında son durum",
-   "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968395.html",
-   "tarih": "2026-12-30T06:48:00.000Z",
-   "ozet": "Gram altın, güne yükselişle başlamasının ardından 5 bin 934 liradan işlem görüyor. Çeyrek altın 9 bin 845 liradan, Cumhuriyet altını 39 bin 377 liradan satılıyor.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Gümrük müşavirliğinde asgari ücretler belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/gumruk-musavirliginde-asgari-ucretler-belirlendi-968394.html",
-   "tarih": "2026-12-30T06:45:00.000Z",
-   "ozet": "Gümrük müşavirliği ve yetkilendirilmiş gümrük müşavirliği hizmetlerinde gelecek yıl uygulanacak asgari ücret tarifesi belli oldu.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Yurt dışından getirilecek cihazların bandrol bedelleri değişmedi",
-   "link": "https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html",
-   "tarih": "2026-12-30T06:42:00.000Z",
-   "ozet": "icari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, cep telefonu gibi cihazlar için 2027 yılında tahsil edilecek bandrol bedellerinde değişikliğe gidilmedi.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Ticaret Bakanlığı'na 245 personel alınacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html",
-   "tarih": "2026-12-30T06:35:00.000Z",
-   "ozet": "Ticaret Bakanlığı merkez ve taşra teşkilatlarında istihdam edilmek üzere 225 sözleşmeli ve 20 kadrolu personel alımı yapacak. Bakanlığın işe alım ilanı Resmi Gazete'de yayımlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "TürkiyeAB ticaretinde yeni dönem",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html",
-   "tarih": "2026-12-30T06:03:00.000Z",
-   "ozet": "Türkiye-AB ticaretinde yeni dönem başlıyor. Gümrük işlemleri hızlanacak, maliyetler azalacak. Türkiye ile Avrupa Birliği arasında Yetkilendirilmiş Yükümlü Statüsü programlarının…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
-   "tarih": "2026-12-29T21:13:00.000Z",
-   "ozet": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html",
-   "tarih": "2026-12-29T21:08:00.000Z",
-   "ozet": "Sermaye Piyasası Kurulu (SPK), tasfiyesine karar verilen 131 fonun 97’sinin tasfiyesinin tamamlandığını, geriye kalan 34 fondan 12'sinde ise 31 Aralık itibarıyla tasfiye sürecinin…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html",
-   "tarih": "2026-12-29T21:05:00.000Z",
-   "ozet": "Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı, yeni yılın ilk gününde ücretsiz hizmet verecek.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
-   "link": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html",
-   "tarih": "2026-12-29T13:29:00.000Z",
-   "ozet": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 12 bin liraya geriledi.",
    "kaynak": "TRT Haber"
   }
  ]
