@@ -1,10 +1,24 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2027-01-01T12:53:41.862Z",
+ "guncellendi": "2027-01-01T20:53:31.543Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html",
+   "tarih": "2027-01-01T15:33:00.000Z",
+   "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz…",
+   "kaynak": "TRT Haber"
+  },
+  {
+   "baslik": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html",
+   "tarih": "2027-01-01T13:07:00.000Z",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"Önceliklerimiz…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
    "link": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html",
@@ -199,20 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html",
    "tarih": "2026-12-31T16:31:00.000Z",
    "ozet": "Resmi Gazete'nin mükerrer sayısında yayımlanan tebliğe göre, yurt dışına çıkış harcı bin 250 liradan bin 590 liraya, imei kayıt ücreti 54 bin 258 liradan 69 bin 358 liraya, Özel…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Çiftçilere 286 milyon liralık tarımsal destekleme ödemesi yapılacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/ciftcilere-286-milyon-liralik-tarimsal-destekleme-odemesi-yapilacak-968662.html",
-   "tarih": "2026-12-31T16:21:00.000Z",
-   "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 286 milyon 259 bin 677 lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "Elektrikli araçtan oyuncağa 2027 yılı ithalat denetim kuralları belirlendi",
-   "link": "https://www.trthaber.com/haber/ekonomi/elektrikli-aractan-oyuncaga-2027-yili-ithalat-denetim-kurallari-belirlendi-968658.html",
-   "tarih": "2026-12-31T15:34:00.000Z",
-   "ozet": "Ticaret Bakanlığı, elektrikli araçlardan oyuncaklara, tıbbi cihazlardan tarım ürünlerine kadar 2027 yılında ithal edilecek birçok ürüne yönelik denetimlerin usul ve esaslarını…",
    "kaynak": "TRT Haber"
   }
  ]
