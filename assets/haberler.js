@@ -1,10 +1,17 @@
 /* Otomatik üretilir: node _kaynak/haber-guncelle.js — elle düzenlemeyin. */
 window.HABERLER = {
- "guncellendi": "2027-01-02T11:33:50.299Z",
+ "guncellendi": "2027-01-02T18:58:07.758Z",
  "kaynaklar": [
   "TRT Haber"
  ],
  "haberler": [
+  {
+   "baslik": "MKE 2026'da 100 milyondan fazla fişek teslimatı gerçekleştirdi",
+   "link": "https://www.trthaber.com/haber/ekonomi/mke-2026da-100-milyondan-fazla-fisek-teslimati-gerceklestirdi-969055.html",
+   "tarih": "2027-01-02T16:35:00.000Z",
+   "ozet": "Makine ve Kimya Endüstrisi, 2026'da 100'den fazla ağır silah sistemi, 100 bine yakın hafif silah, 100 milyondan fazla fişek ve 1 milyona yakın mühimmat teslimatı…",
+   "kaynak": "TRT Haber"
+  },
   {
    "baslik": "MTVde ilk taksit ödemeleri başladı: Son gün 1 Şubat",
    "link": "https://www.trthaber.com/haber/ekonomi/mtvde-ilk-taksit-odemeleri-basladi-son-gun-1-subat-968933.html",
@@ -206,13 +213,6 @@ window.HABERLER = {
    "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html",
    "tarih": "2026-12-31T20:48:00.000Z",
    "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, COP31'de ülke sanayii için yeni kazanımların önünü açtıklarına işaret ederek, Türkiye Sanayi Karbonsuzlaştırma Yatırım Platformu ile…",
-   "kaynak": "TRT Haber"
-  },
-  {
-   "baslik": "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
-   "link": "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html",
-   "tarih": "2026-12-31T20:47:00.000Z",
-   "ozet": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin talebi üzerine iptal etti.",
    "kaynak": "TRT Haber"
   }
  ]
